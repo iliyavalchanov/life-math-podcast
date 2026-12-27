@@ -9,6 +9,7 @@ from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://podcast.iliya.ai/"
+AUDIO = "https://op3.dev/e,pg=7ca7f0cf-7b26-5466-b968-e3f816158059/iliyavalchanov.github.io/life-math-podcast/"
 NS = {
     "itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
     "podcast": "https://podcastindex.org/namespace/1.0",
@@ -20,11 +21,11 @@ channel = ET.parse(ROOT / "feed.xml").getroot().find("channel")
 problems = []
 
 
-def local(url):
-    if not url.startswith(BASE):
-        problems.append(f"not on {BASE}: {url}")
+def local(url, base=BASE):
+    if not url.startswith(base):
+        problems.append(f"not on {base}: {url}")
         return url
-    path = url[len(BASE):]
+    path = url[len(base):]
     if not (ROOT / path).is_file():
         problems.append(f"missing file: {path}")
     return path
@@ -36,7 +37,7 @@ for item in channel.findall("item"):
     title = item.findtext("title")
     number = re.match(r"#(\d+)", title)[1]
     enclosure = item.find("enclosure")
-    audio = local(enclosure.get("url"))
+    audio = local(enclosure.get("url"), AUDIO)
     if (ROOT / audio).is_file() and (ROOT / audio).stat().st_size != int(enclosure.get("length")):
         problems.append(f"wrong length: {audio} is {(ROOT / audio).stat().st_size}")
     guid = item.findtext("guid")
@@ -54,7 +55,7 @@ for item in channel.findall("item"):
 <div>
 <h2><a href="#{number}">{html.escape(title)}</a></h2>
 <p class="meta">{date.day} {date:%b %Y} · {minutes} min</p>
-<audio controls preload="none" src="{audio}" aria-label="{html.escape(title)}"></audio>
+<audio controls preload="none" src="{html.escape(enclosure.get("url"))}" aria-label="{html.escape(title)}"></audio>
 <details><summary>Show notes</summary>{item.findtext("description")}{link}</details>
 </div>
 </article>""")
