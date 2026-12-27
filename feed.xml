@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:psc="http://podlove.org/simple-chapters" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <atom:link href="https://podcast.iliya.ai/feed.xml" rel="self" type="application/rss+xml" />
+  <title>Life Math Podcast</title>
+
+  <lastBuildDate>Sun, 27 Dec 2026 09:47:31 -0000</lastBuildDate>
+  <link>https://lifemathpodcast.substack.com/podcast</link>
+  <itunes:new-feed-url>https://podcast.iliya.ai/feed.xml</itunes:new-feed-url>
+  <language>en</language>
+  <copyright>© 2026 Iskren Vankov and Iliya Valchanov, Life Math Podcast</copyright>
+  <podcast:locked>yes</podcast:locked>
+    <podcast:guid>7ca7f0cf-7b26-5466-b968-e3f816158059</podcast:guid>
+  <itunes:author>Iskren Vankov and Iliya Valchanov</itunes:author>
+  <itunes:type>episodic</itunes:type>
+  <itunes:explicit>false</itunes:explicit>
+  <description><![CDATA[Life Math. A podcast indescribably tangled, unnecessarily complex, so bad that it's good. <br/>Hosts: Iskren Vankov and Iliya Valchanov. <br/>Get on the email list: <a href="https://lifemathpodcast.substack.com?utm_medium=podcast">lifemathpodcast.substack.com</a>]]></description>
+  <itunes:keywords>life math, iliya valchanov, iskren vankov, business, technology, frameworks, overthinking, entrepreneurship, two guys talking</itunes:keywords>
+  <itunes:owner>
+    <itunes:name>Iskren Vankov and Iliya Valchanov</itunes:name>
+  </itunes:owner>
+  <image>
+     <url>https://podcast.iliya.ai/images/cover.jpg</url>
+     <title>Life Math Podcast</title>
+     <link>https://lifemathpodcast.substack.com/podcast</link>
+  </image>
+  <itunes:image href="https://podcast.iliya.ai/images/cover.jpg" />
+  <itunes:category text="Business" />
+  <itunes:category text="Technology" />
+  <itunes:category text="Education">
+    <itunes:category text="Self-Improvement" />
+  </itunes:category>
+  <item>
+    <itunes:title>#13 LOTR for Dummies with Maria Igorevna</itunes:title>
+    <title>#13 LOTR for Dummies with Maria Igorevna</title>
+    <itunes:summary><![CDATA[The Lord of the Rings has flabbergasted many generations.  Iskren and Maria met at Oxford and realized they were two kids which were overly excited about LOTR.   And they still are.  Iliya, on the other hand, is not convinced that LOTR is the best thing ever.  In this episode, Iskren and Maria will do everything to prove that LOTR is worth the hype.  Amazon Prime TV Series: 'The Lord of the Rings: The Rings of Power' is coming up on Sep 2.  Make sure you (re)watch LOTR before that.  Useful li...]]></itunes:summary>
+    <description><![CDATA[<p>The Lord of the Rings has flabbergasted many generations.<br/><br/>Iskren and Maria met at Oxford and realized they were two kids which were overly excited about LOTR. <br/><br/>And they still are.<br/><br/>Iliya, on the other hand, is not convinced that LOTR is the best thing ever.<br/><br/>In this episode, Iskren and Maria will do everything to prove that LOTR is worth the hype.<br/><br/>Amazon Prime TV Series: &apos;The Lord of the Rings: The Rings of Power&apos; is coming up on Sep 2.<br/><br/>Make sure you (re)watch LOTR before that.<br/><br/>Useful links:<br/>- <a href='https://www.facebook.com/groups/3795961413830829/'>Best LOTR memes on Facebook</a> <br/>- <a href='https://www.reddit.com/r/lotrmemes/'>LOTR Reddit</a><br/>- <a href='https://www.amazon.com/Lord-Rings-Power-Season/dp/B09QH98YG1'>Amazon Prime TV Series</a></p>]]></description>
+    <content:encoded><![CDATA[<p>The Lord of the Rings has flabbergasted many generations.<br/><br/>Iskren and Maria met at Oxford and realized they were two kids which were overly excited about LOTR. <br/><br/>And they still are.<br/><br/>Iliya, on the other hand, is not convinced that LOTR is the best thing ever.<br/><br/>In this episode, Iskren and Maria will do everything to prove that LOTR is worth the hype.<br/><br/>Amazon Prime TV Series: &apos;The Lord of the Rings: The Rings of Power&apos; is coming up on Sep 2.<br/><br/>Make sure you (re)watch LOTR before that.<br/><br/>Useful links:<br/>- <a href='https://www.facebook.com/groups/3795961413830829/'>Best LOTR memes on Facebook</a> <br/>- <a href='https://www.reddit.com/r/lotrmemes/'>LOTR Reddit</a><br/>- <a href='https://www.amazon.com/Lord-Rings-Power-Season/dp/B09QH98YG1'>Amazon Prime TV Series</a></p>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/13-lotr-for-dummies-with-maria-igorevna.mp3" length="39635847" type="audio/mpeg" />
+    <itunes:image href="https://podcast.iliya.ai/images/episode-13.jpg" />
+    <itunes:author>Iskren Vankov, Iliya Valchanov, Maria Igorevna</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-11030718</guid>
+    <pubDate>Tue, 26 Jul 2022 11:00:00 -0400</pubDate>
+    <itunes:duration>3295</itunes:duration>
+    <itunes:keywords>LOTR, lord of the rings, Frodo</itunes:keywords>
+    <itunes:season>2</itunes:season>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>#12 Flow, Process, and Theory of Motivation with Elijah Logozar</itunes:title>
+    <title>#12 Flow, Process, and Theory of Motivation with Elijah Logozar</title>
+    <itunes:summary><![CDATA[Recording date: 8 Oct 2021.  In this episode we discuss a number of interesting ideas around Flow, Process, Theory of Motivation and much more.  It is a great starting point for anyone who is remotely interested in Philosophy.   Useful links that came out of the conversation:  The definitive book on flow - Flow: The Psychology of Optimal Experience  Elijah’s favorite podcast, which he referenced several times: John Vervaeke’s Awakening from the Meaning Crisis.  Books to get started with ...]]></itunes:summary>
+    <description><![CDATA[<p><em>Recording date: 8 Oct 2021.</em><br/><br/>In this episode we discuss a number of interesting ideas around Flow, Process, Theory of Motivation and much more.<br/><br/>It is a great starting point for anyone who is remotely interested in Philosophy. <br/><br/>Useful links that came out of the conversation:<br/><br/>The definitive book on flow - <a href='https://www.amazon.com/Flow-Psychology-Experience-Perennial-Classics/dp/0061339202'>Flow: The Psychology of Optimal Experience</a><br/><br/>Elijah’s favorite podcast, which he referenced several times: <a href='https://open.spotify.com/show/43gIWKVun3Ez1N8y2nhJNF'>John Vervaeke’s Awakening from the Meaning Crisis.</a> </p><p>Books to get started with philosophy that Elijah suggests: </p><ul><li><a href='https://www.amazon.com/Zen-Art-Motorcycle-Maintenance-Inquiry/dp/0060589469'>Zen and the Art of Motorcycle Maintenance: An Inquiry into Values</a> by Robert M. Pirsig</li><li><a href='https://www.amazon.com/Lila-Inquiry-Robert-M-Pirsig/dp/0553299611'>Lila: An Inquiry Into Morals</a> by Robert M. Pirsig</li><li><a href='https://www.amazon.com/Passion-Western-Mind-Understanding-Shaped/dp/0345368096'>The Passion of the Western Mind: Understanding the Ideas that Have Shaped Our World View</a> by Richard Tarnas</li><li><a href='https://www.amazon.com/Republic-Plato/dp/1503379981'>The Republic</a> by Plato</li></ul><p>Books to get started with philosophy that Iskren suggests:</p><ul><li><a href='https://www.amazon.com/History-Western-Philosophy-Bertrand-Russell/dp/0671201581'>A History of Western Philosophy</a> by Bertrand Russell</li><li><a href='https://www.amazon.com/Problems-Philosophy-Bertrand-Russell/dp/1534863443'>The Problems of Philosophy</a> by Bertrand Russell</li></ul><p>Elijah Logozar&apos;s contacts:</p><ul><li>Chessable: <a href='https://www.chessable.com/author/logozar/'>https://www.chessable.com/author/logozar/</a> </li><li>YouTube channel: <a href='https://www.youtube.com/c/ElijahLogozar?app=desktop'>https://www.youtube.com/c/ElijahLogozar?app=desktop</a></li><li>Chess Lessons: <a href='https://bookme.name/chessknight'>https://bookme.name/chessknight</a> </li></ul>]]></description>
+    <content:encoded><![CDATA[<p><em>Recording date: 8 Oct 2021.</em><br/><br/>In this episode we discuss a number of interesting ideas around Flow, Process, Theory of Motivation and much more.<br/><br/>It is a great starting point for anyone who is remotely interested in Philosophy. <br/><br/>Useful links that came out of the conversation:<br/><br/>The definitive book on flow - <a href='https://www.amazon.com/Flow-Psychology-Experience-Perennial-Classics/dp/0061339202'>Flow: The Psychology of Optimal Experience</a><br/><br/>Elijah’s favorite podcast, which he referenced several times: <a href='https://open.spotify.com/show/43gIWKVun3Ez1N8y2nhJNF'>John Vervaeke’s Awakening from the Meaning Crisis.</a> </p><p>Books to get started with philosophy that Elijah suggests: </p><ul><li><a href='https://www.amazon.com/Zen-Art-Motorcycle-Maintenance-Inquiry/dp/0060589469'>Zen and the Art of Motorcycle Maintenance: An Inquiry into Values</a> by Robert M. Pirsig</li><li><a href='https://www.amazon.com/Lila-Inquiry-Robert-M-Pirsig/dp/0553299611'>Lila: An Inquiry Into Morals</a> by Robert M. Pirsig</li><li><a href='https://www.amazon.com/Passion-Western-Mind-Understanding-Shaped/dp/0345368096'>The Passion of the Western Mind: Understanding the Ideas that Have Shaped Our World View</a> by Richard Tarnas</li><li><a href='https://www.amazon.com/Republic-Plato/dp/1503379981'>The Republic</a> by Plato</li></ul><p>Books to get started with philosophy that Iskren suggests:</p><ul><li><a href='https://www.amazon.com/History-Western-Philosophy-Bertrand-Russell/dp/0671201581'>A History of Western Philosophy</a> by Bertrand Russell</li><li><a href='https://www.amazon.com/Problems-Philosophy-Bertrand-Russell/dp/1534863443'>The Problems of Philosophy</a> by Bertrand Russell</li></ul><p>Elijah Logozar&apos;s contacts:</p><ul><li>Chessable: <a href='https://www.chessable.com/author/logozar/'>https://www.chessable.com/author/logozar/</a> </li><li>YouTube channel: <a href='https://www.youtube.com/c/ElijahLogozar?app=desktop'>https://www.youtube.com/c/ElijahLogozar?app=desktop</a></li><li>Chess Lessons: <a href='https://bookme.name/chessknight'>https://bookme.name/chessknight</a> </li></ul>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/12-flow-process-and-theory-of-motivation-with-elijah-logozar.mp3" length="41348424" type="audio/mpeg" />
+    <link>https://lifemathpodcast.substack.com/p/12-flow-process-and-theory-of-motivation</link>
+    <itunes:image href="https://podcast.iliya.ai/images/episode-12.jpg" />
+    <itunes:author>Iskren Vankov, Iliya Valchanov, Elijah Logozar</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-10611313</guid>
+    <pubDate>Tue, 17 May 2022 04:00:00 -0400</pubDate>
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-12.html" type="text/html" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-12.json" type="application/json" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-12.srt" type="application/x-subrip" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-12.vtt" type="text/vtt" />
+    <itunes:duration>3437</itunes:duration>
+    <itunes:keywords>Elijah Logozar, philosophy, flow, process, theory of motivation</itunes:keywords>
+    <itunes:season>2</itunes:season>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>#11 LMS - F1 Bloopers</itunes:title>
+    <title>#11 LMS - F1 Bloopers</title>
+    <itunes:summary><![CDATA[Here's a long awaited episode - a collection of bloopers.  To give more context, while recording our other episodes, we obviously really wanted to talk about Formula 1. We came back to it a couple of times and most of them turned out to be classic bloopers.  We are considering doing a full episode on F1 and this is a teaser for it, I guess. ]]></itunes:summary>
+    <description><![CDATA[<p>Here&apos;s a long awaited episode - a collection of bloopers.<br/><br/>To give more context, while recording our other episodes, we obviously <b>really</b> wanted to talk about Formula 1. We came back to it a couple of times and most of them turned out to be classic bloopers.<br/><br/>We are considering doing a full episode on F1 and this is a teaser for it, I guess.</p>]]></description>
+    <content:encoded><![CDATA[<p>Here&apos;s a long awaited episode - a collection of bloopers.<br/><br/>To give more context, while recording our other episodes, we obviously <b>really</b> wanted to talk about Formula 1. We came back to it a couple of times and most of them turned out to be classic bloopers.<br/><br/>We are considering doing a full episode on F1 and this is a teaser for it, I guess.</p>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/11-lms-f1-bloopers.mp3" length="4927480" type="audio/mpeg" />
+    <itunes:image href="https://podcast.iliya.ai/images/episode-11.jpg" />
+    <itunes:author>Iskren Vankov and Iliya Valchanov</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-9906178</guid>
+    <pubDate>Tue, 18 Jan 2022 07:00:00 -0500</pubDate>
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-11.html" type="text/html" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-11.json" type="application/json" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-11.srt" type="application/x-subrip" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-11.vtt" type="text/vtt" />
+    <itunes:duration>403</itunes:duration>
+    <itunes:keywords>formula 1, F1, max verstappen, lius hamilton, mercedes, redbull, bloopers, lifemath, lifemathpodcast, lms</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>#10 NFTs: What&#39;s All The Punk About?</itunes:title>
+    <title>#10 NFTs: What&#39;s All The Punk About?</title>
+    <itunes:summary><![CDATA[Sponsored: The easiest way to Gift NFTs Online  Get the Life Math Podcast Deep Dream Collection (only 2 left)  ***  How much does an NFT cost?  The most expensive NFT so far has been sold for $69.3 million.  NFT... What? Why?  We researched a bit and tried to understand.  Then we minted (created) some NFTs.  Then we sold some.  In the end, we built a platform where you can gift NFTs (to yourself or to others).  This is your 20min intro to NFTs. ]]></itunes:summary>
+    <description><![CDATA[<p><a href='https://giftnfts.online/?utm_source=podcast&amp;utm_medium=podcast&amp;utm_campaign=NFTs'>Sponsored: The easiest way to Gift NFTs Online</a><br/><br/><a href='https://opensea.io/lifemathpodcast'>Get the Life Math Podcast Deep Dream Collection (only 2 left)</a><br/><br/>***<br/><br/>How much does an NFT cost?<br/><br/>The most expensive NFT so far has been sold for $69.3 million.<br/><br/>NFT... What? Why?<br/><br/>We researched a bit and tried to understand.<br/><br/>Then we minted (created) some NFTs.<br/><br/>Then we sold some.<br/><br/>In the end, we built a platform where you can gift NFTs (to yourself or to others).<br/><br/>This is your 20min intro to NFTs.</p>]]></description>
+    <content:encoded><![CDATA[<p><a href='https://giftnfts.online/?utm_source=podcast&amp;utm_medium=podcast&amp;utm_campaign=NFTs'>Sponsored: The easiest way to Gift NFTs Online</a><br/><br/><a href='https://opensea.io/lifemathpodcast'>Get the Life Math Podcast Deep Dream Collection (only 2 left)</a><br/><br/>***<br/><br/>How much does an NFT cost?<br/><br/>The most expensive NFT so far has been sold for $69.3 million.<br/><br/>NFT... What? Why?<br/><br/>We researched a bit and tried to understand.<br/><br/>Then we minted (created) some NFTs.<br/><br/>Then we sold some.<br/><br/>In the end, we built a platform where you can gift NFTs (to yourself or to others).<br/><br/>This is your 20min intro to NFTs.</p>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/10-nfts-what-s-all-the-punk-about.mp3" length="16904862" type="audio/mpeg" />
+    <itunes:image href="https://podcast.iliya.ai/images/episode-10.jpg" />
+    <itunes:author>Iskren Vankov and Iliya Valchanov</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-9736162</guid>
+    <pubDate>Thu, 16 Dec 2021 16:00:00 -0500</pubDate>
+    <itunes:duration>1401</itunes:duration>
+    <itunes:keywords>blockchain, NFT, crypto, NFTs, creators, life math, iliya valchanov, iskren vankov</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>#9 The Voiceover-ians</itunes:title>
+    <title>#9 The Voiceover-ians</title>
+    <itunes:summary><![CDATA[Iskren and Iliya are replaced by voice overs (Giulia and Masha respectively).  These are the voices in their heads that tell them what to do anyways.    The show discusses the feedback that Life Math Podcast received in its first season and promises to address it: Better voices (thus the voiceover thing)New people (guests on the show)Shorter episodesThat is also what you should expect in the future!  Have fun! ]]></itunes:summary>
+    <description><![CDATA[<p>Iskren and Iliya are replaced by voice overs (Giulia and Masha respectively).<br/><br/>These are the voices in their heads that tell them what to do anyways.  <br/><br/>The show discusses the feedback that Life Math Podcast received in its first season and promises to address it:</p><ul><li>Better voices (thus the voiceover thing)</li><li>New people (guests on the show)</li><li>Shorter episodes</li></ul><p>That is also what you should expect in the future!<br/><br/>Have fun!</p>]]></description>
+    <content:encoded><![CDATA[<p>Iskren and Iliya are replaced by voice overs (Giulia and Masha respectively).<br/><br/>These are the voices in their heads that tell them what to do anyways.  <br/><br/>The show discusses the feedback that Life Math Podcast received in its first season and promises to address it:</p><ul><li>Better voices (thus the voiceover thing)</li><li>New people (guests on the show)</li><li>Shorter episodes</li></ul><p>That is also what you should expect in the future!<br/><br/>Have fun!</p>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/9-the-voiceover-ians.mp3" length="4537816" type="audio/mpeg" />
+    <itunes:image href="https://podcast.iliya.ai/images/episode-9.jpg" />
+    <itunes:author>Iskren Vankov, Iliya Valchanov, Giulia Bellato, Maria Valchanova </itunes:author>
+    <guid isPermaLink="false">Buzzsprout-9605879</guid>
+    <pubDate>Wed, 24 Nov 2021 10:00:00 -0500</pubDate>
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-9.html" type="text/html" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-9.json" type="application/json" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-9.srt" type="application/x-subrip" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-9.vtt" type="text/vtt" />
+    <itunes:duration>371</itunes:duration>
+    <itunes:keywords>life math, voiceover, voiceoverians, voice over, feedback</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>bonus</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>#8 Startup Status Update: 500 Days of 3veta</itunes:title>
+    <title>#8 Startup Status Update: 500 Days of 3veta</title>
+    <itunes:summary><![CDATA[[Special Episode]  More than 1 year ago we started working together on our startup project 3veta.com.  This is a status update of sorts where we look back on the good and bad decisions that we have made in this period.  05-2020: Came up with the idea for 3veta. 06-2020: Started assembling the team. 07-2020: We set up a legal entity. 09-2020: Software development began. 01-2021: MVP (minimum viable product) was out together with a closed beta. 05-2021: 3veta entered open beta. 06-2021: Officia...]]></itunes:summary>
+    <description><![CDATA[<p>[Special Episode]<br/><br/>More than 1 year ago we started working together on our startup project 3veta.com.<br/><br/>This is a status update of sorts where we look back on the good and bad decisions that we have made in this period.<br/><br/>05-2020: Came up with the idea for 3veta.</p><p>06-2020: Started assembling the team.</p><p>07-2020: We set up a legal entity.</p><p>09-2020: Software development began.</p><p>01-2021: MVP (minimum viable product) was out together with a closed beta.</p><p>05-2021: 3veta entered open beta.</p><p>06-2021: Officially launched on Product Hunt.</p><p>09-2021: We had a major breakthrough in terms of users.</p><p>10-2021: We recorded this episode - our first status update.</p><p>***<br/><br/><a href='https://lifemathpodcast.substack.com/'>Get on the email list and never miss an episode.</a> </p><p><a href='https://www.reddit.com/r/LifeMathPodcast/'>Discuss this episode on Reddit.</a></p><p>Connect with us directly on LinkedIn: <a href='https://www.linkedin.com/in/iskren-vankov/'>Iskren Vankov</a> and <a href='https://www.linkedin.com/in/iliya-valchanov-607293a6/'>Iliya Valchanov</a>.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></description>
+    <content:encoded><![CDATA[<p>[Special Episode]<br/><br/>More than 1 year ago we started working together on our startup project 3veta.com.<br/><br/>This is a status update of sorts where we look back on the good and bad decisions that we have made in this period.<br/><br/>05-2020: Came up with the idea for 3veta.</p><p>06-2020: Started assembling the team.</p><p>07-2020: We set up a legal entity.</p><p>09-2020: Software development began.</p><p>01-2021: MVP (minimum viable product) was out together with a closed beta.</p><p>05-2021: 3veta entered open beta.</p><p>06-2021: Officially launched on Product Hunt.</p><p>09-2021: We had a major breakthrough in terms of users.</p><p>10-2021: We recorded this episode - our first status update.</p><p>***<br/><br/><a href='https://lifemathpodcast.substack.com/'>Get on the email list and never miss an episode.</a> </p><p><a href='https://www.reddit.com/r/LifeMathPodcast/'>Discuss this episode on Reddit.</a></p><p>Connect with us directly on LinkedIn: <a href='https://www.linkedin.com/in/iskren-vankov/'>Iskren Vankov</a> and <a href='https://www.linkedin.com/in/iliya-valchanov-607293a6/'>Iliya Valchanov</a>.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/8-startup-status-update-500-days-of-3veta.mp3" length="58279618" type="audio/mpeg" />
+    <itunes:image href="https://podcast.iliya.ai/images/episode-8.jpg" />
+    <itunes:author>Iskren Vankov and Iliya Valchanov</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-9390115</guid>
+    <pubDate>Tue, 09 Nov 2021 16:00:00 -0500</pubDate>
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-8.html" type="text/html" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-8.json" type="application/json" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-8.srt" type="application/x-subrip" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-8.vtt" type="text/vtt" />
+    <itunes:duration>4848</itunes:duration>
+    <itunes:keywords>life math, 3veta, startup, building a startup, status update</itunes:keywords>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>#7 Numberphilia Showdown: What is the Best Number?</itunes:title>
+    <title>#7 Numberphilia Showdown: What is the Best Number?</title>
+    <itunes:summary><![CDATA[***Season Finale***  Both hosts are ex-Math competitors.  In this episode, though, the numbers are the ones competing.  Each host picks several numbers and makes a case for or against them.  At the end, Iskren and Iliya democratically vote and determine the best number ever.  And you really want to hear this.   Why?  Well, some numbers contribute more to humanity than others. You just have to know which ones and why.   More importantly, imagine that your favorite number is an absolu...]]></itunes:summary>
+    <description><![CDATA[<p><b>***Season Finale***</b><br/><br/>Both hosts are ex-Math competitors.<br/><br/>In this episode, though, the <b>numbers </b>are the ones competing.<br/><br/>Each host picks several numbers and makes a case for or against them.<br/><br/>At the end, Iskren and Iliya democratically vote and determine the best number ever.<br/><br/>And you really want to hear this. <br/><br/>Why?<br/><br/>Well, some numbers contribute more to humanity than others. You just have to know which ones and why. <br/><br/>More importantly, imagine that your favorite number is an absolute buls**t of a number. You cannot let others laugh at you for not knowing this beforehand.<br/><br/>No matter if a numberphile or a numberphobe - get your number facts straight! <br/><br/>This is the Life Math Podcast - Season 1 Finale.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></description>
+    <content:encoded><![CDATA[<p><b>***Season Finale***</b><br/><br/>Both hosts are ex-Math competitors.<br/><br/>In this episode, though, the <b>numbers </b>are the ones competing.<br/><br/>Each host picks several numbers and makes a case for or against them.<br/><br/>At the end, Iskren and Iliya democratically vote and determine the best number ever.<br/><br/>And you really want to hear this. <br/><br/>Why?<br/><br/>Well, some numbers contribute more to humanity than others. You just have to know which ones and why. <br/><br/>More importantly, imagine that your favorite number is an absolute buls**t of a number. You cannot let others laugh at you for not knowing this beforehand.<br/><br/>No matter if a numberphile or a numberphobe - get your number facts straight! <br/><br/>This is the Life Math Podcast - Season 1 Finale.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/7-numberphilia-showdown-what-is-the-best-number.mp3" length="52140167" type="audio/mpeg" />
+    <itunes:image href="https://podcast.iliya.ai/images/episode-7.jpg" />
+    <itunes:author>Iskren Vankov and Iliya Valchanov</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-9021325</guid>
+    <pubDate>Thu, 12 Aug 2021 19:00:00 -0400</pubDate>
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-7.html" type="text/html" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-7.json" type="application/json" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-7.srt" type="application/x-subrip" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-7.vtt" type="text/vtt" />
+    <itunes:duration>4335</itunes:duration>
+    <itunes:keywords>life math, life, math, numbers, numberphile, numberphilia, showdown, game show, competition, best number, numbers, arithmetic, mathematics, season finale</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>#6 Is Football Really the Greatest Game?</itunes:title>
+    <title>#6 Is Football Really the Greatest Game?</title>
+    <itunes:summary><![CDATA[Two guys who don't watch football discuss football.  They say football is the greatest game ever. So our hosts decided to investigate this claim.  Is there anything about the nature of football that makes it so popular?   Is it about the physics of the game?  Or is it about the lack of tech? How about the economics of football?   How do people get interested in football? Is it the nature of it or the nurture by some relative?  Or maybe there is some intrinsic structural appeal ...]]></itunes:summary>
+    <description><![CDATA[<p>Two guys who don&apos;t watch football discuss football.<br/><br/>They say football is the greatest game ever. So our hosts decided to investigate this claim.<br/><br/>Is there anything about the nature of football that makes it so popular? <br/><br/>Is it about the physics of the game?  Or is it about the lack of tech? How about the economics of football? <br/><br/>How do people get interested in football? Is it the nature of it or the nurture by some relative?<br/><br/>Or maybe there is some intrinsic structural appeal that no other sport can match.<br/><br/>Lots of frameworks, lots of structure, unnecessary complications. <br/><br/>This is Life Math’s take on football. <br/><br/></p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></description>
+    <content:encoded><![CDATA[<p>Two guys who don&apos;t watch football discuss football.<br/><br/>They say football is the greatest game ever. So our hosts decided to investigate this claim.<br/><br/>Is there anything about the nature of football that makes it so popular? <br/><br/>Is it about the physics of the game?  Or is it about the lack of tech? How about the economics of football? <br/><br/>How do people get interested in football? Is it the nature of it or the nurture by some relative?<br/><br/>Or maybe there is some intrinsic structural appeal that no other sport can match.<br/><br/>Lots of frameworks, lots of structure, unnecessary complications. <br/><br/>This is Life Math’s take on football. <br/><br/></p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/6-is-football-really-the-greatest-game.mp3" length="45316047" type="audio/mpeg" />
+    <link>https://lifemathpodcast.substack.com/p/is-football-really-the-greatest-game</link>
+    <itunes:image href="https://podcast.iliya.ai/images/episode-6.jpg" />
+    <itunes:author>Iskren Vankov and Iliya Valchanov</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-8860021</guid>
+    <pubDate>Tue, 13 Jul 2021 20:00:00 -0400</pubDate>
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-6.html" type="text/html" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-6.json" type="application/json" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-6.srt" type="application/x-subrip" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-6.vtt" type="text/vtt" />
+    <itunes:duration>3768</itunes:duration>
+    <itunes:keywords>life math, football, soccer, association football, greatest game, game, sport, sports, footballers, football players, EURO 2020, </itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>#5 Matryoshka</itunes:title>
+    <title>#5 Matryoshka</title>
+    <itunes:summary><![CDATA[A Matryoshka, known in English as a Russian nesting doll, can only fascinate a child or a babushka.   If you haven't seen a matryoshka, it is looks like the same object, inside the same object but smaller, inside the same object and so on. Here's a link to one.  Iskren and Iliya borrow the concept and try to apply it to other fields.  As it can be foreseen, the whole conversation is in this style.   It opens like a matryoshka and closes like one.  Interestingly enough, only one of the hosts i...]]></itunes:summary>
+    <description><![CDATA[<p>A <b>Matryoshka</b>, known in English as a Russian nesting doll, can only fascinate a child or a babushka. <br/><br/>If you haven&apos;t seen a matryoshka, it is looks like the same object, inside the same object but smaller, inside the same object and so on. <a href='https://i.pinimg.com/736x/59/94/19/5994197de2e16be6c7caf2a5f74aeefc.jpg'>Here&apos;s a link to one.</a><br/><br/>Iskren and Iliya borrow the concept and try to apply it to other fields.<br/><br/>As it can be foreseen, the whole conversation is in this style. <br/><br/>It opens like a matryoshka and closes like one.<br/><br/>Interestingly enough, only one of the hosts is aware of this...<br/><br/>From the episode:<br/><a href='https://en.wikipedia.org/wiki/Partially_ordered_set'>- What is a poset?</a></p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></description>
+    <content:encoded><![CDATA[<p>A <b>Matryoshka</b>, known in English as a Russian nesting doll, can only fascinate a child or a babushka. <br/><br/>If you haven&apos;t seen a matryoshka, it is looks like the same object, inside the same object but smaller, inside the same object and so on. <a href='https://i.pinimg.com/736x/59/94/19/5994197de2e16be6c7caf2a5f74aeefc.jpg'>Here&apos;s a link to one.</a><br/><br/>Iskren and Iliya borrow the concept and try to apply it to other fields.<br/><br/>As it can be foreseen, the whole conversation is in this style. <br/><br/>It opens like a matryoshka and closes like one.<br/><br/>Interestingly enough, only one of the hosts is aware of this...<br/><br/>From the episode:<br/><a href='https://en.wikipedia.org/wiki/Partially_ordered_set'>- What is a poset?</a></p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/5-matryoshka.mp3" length="29444891" type="audio/mpeg" />
+    <itunes:image href="https://podcast.iliya.ai/images/episode-5.jpg" />
+    <itunes:author>Iskren Vankov and Iliya Valchanov</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-8746289</guid>
+    <pubDate>Tue, 22 Jun 2021 14:00:00 -0400</pubDate>
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-5.html" type="text/html" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-5.json" type="application/json" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-5.srt" type="application/x-subrip" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-5.vtt" type="text/vtt" />
+    <itunes:duration>2447</itunes:duration>
+    <itunes:keywords>life math, life, math, matryoshka, matreska, conversation, comedy structure, conversation, structure</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>#4 Responsibility Part 2: Snake Steak</itunes:title>
+    <title>#4 Responsibility Part 2: Snake Steak</title>
+    <itunes:summary><![CDATA[Continuing their responsibility from last time, Iskren and Iliya complete the duology.  Here, they focus on shared responsibility.  This implies unclear group responsibilities, such as: familiessports' teamssometimes but rarely workany group of people (be it the whole planet Earth)In the spirit of 'two AIs agreeing', they do agree that shared responsibility is the death of everything nice.  But what is most interesting is what they learn on this path to agreeing.  And last but definitely not ...]]></itunes:summary>
+    <description><![CDATA[<p>Continuing their responsibility from last time, Iskren and Iliya complete the duology.<br/><br/>Here, they focus on <b>shared responsibility</b>.<br/><br/>This implies unclear group responsibilities, such as:</p><ul><li>families</li><li>sports&apos; teams</li><li>sometimes but rarely work</li><li>any group of people (be it the whole planet Earth)</li></ul><p>In the spirit of &apos;two AIs agreeing&apos;, they do agree that shared responsibility is the death of everything nice.<br/><br/>But what is most interesting is what they learn on this path to agreeing.<br/><br/>And last but definitely not least: What is Iskren&apos;s fascination with snakes about???<br/> <br/>***<br/><br/><a href='https://lifemathpodcast.substack.com/'>Get on the email list and never miss an episode.</a> </p><p><a href='https://www.reddit.com/r/LifeMathPodcast/'>Discuss this episode on Reddit.</a></p><p>Connect with us directly on LinkedIn: <a href='https://www.linkedin.com/in/iskren-vankov/'>Iskren Vankov</a> and <a href='https://www.linkedin.com/in/iliya-valchanov-607293a6/'>Iliya Valchanov</a>.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></description>
+    <content:encoded><![CDATA[<p>Continuing their responsibility from last time, Iskren and Iliya complete the duology.<br/><br/>Here, they focus on <b>shared responsibility</b>.<br/><br/>This implies unclear group responsibilities, such as:</p><ul><li>families</li><li>sports&apos; teams</li><li>sometimes but rarely work</li><li>any group of people (be it the whole planet Earth)</li></ul><p>In the spirit of &apos;two AIs agreeing&apos;, they do agree that shared responsibility is the death of everything nice.<br/><br/>But what is most interesting is what they learn on this path to agreeing.<br/><br/>And last but definitely not least: What is Iskren&apos;s fascination with snakes about???<br/> <br/>***<br/><br/><a href='https://lifemathpodcast.substack.com/'>Get on the email list and never miss an episode.</a> </p><p><a href='https://www.reddit.com/r/LifeMathPodcast/'>Discuss this episode on Reddit.</a></p><p>Connect with us directly on LinkedIn: <a href='https://www.linkedin.com/in/iskren-vankov/'>Iskren Vankov</a> and <a href='https://www.linkedin.com/in/iliya-valchanov-607293a6/'>Iliya Valchanov</a>.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/4-responsibility-part-2-snake-steak.mp3" length="30289713" type="audio/mpeg" />
+    <itunes:image href="https://podcast.iliya.ai/images/episode-4.jpg" />
+    <itunes:author>Iskren Vankov and Iliya Valchanov</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-8649410</guid>
+    <pubDate>Sat, 05 Jun 2021 11:00:00 -0400</pubDate>
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-4.html" type="text/html" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-4.json" type="application/json" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-4.srt" type="application/x-subrip" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-4.vtt" type="text/vtt" />
+    <itunes:duration>2516</itunes:duration>
+    <itunes:keywords>life math, responsibility, shared responsibility, team responsibility, snake responsibility</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>#3 Responsibility Part 1: Theory of Stupidity</itunes:title>
+    <title>#3 Responsibility Part 1: Theory of Stupidity</title>
+    <itunes:summary><![CDATA[There’s nothing more adulty than talking about responsibility. As two responsible adults, Iskren and Iliya “cannot imagine being irresponsible”. In the first part of this duology, they dissect the different types of responsibility from a personal perspective. Some of these are responsibility for:  yourselfyour familyyour group of friendsyour workThey also explore what are the triggers of responsibility in one’s life. Is it having a pet? Having a sibling? Getting your first paycheck? Simi...]]></itunes:summary>
+    <description><![CDATA[<p>There’s nothing more adulty than talking about responsibility.</p><p>As two responsible adults, Iskren and Iliya “cannot imagine being irresponsible”.</p><p>In the first part of this duology, they dissect the different types of responsibility from a personal perspective. Some of these are responsibility for: </p><ul><li>yourself</li><li>your family</li><li>your group of friends</li><li>your work</li></ul><p>They also explore what are the triggers of responsibility in one’s life. Is it having a pet? Having a sibling? Getting your first paycheck?</p><p>Similar to other episodes, they make use of a non-podcast friendly tool - a graph. </p><p><a href='https://imgur.com/a/BRg1DYf'>You can find the graph over here</a>, credited to the book: <a href='https://www.goodreads.com/book/show/13241351-the-basic-laws-of-human-stupidity'>‘The Basic Laws of Human Stupidity’.</a><br/><br/>***<br/><br/><a href='https://lifemathpodcast.substack.com/'>Get on the email list and never miss an episode.</a> </p><p><a href='https://www.reddit.com/r/LifeMathPodcast/'>Discuss this episode on Reddit.</a></p><p>Connect with us directly on LinkedIn: <a href='https://www.linkedin.com/in/iskren-vankov/'>Iskren Vankov</a> and <a href='https://www.linkedin.com/in/iliya-valchanov-607293a6/'>Iliya Valchanov</a>.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></description>
+    <content:encoded><![CDATA[<p>There’s nothing more adulty than talking about responsibility.</p><p>As two responsible adults, Iskren and Iliya “cannot imagine being irresponsible”.</p><p>In the first part of this duology, they dissect the different types of responsibility from a personal perspective. Some of these are responsibility for: </p><ul><li>yourself</li><li>your family</li><li>your group of friends</li><li>your work</li></ul><p>They also explore what are the triggers of responsibility in one’s life. Is it having a pet? Having a sibling? Getting your first paycheck?</p><p>Similar to other episodes, they make use of a non-podcast friendly tool - a graph. </p><p><a href='https://imgur.com/a/BRg1DYf'>You can find the graph over here</a>, credited to the book: <a href='https://www.goodreads.com/book/show/13241351-the-basic-laws-of-human-stupidity'>‘The Basic Laws of Human Stupidity’.</a><br/><br/>***<br/><br/><a href='https://lifemathpodcast.substack.com/'>Get on the email list and never miss an episode.</a> </p><p><a href='https://www.reddit.com/r/LifeMathPodcast/'>Discuss this episode on Reddit.</a></p><p>Connect with us directly on LinkedIn: <a href='https://www.linkedin.com/in/iskren-vankov/'>Iskren Vankov</a> and <a href='https://www.linkedin.com/in/iliya-valchanov-607293a6/'>Iliya Valchanov</a>.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/3-responsibility-part-1-theory-of-stupidity.mp3" length="28690611" type="audio/mpeg" />
+    <link>https://lifemathpodcast.substack.com/p/3-responsibility-part-1-theory-of</link>
+    <itunes:image href="https://podcast.iliya.ai/images/episode-3.jpg" />
+    <itunes:author>Iskren Vankov and Iliya Valchanov</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-8584740</guid>
+    <pubDate>Tue, 25 May 2021 09:00:00 -0400</pubDate>
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-3.html" type="text/html" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-3.json" type="application/json" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-3.srt" type="application/x-subrip" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-3.vtt" type="text/vtt" />
+    <itunes:duration>2383</itunes:duration>
+    <itunes:keywords>life math, responsibility, theory of stupidity</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>#2 Back and Forth</itunes:title>
+    <title>#2 Back and Forth</title>
+    <itunes:summary><![CDATA[A podcast needs to be a conversation, right? One person says one thing, the other laughs and replies with a somewhat related response.   Not necessarily.  The overwhelming effects of technology on our lives have changed the way we communicate.   Quite often we find ourselves in asynchronous communication - sending texts or even voice messages on Messenger, WhatsApp, etc.   This is what #2 Back and Forth is all about.   Iskren and Iliya communicate asynchronously to understand what this means ...]]></itunes:summary>
+    <description><![CDATA[<p>A podcast needs to be a conversation, right? One person says one thing, the other laughs and replies with a somewhat related response. <br/><br/>Not necessarily.<br/><br/>The overwhelming effects of technology on our lives have changed the way we communicate. <br/><br/>Quite often we find ourselves in asynchronous communication - sending texts or even <b>voice</b> messages on Messenger, WhatsApp, etc. <br/><br/>This is what #2 Back and Forth is all about. <br/><br/>Iskren and Iliya communicate asynchronously to understand what this means about the depth and breadth of communication. <br/><br/>*As promised: <a href='https://i.imgur.com/8nr6faI.png'>Iliya&apos;s understanding of Iskren&apos;s app idea.</a><br/><br/>***<br/><br/><a href='https://lifemathpodcast.substack.com/'>Get on the email list and never miss an episode.</a> </p><p><a href='https://www.reddit.com/r/LifeMathPodcast/'>Discuss this episode on Reddit.</a></p><p>Connect with us directly on LinkedIn: <a href='https://www.linkedin.com/in/iskren-vankov/'>Iskren Vankov</a> and <a href='https://www.linkedin.com/in/iliya-valchanov-607293a6/'>Iliya Valchanov</a>.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></description>
+    <content:encoded><![CDATA[<p>A podcast needs to be a conversation, right? One person says one thing, the other laughs and replies with a somewhat related response. <br/><br/>Not necessarily.<br/><br/>The overwhelming effects of technology on our lives have changed the way we communicate. <br/><br/>Quite often we find ourselves in asynchronous communication - sending texts or even <b>voice</b> messages on Messenger, WhatsApp, etc. <br/><br/>This is what #2 Back and Forth is all about. <br/><br/>Iskren and Iliya communicate asynchronously to understand what this means about the depth and breadth of communication. <br/><br/>*As promised: <a href='https://i.imgur.com/8nr6faI.png'>Iliya&apos;s understanding of Iskren&apos;s app idea.</a><br/><br/>***<br/><br/><a href='https://lifemathpodcast.substack.com/'>Get on the email list and never miss an episode.</a> </p><p><a href='https://www.reddit.com/r/LifeMathPodcast/'>Discuss this episode on Reddit.</a></p><p>Connect with us directly on LinkedIn: <a href='https://www.linkedin.com/in/iskren-vankov/'>Iskren Vankov</a> and <a href='https://www.linkedin.com/in/iliya-valchanov-607293a6/'>Iliya Valchanov</a>.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/2-back-and-forth.mp3" length="29420060" type="audio/mpeg" />
+    <link>https://lifemathpodcast.substack.com/p/2-back-and-forth</link>
+    <itunes:image href="https://podcast.iliya.ai/images/episode-2.jpg" />
+    <itunes:author>Iskren Vankov and Iliya Valchanov</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-8492441</guid>
+    <pubDate>Mon, 10 May 2021 11:00:00 -0400</pubDate>
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-2.html" type="text/html" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-2.json" type="application/json" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-2.srt" type="application/x-subrip" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-2.vtt" type="text/vtt" />
+    <itunes:duration>2445</itunes:duration>
+    <itunes:keywords>life math, iliya valchanov, iskren vankov</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>#1 Anthology of Startup Anecdotes</itunes:title>
+    <title>#1 Anthology of Startup Anecdotes</title>
+    <itunes:summary><![CDATA[Originally called ‘The Startup Boilerplate’, this episode starts as a discussion on startupping.  There is un unexpected twist, though.  A limitation.  Iskren and Iliya must abide by the following rule: when asked a question, they must reply with a story (anecdote).  This is unexplainably constraining for our beloved hosts, as they are used to entering conversations with steady streams of theory and facts.  Throughout they visibly struggle to comply with the rule, res...]]></itunes:summary>
+    <description><![CDATA[<p>Originally called ‘The Startup Boilerplate’, this episode starts as a discussion on startupping. </p><p>There is un unexpected twist, though. </p><p>A limitation. </p><p>Iskren and Iliya must abide by the following rule: when asked a question, they must reply with a story (anecdote). </p><p>This is unexplainably constraining for our beloved hosts, as they are used to entering conversations with steady streams of theory and facts. </p><p>Throughout they visibly struggle to comply with the rule, resulting in listeners calling it: “The two AIs talking episode”. </p><p>In the end, there is a happy ending indeed – the show develops into a beautiful anthology. </p><p>Here’s S01E01 of Life Math. </p><p>***</p><p><a href='https://lifemathpodcast.substack.com'>Get on the email list and never miss an episode.</a> </p><p><a href='https://www.reddit.com/r/LifeMathPodcast/'>Discuss this episode on Reddit.</a></p><p>Connect with us directly on LinkedIn: <a href='https://www.linkedin.com/in/iskren-vankov/'>Iskren Vankov</a> and <a href='https://www.linkedin.com/in/iliya-valchanov-607293a6/'>Iliya Valchanov</a>.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></description>
+    <content:encoded><![CDATA[<p>Originally called ‘The Startup Boilerplate’, this episode starts as a discussion on startupping. </p><p>There is un unexpected twist, though. </p><p>A limitation. </p><p>Iskren and Iliya must abide by the following rule: when asked a question, they must reply with a story (anecdote). </p><p>This is unexplainably constraining for our beloved hosts, as they are used to entering conversations with steady streams of theory and facts. </p><p>Throughout they visibly struggle to comply with the rule, resulting in listeners calling it: “The two AIs talking episode”. </p><p>In the end, there is a happy ending indeed – the show develops into a beautiful anthology. </p><p>Here’s S01E01 of Life Math. </p><p>***</p><p><a href='https://lifemathpodcast.substack.com'>Get on the email list and never miss an episode.</a> </p><p><a href='https://www.reddit.com/r/LifeMathPodcast/'>Discuss this episode on Reddit.</a></p><p>Connect with us directly on LinkedIn: <a href='https://www.linkedin.com/in/iskren-vankov/'>Iskren Vankov</a> and <a href='https://www.linkedin.com/in/iliya-valchanov-607293a6/'>Iliya Valchanov</a>.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/1-anthology-of-startup-anecdotes.mp3" length="53767430" type="audio/mpeg" />
+    <link>https://lifemathpodcast.substack.com/p/anthology-of-startup-anecdotes</link>
+    <itunes:image href="https://podcast.iliya.ai/images/episode-1.jpg" />
+    <itunes:author>Iskren Vankov and Iliya Valchanov</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-8420046</guid>
+    <pubDate>Wed, 28 Apr 2021 04:00:00 -0400</pubDate>
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-1.html" type="text/html" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-1.json" type="application/json" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-1.srt" type="application/x-subrip" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-1.vtt" type="text/vtt" />
+    <itunes:duration>4473</itunes:duration>
+    <itunes:keywords>life math, startup, founders, cofounders, anecdotes</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>#0 Pilot Episode</itunes:title>
+    <title>#0 Pilot Episode</title>
+    <itunes:summary><![CDATA[Life Math is a podcast created by Iskren Vankov and Iliya Valchanov, lifelong friends turned co-founders of 3veta.com.   This is the pilot episode of Life Math. It is just under 6 minutes and will give you a sense of who we are and what to expect from us!   ***  Get on the email list and never miss an episode.  Discuss this episode on Reddit. Connect with us directly on LinkedIn: Iskren Vankov and Iliya Valchanov. 3veta3veta.com is our startup. One platform to unify your client bookings,...]]></itunes:summary>
+    <description><![CDATA[<p>Life Math is a podcast created by Iskren Vankov and Iliya Valchanov, lifelong friends turned co-founders of <a href='http://3veta.com'>3veta.com</a>. <br/><br/>This is the pilot episode of Life Math. It is just under 6 minutes and will give you a sense of who we are and what to expect from us!<br/> <br/>***<br/><br/><a href='https://lifemathpodcast.substack.com'>Get on the email list and never miss an episode.</a> </p><p><a href='https://www.reddit.com/r/LifeMathPodcast/'>Discuss this episode on Reddit.</a></p><p>Connect with us directly on LinkedIn: <a href='https://www.linkedin.com/in/iskren-vankov/'>Iskren Vankov</a> and <a href='https://www.linkedin.com/in/iliya-valchanov-607293a6/'>Iliya Valchanov</a>.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></description>
+    <content:encoded><![CDATA[<p>Life Math is a podcast created by Iskren Vankov and Iliya Valchanov, lifelong friends turned co-founders of <a href='http://3veta.com'>3veta.com</a>. <br/><br/>This is the pilot episode of Life Math. It is just under 6 minutes and will give you a sense of who we are and what to expect from us!<br/> <br/>***<br/><br/><a href='https://lifemathpodcast.substack.com'>Get on the email list and never miss an episode.</a> </p><p><a href='https://www.reddit.com/r/LifeMathPodcast/'>Discuss this episode on Reddit.</a></p><p>Connect with us directly on LinkedIn: <a href='https://www.linkedin.com/in/iskren-vankov/'>Iskren Vankov</a> and <a href='https://www.linkedin.com/in/iliya-valchanov-607293a6/'>Iliya Valchanov</a>.</p><a target="_blank" href="https://3veta.com/">3veta</a><br>3veta.com is our startup. One platform to unify your client bookings, video calls, payments &amp; more!<br><br>Disclaimer: This post contains affiliate links. If you make a purchase, I may receive a commission at no extra cost to you.<br><br>]]></content:encoded>
+    <enclosure url="https://podcast.iliya.ai/audio/0-pilot-episode.mp3" length="4232364" type="audio/mpeg" />
+    <link>https://lifemathpodcast.substack.com/p/life-math-podcast-pilot-episode</link>
+    <itunes:image href="https://podcast.iliya.ai/images/episode-0.jpg" />
+    <itunes:author>Iskren Vankov and Iliya Valchanov</itunes:author>
+    <guid isPermaLink="false">substack:post:35230410</guid>
+    <pubDate>Fri, 16 Apr 2021 09:17:58 -0400</pubDate>
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-0.html" type="text/html" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-0.json" type="application/json" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-0.srt" type="application/x-subrip" />
+    <podcast:transcript url="https://podcast.iliya.ai/transcripts/episode-0.vtt" type="text/vtt" />
+    <itunes:duration>344</itunes:duration>
+    <itunes:keywords>life math, pilot episode, iliya valchanov, iskren vankov</itunes:keywords>
+    <itunes:season>1</itunes:season>
+    <itunes:episode>0</itunes:episode>
+    <itunes:episodeType>trailer</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>

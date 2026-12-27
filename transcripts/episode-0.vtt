@@ -1,0 +1,256 @@
+WEBVTT
+
+00:00:00.540 --> 00:00:10.548
+<v Intro>Life Math - A podcast indescribably tangled; unnecessarily complex; so bad, that its good.
+
+00:00:16.039 --> 00:00:16.469
+<v Intro>Life Math.
+
+00:00:17.528 --> 00:00:20.309
+<v Iskren>Hello and welcome to Life Math's pilot episode.
+
+00:00:20.390 --> 00:00:21.460
+<v Iskren>We are your hosts.
+
+00:00:21.759 --> 00:00:22.059
+<v Iskren>I am Iskren.
+
+00:00:22.980 --> 00:00:23.809
+<v Iliya>And I'm Iliya.
+
+00:00:24.050 --> 00:00:26.300
+<v Iskren>We have known each other for a long time.
+
+00:00:26.629 --> 00:00:31.239
+<v Iskren>All the way back in school we we're competing against each other in Maths.
+
+00:00:31.519 --> 00:00:31.919
+<v Iskren>Yep.
+
+00:00:31.928 --> 00:00:36.598
+<v Iskren>We had those nerd offs, but we've been pretty close friends ever since.
+
+00:00:37.250 --> 00:00:39.479
+<v Iskren>So I'll start by saying a couple words about myself.
+
+00:00:39.560 --> 00:00:40.140
+<v Iskren>Who am I?
+
+00:00:40.549 --> 00:00:44.570
+<v Iskren>I studied Physics in Edinburgh, then at Caltech and finally at Oxford.
+
+00:00:44.840 --> 00:00:47.920
+<v Iskren>I was pretty involved with research and quantum computation.
+
+00:00:48.369 --> 00:00:49.960
+<v Iskren>I even got to publish a paper.
+
+00:00:50.399 --> 00:00:52.668
+<v Iskren>But decided academia was just not for me.
+
+00:00:53.079 --> 00:00:58.250
+<v Iskren>And at that stage, I have worked for a total of five years across several different startups.
+
+00:00:59.399 --> 00:01:01.380
+<v Iskren>So I wanted some business involvement.
+
+00:01:02.009 --> 00:01:07.799
+<v Iskren>And I started a trading company and I was there for two more years, but I kept thinking of starting something on my own.
+
+00:01:08.670 --> 00:01:10.789
+<v Iskren>And I did - together with Iliya.
+
+00:01:11.260 --> 00:01:13.478
+<v Iskren>So do you want to say a couple words about yourself?
+
+00:01:13.879 --> 00:01:14.189
+<v Iliya>Yeah.
+
+00:01:14.230 --> 00:01:17.299
+<v Iliya>Thanks for letting me speak in this podcast.
+
+00:01:17.310 --> 00:01:18.989
+<v Iliya>First amazing CV.
+
+00:01:20.629 --> 00:01:20.780
+<v Iskren>Yep.
+
+00:01:21.019 --> 00:01:22.549
+<v Iskren>Hashtag please hire me.
+
+00:01:23.468 --> 00:01:27.149
+<v Iliya>Well, let me, let me tell you a couple of words about myself.
+
+00:01:27.259 --> 00:01:38.429
+<v Iliya>They're going to be less, but still I graduated in Finance and then I took a gap year, decided to join a couple of friends in a startup focused on online courses.
+
+00:01:38.689 --> 00:01:46.659
+<v Iliya>The startup took off so I never continued my higher education and I became a co-founder of 365 Data Science.
+
+00:01:47.129 --> 00:01:53.239
+<v Iliya>And was responsible for all data science content that we created up until 2021.
+
+00:01:53.239 --> 00:02:02.569
+<v Iliya>The courses I've created or edited have more than 1 million students on Udemy and hundreds of thousands of students on the 365 Data Science platform.
+
+00:02:03.088 --> 00:02:07.280
+<v Iskren>The guy who said, Oh, my CV is a bit less, you know, I've done less.
+
+00:02:08.008 --> 00:02:10.900
+<v Iliya>Now that said, I have retired from courses now.
+
+00:02:11.219 --> 00:02:14.949
+<v Iliya>And I'm focused on a new startup called 3veta.com.
+
+00:02:16.319 --> 00:02:20.889
+<v Iliya>And, actually as Iskren mentioned, Iskren and I are co-founders at 3veta.
+
+00:02:21.679 --> 00:02:30.088
+<v Iliya>He specializes in tech and he's our CTO, while I'm more focused on the business and marketing side of things.
+
+00:02:30.969 --> 00:02:34.109
+<v Iliya>However, most of all, we are friends.
+
+00:02:34.569 --> 00:02:35.810
+<v Iliya>And what do friends do?
+
+00:02:36.419 --> 00:02:36.849
+<v Iliya>Yes.
+
+00:02:37.240 --> 00:02:39.159
+<v Iliya>They create a podcast together.
+
+00:02:41.159 --> 00:02:41.430
+<v Iskren>Yes.
+
+00:02:41.479 --> 00:02:44.509
+<v Iskren>It is known that friends who podcast together stay together.
+
+00:02:45.409 --> 00:02:46.069
+<v Iskren>It is known.
+
+00:02:46.830 --> 00:02:56.079
+<v Iskren>But enough about ourselves speaking of 3veta We initially planned this podcast as two startup guys talking about startup stuff.
+
+00:02:56.610 --> 00:03:00.378
+<v Iskren>And mostly about 3veta and our experience growing it as a business.
+
+00:03:00.520 --> 00:03:07.870
+<v Iskren>But it quickly just grew out of it, we start to experimenting with actual format of a podcast or what a podcast could be.
+
+00:03:08.219 --> 00:03:10.129
+<v Iskren>And we mostly just had fun.
+
+00:03:10.520 --> 00:03:14.120
+<v Iskren>Like we literally talked for an hour about the numbers from 1 to 10.
+
+00:03:14.360 --> 00:03:14.610
+<v Iliya>Yeah.
+
+00:03:14.610 --> 00:03:15.658
+<v Iliya>But, but not only.
+
+00:03:15.659 --> 00:03:21.430
+<v Iliya>We also had, we also had some serious discussions, like the one about responsibility.
+
+00:03:21.530 --> 00:03:27.569
+<v Iskren>We discussed a bunch of serious topics, not just responsibility, but also we talked about communication a lot.
+
+00:03:28.120 --> 00:03:30.969
+<v Iskren>Talked about various means of communication.
+
+00:03:31.179 --> 00:03:31.998
+<v Iliya>Exactly.
+
+00:03:32.000 --> 00:03:37.560
+<v Iliya>So what, what we've been trying  is how can, how can we make communication better?
+
+00:03:37.800 --> 00:03:42.710
+<v Iliya>And what we found out is that we can have conversations within conversations.
+
+00:03:43.330 --> 00:03:45.240
+<v Iskren>We made conversation-ception.
+
+00:03:45.389 --> 00:03:47.680
+<v Iliya>Yes, we decided it's too mainstream.
+
+00:03:47.680 --> 00:03:50.360
+<v Iliya>So we called it Matreska conversations.
+
+00:03:50.860 --> 00:03:51.490
+<v Iliya>But what else?
+
+00:03:51.508 --> 00:03:52.030
+<v Iliya>What else?
+
+00:03:52.049 --> 00:03:56.500
+<v Iliya>We were trying to, to, to break the fourth wall here and there.
+
+00:03:56.530 --> 00:04:06.299
+<v Iliya>Explaining why we say something, why we would have said something, basically trying to make this podcast more interactive.
+
+00:04:06.308 --> 00:04:08.840
+<v Iliya>Not about us, but about you!
+
+00:04:10.308 --> 00:04:11.689
+<v Iskren>What a marketing guy, right?
+
+00:04:13.560 --> 00:04:14.889
+<v Iskren>Um, Yeah.
+
+00:04:14.889 --> 00:04:30.930
+<v Iskren>So we also, for the startup enthusiasts among you, we also had this one episode, which we do share, um, all of our previous experiences with startups and the rule in that episode is that we have to do it only with our personal experience, anecdotes, and stories.
+
+00:04:30.939 --> 00:04:33.040
+<v Iskren>So it's all based on actual experience.
+
+00:04:33.110 --> 00:04:34.389
+<v Iliya>Unlike our other topics.
+
+00:04:34.600 --> 00:04:38.379
+<v Iliya>Where we have no experience at all and we just geek out about stuff.
+
+00:04:38.379 --> 00:04:39.800
+<v Iskren>We just like to talk.
+
+00:04:39.980 --> 00:04:40.968
+<v Iskren>We just like talk a lot.
+
+00:04:42.059 --> 00:04:46.059
+<v Iskren>So overall there's a lot of deep communication, deep talking.
+
+00:04:46.139 --> 00:04:48.319
+<v Iskren>There was a lot of complete bullshit.
+
+00:04:48.869 --> 00:04:52.949
+<v Iskren>There were lasers and sharks and shark lasers and fun stuff.
+
+00:04:53.699 --> 00:04:57.889
+<v Iskren>Overall, it's a classic podcast, two guys talking, but in all sorts of non-standard formats.
+
+00:04:58.439 --> 00:05:00.119
+<v Iskren>So why don't you give it a try?
+
+00:05:01.639 --> 00:05:02.290
+<v Iliya>I will.
+
+00:05:02.339 --> 00:05:02.619
+<v Iliya>Thank you.
+
+00:05:10.069 --> 00:05:12.798
+<v Iskren>Hello and welcome to Life Math's pilot episode.
+
+00:05:12.930 --> 00:05:14.038
+<v Iskren>We are your hosts.
+
+00:05:14.569 --> 00:05:15.129
+<v Iskren>I am Iliya.
+
+00:05:17.319 --> 00:05:17.858
+<v Iliya>You are not Iliya.
+
+00:05:33.000 --> 00:05:33.810
+<v Iliya>What a blooper.
+
+00:05:36.059 --> 00:05:38.019
+<v Iskren>I literally couldn't have scripted this.

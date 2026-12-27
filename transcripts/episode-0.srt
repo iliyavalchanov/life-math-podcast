@@ -1,0 +1,455 @@
+  1
+00:00:00,540 --> 00:00:06,429
+Intro: Life Math - A podcast
+indescribably tangled; unnecessarily
+
+2
+00:00:06,429 --> 00:00:10,548
+complex; so bad, that its good.
+
+3
+00:00:16,039 --> 00:00:16,469
+Life Math.
+
+4
+00:00:17,528 --> 00:00:20,309
+Iskren: Hello and welcome to
+Life Math's pilot episode.
+
+5
+00:00:20,390 --> 00:00:21,460
+We are your hosts.
+
+6
+00:00:21,759 --> 00:00:22,059
+I am Iskren.
+
+7
+00:00:22,980 --> 00:00:23,809
+Iliya: And I'm Iliya.
+
+8
+00:00:24,050 --> 00:00:26,300
+Iskren: We have known each
+other for a long time.
+
+9
+00:00:26,629 --> 00:00:31,239
+All the way back in school we we're
+competing against each other in Maths.
+
+10
+00:00:31,519 --> 00:00:31,919
+Yep.
+
+11
+00:00:31,928 --> 00:00:36,598
+We had those nerd offs, but we've
+been pretty close friends ever since.
+
+12
+00:00:37,250 --> 00:00:39,479
+So I'll start by saying a
+couple words about myself.
+
+13
+00:00:39,560 --> 00:00:40,140
+Who am I?
+
+14
+00:00:40,549 --> 00:00:44,570
+I studied Physics in Edinburgh, then
+at Caltech and finally at Oxford.
+
+15
+00:00:44,840 --> 00:00:47,920
+I was pretty involved with
+research and quantum computation.
+
+16
+00:00:48,369 --> 00:00:49,960
+I even got to publish a paper.
+
+17
+00:00:50,399 --> 00:00:52,668
+But decided academia was just not for me.
+
+18
+00:00:53,079 --> 00:00:57,740
+And at that stage, I have worked
+for a total of five years across
+
+19
+00:00:57,750 --> 00:00:58,250
+several different startups.
+
+20
+00:00:59,399 --> 00:01:01,380
+So I wanted some business involvement.
+
+21
+00:01:02,009 --> 00:01:06,120
+And I started a trading company and I
+was there for two more years, but I kept
+
+22
+00:01:06,120 --> 00:01:07,799
+thinking of starting something on my own.
+
+23
+00:01:08,670 --> 00:01:10,789
+And I did - together with Iliya.
+
+24
+00:01:11,260 --> 00:01:13,478
+So do you want to say a
+couple words about yourself?
+
+25
+00:01:13,879 --> 00:01:14,189
+Iliya: Yeah.
+
+26
+00:01:14,230 --> 00:01:17,299
+Thanks for letting me
+speak in this podcast.
+
+27
+00:01:17,310 --> 00:01:18,989
+First amazing CV.
+
+28
+00:01:20,629 --> 00:01:20,780
+Iskren: Yep.
+
+29
+00:01:21,019 --> 00:01:22,549
+Hashtag please hire me.
+
+30
+00:01:23,468 --> 00:01:27,149
+Iliya: Well, let me, let me tell
+you a couple of words about myself.
+
+31
+00:01:27,259 --> 00:01:34,230
+They're going to be less, but still
+I graduated in Finance and then
+
+32
+00:01:29,698 --> 00:01:38,429
+I took a gap year, decided to
+join a couple of friends in a
+
+33
+00:01:34,230 --> 00:01:38,429
+startup focused on online courses.
+
+34
+00:01:38,689 --> 00:01:43,978
+The startup took off so I never
+continued my higher education and I
+
+35
+00:01:43,980 --> 00:01:46,659
+became a co-founder of 365 Data Science.
+
+36
+00:01:47,129 --> 00:01:53,239
+And was responsible for all data science
+content that we created up until 2021.
+
+37
+00:01:53,239 --> 00:01:57,968
+The courses I've created or edited have
+more than 1 million students on Udemy
+
+38
+00:01:58,439 --> 00:02:02,569
+and hundreds of thousands of students
+on the 365 Data Science platform.
+
+39
+00:02:03,088 --> 00:02:07,280
+The guy who said, Oh, my CV is
+a bit less, you know, I've done less.
+
+40
+00:02:08,008 --> 00:02:10,900
+Iliya: Now that said, I have
+retired from courses now.
+
+41
+00:02:11,219 --> 00:02:14,949
+And I'm focused on a new
+startup called 3veta.com.
+
+42
+00:02:16,319 --> 00:02:20,889
+And, actually as Iskren mentioned,
+Iskren and I are co-founders at 3veta.
+
+43
+00:02:21,679 --> 00:02:28,050
+He specializes in tech and he's our
+CTO, while I'm more focused on the
+
+44
+00:02:28,060 --> 00:02:30,088
+business and marketing side of things.
+
+45
+00:02:30,969 --> 00:02:34,109
+However, most of all, we are friends.
+
+46
+00:02:34,569 --> 00:02:35,810
+And what do friends do?
+
+47
+00:02:36,419 --> 00:02:36,849
+Yes.
+
+48
+00:02:37,240 --> 00:02:39,159
+They create a podcast together.
+
+49
+00:02:41,159 --> 00:02:41,430
+Iskren: Yes.
+
+50
+00:02:41,479 --> 00:02:44,509
+It is known that friends who
+podcast together stay together.
+
+51
+00:02:45,409 --> 00:02:46,069
+It is known.
+
+52
+00:02:46,830 --> 00:02:51,479
+But enough about ourselves speaking
+of 3veta We initially planned
+
+53
+00:02:51,479 --> 00:02:56,079
+this podcast as two startup guys
+talking about startup stuff.
+
+54
+00:02:56,610 --> 00:03:00,378
+And mostly about 3veta and our
+experience growing it as a business.
+
+55
+00:03:00,520 --> 00:03:05,159
+But it quickly just grew out of it, we
+start to experimenting with actual format
+
+56
+00:03:05,159 --> 00:03:07,870
+of a podcast or what a podcast could be.
+
+57
+00:03:08,219 --> 00:03:10,129
+And we mostly just had fun.
+
+58
+00:03:10,520 --> 00:03:14,120
+Like we literally talked for an
+hour about the numbers from 1 to 10.
+
+59
+00:03:14,360 --> 00:03:14,610
+Iliya: Yeah.
+
+60
+00:03:14,610 --> 00:03:15,658
+But, but not only.
+
+61
+00:03:15,659 --> 00:03:19,593
+We also had, we also had some
+serious discussions, like
+
+62
+00:03:19,830 --> 00:03:21,430
+the one about responsibility.
+
+63
+00:03:21,530 --> 00:03:25,229
+We discussed a bunch of serious
+topics, not just responsibility, but
+
+64
+00:03:25,229 --> 00:03:27,569
+also we talked about communication a lot.
+
+65
+00:03:28,120 --> 00:03:30,969
+Talked about various
+means of communication.
+
+66
+00:03:31,179 --> 00:03:31,998
+Iliya: Exactly.
+
+67
+00:03:32,000 --> 00:03:37,560
+So what, what we've been trying  is how
+can, how can we make communication better?
+
+68
+00:03:37,800 --> 00:03:42,710
+And what we found out is that we can
+have conversations within conversations.
+
+69
+00:03:43,330 --> 00:03:45,240
+I: We made conversation-ception.
+
+70
+00:03:45,389 --> 00:03:47,680
+Iliya: Yes, we decided
+it's too mainstream.
+
+71
+00:03:47,680 --> 00:03:50,360
+So we called it Matreska conversations.
+
+72
+00:03:50,860 --> 00:03:51,490
+But what else?
+
+73
+00:03:51,508 --> 00:03:52,030
+What else?
+
+74
+00:03:52,049 --> 00:03:56,500
+We were trying to, to, to break
+the fourth wall here and there.
+
+75
+00:03:56,530 --> 00:04:02,389
+Explaining why we say something,
+why we would have said something,
+
+76
+00:04:02,780 --> 00:04:06,299
+basically trying to make this
+podcast more interactive.
+
+77
+00:04:06,308 --> 00:04:08,840
+Not about us, but about you!
+
+78
+00:04:10,308 --> 00:04:11,689
+Is: What a marketing guy, right?
+
+79
+00:04:13,560 --> 00:04:14,889
+Um, Yeah.
+
+80
+00:04:14,889 --> 00:04:20,079
+So we also, for the startup enthusiasts
+among you, we also had this one episode,
+
+81
+00:04:20,209 --> 00:04:24,920
+which we do share, um, all of our
+previous experiences with startups and
+
+82
+00:04:24,939 --> 00:04:28,459
+the rule in that episode is that we
+have to do it only with our personal
+
+83
+00:04:28,459 --> 00:04:30,930
+experience, anecdotes, and stories.
+
+84
+00:04:30,939 --> 00:04:33,040
+So it's all based on actual experience.
+
+85
+00:04:33,110 --> 00:04:34,389
+Iliya: Unlike our other topics.
+
+86
+00:04:34,600 --> 00:04:38,379
+Where we have no experience at all
+and we just geek out about stuff.
+
+87
+00:04:38,379 --> 00:04:39,800
+Iskren: We just like to talk.
+
+88
+00:04:39,980 --> 00:04:40,968
+We just like talk a lot.
+
+89
+00:04:42,059 --> 00:04:46,059
+So overall there's a lot of deep
+communication, deep talking.
+
+90
+00:04:46,139 --> 00:04:48,319
+There was a lot of complete bullshit.
+
+91
+00:04:48,869 --> 00:04:52,949
+There were lasers and sharks
+and shark lasers and fun stuff.
+
+92
+00:04:53,699 --> 00:04:56,670
+Overall, it's a classic podcast,
+two guys talking, but in all
+
+93
+00:04:56,670 --> 00:04:57,889
+sorts of non-standard formats.
+
+94
+00:04:58,439 --> 00:05:00,119
+So why don't you give it a try?
+
+95
+00:05:01,639 --> 00:05:02,290
+Iliya: I will.
+
+96
+00:05:02,339 --> 00:05:02,619
+Thank you.
+
+97
+00:05:10,069 --> 00:05:12,798
+Iskren: Hello and welcome to
+Life Math's pilot episode.
+
+98
+00:05:12,930 --> 00:05:14,038
+We are your hosts.
+
+99
+00:05:14,569 --> 00:05:15,129
+I am Iliya.
+
+100
+00:05:17,319 --> 00:05:17,858
+Iliya: You are not Iliya.
+
+101
+00:05:33,000 --> 00:05:33,810
+What a blooper.
+
+102
+00:05:36,059 --> 00:05:38,019
+Iskren: I literally
+couldn't have scripted this.

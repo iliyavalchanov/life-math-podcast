@@ -1,0 +1,2713 @@
+  1
+00:00:01,510 --> 00:00:03,379
+Iliya: Hello, dear listeners.
+
+2
+00:00:03,450 --> 00:00:08,089
+Your hosts are Iskren and Iliya,
+and we are very good friends
+
+3
+00:00:08,509 --> 00:00:12,470
+who later turned co-founders
+and possibly turned podcasters.
+
+4
+00:00:14,339 --> 00:00:17,379
+We wanted to do something
+special for this episode.
+
+5
+00:00:17,719 --> 00:00:22,870
+We discussed it a bit, but in the end we
+decided to go for an asynchronous format.
+
+6
+00:00:23,750 --> 00:00:25,109
+So what do I mean by that?
+
+7
+00:00:25,899 --> 00:00:29,739
+First, I will record this message,
+the one that I'm recording right
+
+8
+00:00:29,739 --> 00:00:31,780
+now, and I will send it to Iskren.
+
+9
+00:00:32,229 --> 00:00:37,869
+He will then listen to it, have a
+day or two to reply, to record his
+
+10
+00:00:38,000 --> 00:00:40,558
+reply, and then send it back to me.
+
+11
+00:00:40,960 --> 00:00:46,569
+Then I will go through his message,
+think about my response, and
+
+12
+00:00:46,570 --> 00:00:48,009
+then get back to him, and so on.
+
+13
+00:00:48,439 --> 00:00:54,024
+So overall I imagined that we will be
+recording this podcast for about 10 days.
+
+14
+00:00:54,500 --> 00:00:59,750
+I don't really believe that this will be
+the format for all episodes hereafter.
+
+15
+00:01:00,140 --> 00:01:03,728
+In fact, I'm completely sure it's
+not going to be because some of
+
+16
+00:01:03,780 --> 00:01:05,299
+the episodes are already recorded.
+
+17
+00:01:05,989 --> 00:01:13,310
+Uh, but we wanted to start with
+this unconventional format for the
+
+18
+00:01:13,319 --> 00:01:15,019
+first episode for several reasons.
+
+19
+00:01:16,310 --> 00:01:21,319
+First of all, this kind of communication
+resembles what many people are
+
+20
+00:01:21,319 --> 00:01:26,929
+doing nowadays - sending these
+asynchronous messages, voice messages
+
+21
+00:01:26,929 --> 00:01:29,728
+on Messenger, WhatsApp and so on.
+
+22
+00:01:30,000 --> 00:01:30,682
+So, this format is somewhat relatable.
+
+23
+00:01:30,682 --> 00:01:37,879
+However, it's not overused, so far.
+
+24
+00:01:39,009 --> 00:01:44,409
+Second, as I already mentioned, we have
+already recorded several other episodes.
+
+25
+00:01:45,388 --> 00:01:51,000
+And what we found out in the process is
+that we actually really enjoy getting
+
+26
+00:01:51,000 --> 00:01:53,890
+creative with the podcasting format.
+
+27
+00:01:54,640 --> 00:02:00,049
+And while we will not be inventing
+the wheel in any of these particular
+
+28
+00:02:00,069 --> 00:02:05,700
+episodes, we do believe that the
+collection of all five initial
+
+29
+00:02:05,700 --> 00:02:12,030
+episodes will be something overall
+novel for you; and, I hope special.
+
+30
+00:02:12,500 --> 00:02:14,300
+It's very special for us at least.
+
+31
+00:02:15,439 --> 00:02:21,509
+And, third and foremost, we're making
+this podcast to have fun and fun happens.
+
+32
+00:02:22,028 --> 00:02:26,179
+I have found recently that fun
+happens when you're doing something
+
+33
+00:02:26,189 --> 00:02:32,028
+new, something novel or experiencing
+something old in a new way.
+
+34
+00:02:33,468 --> 00:02:40,038
+And each of our conversations, though
+we have had many conversations in our
+
+35
+00:02:40,038 --> 00:02:45,359
+life, with this new format we have had
+a lot of fun, although we have been
+
+36
+00:02:45,360 --> 00:02:49,960
+talking to each other for 15 years or so,
+because we're doing it in a normal way.
+
+37
+00:02:52,250 --> 00:02:53,169
+So, there you have it.
+
+38
+00:02:54,110 --> 00:02:58,368
+You're already listening to the first
+episode it's called Back and Forth.
+
+39
+00:02:58,849 --> 00:03:05,180
+And based on the title you see on your
+podcast player, you will know if my
+
+40
+00:03:05,180 --> 00:03:07,879
+co-host has agreed to this naming.
+
+41
+00:03:08,300 --> 00:03:13,558
+Speaking of the devil, Iskren has
+more insights into this format
+
+42
+00:03:13,558 --> 00:03:19,099
+than me, and therefore I would
+like to welcome him to the stage.
+
+43
+00:03:20,590 --> 00:03:24,539
+Intro: Life math,
+A podcast indescribably tangled,
+
+44
+00:03:25,620 --> 00:03:30,599
+Unnecessarily complex,
+So bad, that it's good.
+
+45
+00:03:36,109 --> 00:03:36,718
+Life Math.
+
+46
+00:03:36,718 --> 00:03:37,324
+Iskren: Hello.
+
+47
+00:03:37,930 --> 00:03:39,629
+Hello and thank you for the introduction.
+
+48
+00:03:40,110 --> 00:03:42,370
+It is a coveted stage
+to speak from indeed.
+
+49
+00:03:43,319 --> 00:03:44,969
+It's almost like giving a TEDx talk.
+
+50
+00:03:45,840 --> 00:03:48,116
+It's something I will try to push
+to my friends afterwards when
+
+51
+00:03:48,340 --> 00:03:50,679
+it's done and they'll hate me for
+it, but they'll never tell me.
+
+52
+00:03:51,210 --> 00:03:54,149
+So you have introduced the
+back-and-forth format that we have
+
+53
+00:03:54,149 --> 00:03:55,810
+chosen to try for this episode.
+
+54
+00:03:56,590 --> 00:04:00,909
+And I have to say for the past couple
+of days, in preparation for it, I've
+
+55
+00:04:00,909 --> 00:04:05,899
+been feeling like this 17th century
+mathematician exchanging letters
+
+56
+00:04:05,939 --> 00:04:11,389
+with peers from France to discuss
+my latest findings in calculus.
+
+57
+00:04:12,150 --> 00:04:13,469
+I don't know how you feel about it.
+
+58
+00:04:13,830 --> 00:04:16,459
+Probably not exactly the
+same, but it's exciting times.
+
+59
+00:04:17,069 --> 00:04:18,649
+So let me dive straight into it.
+
+60
+00:04:19,149 --> 00:04:24,370
+Because we started from talking about
+this format as something also typical
+
+61
+00:04:24,370 --> 00:04:26,348
+for podcasts this back-and-forth.
+
+62
+00:04:26,928 --> 00:04:30,689
+It's more like just sending voice
+messages over WhatsApp with your friends.
+
+63
+00:04:31,079 --> 00:04:35,250
+And I think it really raises the
+question of communication in general.
+
+64
+00:04:35,420 --> 00:04:35,595
+Let's talk about communication.
+
+65
+00:04:35,595 --> 00:04:40,569
+When I say communication,
+I don't only mean verbal.
+
+66
+00:04:40,959 --> 00:04:47,439
+It can also be written like
+writing articles, books, etcetera.
+
+67
+00:04:48,310 --> 00:04:53,439
+So what I mean, I think we can reasonably
+break down communication into two
+
+68
+00:04:53,439 --> 00:04:56,649
+parts - its structure and its contents.
+
+69
+00:04:58,680 --> 00:05:02,858
+For example, if it is written
+communication, like an essay
+
+70
+00:05:03,019 --> 00:05:05,089
+or a letter, it's texts.
+
+71
+00:05:05,560 --> 00:05:10,112
+Now, text I claim is essentially
+one-dimensional because you have
+
+72
+00:05:10,112 --> 00:05:13,069
+a bunch of points to make, a
+bunch of topics to talk about.
+
+73
+00:05:14,000 --> 00:05:20,209
+In written texts, you have to structure
+them basically one after the other.
+
+74
+00:05:20,610 --> 00:05:23,939
+You structure sentence after
+sentence after sentence in a
+
+75
+00:05:23,939 --> 00:05:26,189
+straight line and that's it.
+
+76
+00:05:26,389 --> 00:05:31,709
+It's one-dimensional communication and
+similar for just chatting to somebody,
+
+77
+00:05:32,550 --> 00:05:38,098
+voice messages like this one, it is all
+one-dimensional, which is crazy because
+
+78
+00:05:38,098 --> 00:05:42,889
+when you have something complex to say,
+and you want to make many interconnections
+
+79
+00:05:42,920 --> 00:05:47,879
+between your different points, it gets
+a bit tougher to do it in one dimension.
+
+80
+00:05:49,389 --> 00:05:55,218
+Now, we, as people have figured out how
+to communicate in more than one dimension.
+
+81
+00:05:55,218 --> 00:06:00,779
+And what I mean is, for example, in
+TV shows those crime investigation
+
+82
+00:06:00,779 --> 00:06:07,490
+boards with many pictures of potential
+criminals and those strings that
+
+83
+00:06:07,490 --> 00:06:09,399
+they draw between them, etcetera.
+
+84
+00:06:09,750 --> 00:06:12,160
+So this is essentially
+two-dimensional communication.
+
+85
+00:06:12,170 --> 00:06:17,660
+If you have some, let's say, restaurant
+that some gangsters gather up and then
+
+86
+00:06:17,670 --> 00:06:23,069
+the photos of these gangsters, you
+can literally place them around that
+
+87
+00:06:23,069 --> 00:06:29,180
+restaurants photo on your criminal
+investigation board, in CSI Miami.
+
+88
+00:06:30,569 --> 00:06:33,569
+Then it's more visually clear
+how these things are connected.
+
+89
+00:06:34,858 --> 00:06:39,610
+Now let's apply this same logic to
+the one-dimensional communication
+
+90
+00:06:39,610 --> 00:06:41,259
+of speaking to somebody or text.
+
+91
+00:06:41,910 --> 00:06:43,180
+Imagine an essay.
+
+92
+00:06:43,629 --> 00:06:50,238
+You have to make those five points
+that somehow connect to each other,
+
+93
+00:06:51,928 --> 00:06:55,108
+like each to each other; and, you
+have to keep referring to them with
+
+94
+00:06:55,139 --> 00:06:58,949
+things like, as I said before, or
+as I said in chapter whichever one.
+
+95
+00:06:59,350 --> 00:07:00,339
+But it's kind of awkward.
+
+96
+00:07:01,230 --> 00:07:08,079
+Imagine if you could write an essay
+in this kind of more graphic form,
+
+97
+00:07:08,718 --> 00:07:13,689
+let's say with post-it notes where you
+write for each point that you want to
+
+98
+00:07:13,730 --> 00:07:19,040
+make, like a short paragraph, and you
+literally on a sheet of paper position
+
+99
+00:07:19,040 --> 00:07:24,480
+them, like the criminal investigation
+board in a way, which suggests how
+
+100
+00:07:24,480 --> 00:07:26,348
+they're interrelated with each other.
+
+101
+00:07:27,649 --> 00:07:32,788
+So I've been quite fascinated for awhile
+with how much of our communication happens
+
+102
+00:07:32,788 --> 00:07:39,139
+in those one-dimensional ways just takes,
+like an article or speaking to somebody,
+
+103
+00:07:39,819 --> 00:07:45,060
+while higher-dimensional communication
+could be just so much more expressive to
+
+104
+00:07:45,060 --> 00:07:52,620
+understand connections between topics,
+for example, and back to where we started
+
+105
+00:07:52,620 --> 00:07:54,670
+from this format of back-and-forth.
+
+106
+00:07:55,399 --> 00:07:58,779
+Yes, its still verbal communication,
+its still essentially one-dimensional
+
+107
+00:07:58,779 --> 00:08:03,209
+in this way that I'm saying, but I think
+it gives you a bit more flexibility.
+
+108
+00:08:03,598 --> 00:08:08,329
+That flexibility comes from
+the depth-versus-width issue.
+
+109
+00:08:08,769 --> 00:08:14,968
+So if you're talking to somebody
+real time, it's kind of a, it's
+
+110
+00:08:14,970 --> 00:08:16,389
+a depth first conversation.
+
+111
+00:08:17,129 --> 00:08:20,439
+You open a topic and you kind of go
+through it and you sort of exhaust
+
+112
+00:08:20,439 --> 00:08:20,928
+it, then you move to the next one.
+
+113
+00:08:20,939 --> 00:08:27,240
+It's very hard to keep in parallel
+many, many topics, but active not
+
+114
+00:08:27,269 --> 00:08:30,649
+like open them and then talk about
+something else and come back to it
+
+115
+00:08:30,649 --> 00:08:34,220
+later, like actively talking about
+many topics is basically impossible.
+
+116
+00:08:34,889 --> 00:08:39,809
+Whereas this way, this is precisely what
+we're doing, because you're going to make
+
+117
+00:08:40,090 --> 00:08:44,389
+several, let's say 5, 10 points; and,
+leave them open and then itll come back
+
+118
+00:08:44,389 --> 00:08:47,438
+to us; and, I'll answer each one of those.
+
+119
+00:08:48,080 --> 00:08:53,740
+So kind of in one-time-step in one
+reply, we have in parallel simultaneously
+
+120
+00:08:53,740 --> 00:08:56,009
+talked about many different topics.
+
+121
+00:08:56,480 --> 00:09:00,178
+So it's this wide, rather
+than deep, conversation.
+
+122
+00:09:01,078 --> 00:09:06,544
+And, just like this one- versus
+two-D conversation discussion that
+
+123
+00:09:06,544 --> 00:09:12,139
+I did just now, I think its just
+a way to investigate: How can we
+
+124
+00:09:12,159 --> 00:09:15,559
+communicate with the different
+structure of the communication.
+
+125
+00:09:15,570 --> 00:09:20,009
+How can we topologically change
+the way we talk to each other?
+
+126
+00:09:20,559 --> 00:09:24,394
+And, can this bring out some
+new feature of conversations?
+
+127
+00:09:24,740 --> 00:09:27,309
+For example, can we more
+easily correlate topics that
+
+128
+00:09:27,309 --> 00:09:28,818
+otherwise to be very hard to do?
+
+129
+00:09:29,340 --> 00:09:33,460
+So, Im intrigued where this is
+going to go now, because I wanted
+
+130
+00:09:33,610 --> 00:09:35,078
+to leave you with a question.
+
+131
+00:09:35,548 --> 00:09:42,740
+I have the following one -
+I personally have really wanted
+
+132
+00:09:37,429 --> 00:09:47,719
+for awhile to find out about, or
+make an app that is a communication
+
+133
+00:09:42,740 --> 00:09:47,719
+app, which is based on those ideas.
+
+134
+00:09:47,730 --> 00:09:51,750
+So essentially imagine a chat
+app like WhatsApp or Telegram or
+
+135
+00:09:51,750 --> 00:09:55,600
+whatever, which is not like the
+others, just a string of texts.
+
+136
+00:09:56,080 --> 00:10:01,970
+But, if somehow, let's say a plane
+and you can grow your topics in any
+
+137
+00:10:01,970 --> 00:10:07,509
+direction, then you can literally
+visually twist and tie different
+
+138
+00:10:07,509 --> 00:10:09,139
+conversations, different topics.
+
+139
+00:10:09,839 --> 00:10:14,938
+And for some this might sound very
+stupid, but I just really like the idea.
+
+140
+00:10:15,740 --> 00:10:18,818
+So, my question for you is,
+how does it sound to you?
+
+141
+00:10:18,899 --> 00:10:20,578
+Did I sell my startup to you?
+
+142
+00:10:20,580 --> 00:10:24,240
+Do you want to give me 1
+billion to do it or you pass?
+
+143
+00:10:25,460 --> 00:10:27,438
+Iliya: Oh man!
+So here's what happened.
+
+144
+00:10:28,659 --> 00:10:31,519
+I really entertained your startup idea.
+
+145
+00:10:31,970 --> 00:10:38,379
+I entertained so much that I got into
+this really, really deep, deep rabbit hole
+
+146
+00:10:38,379 --> 00:10:44,019
+hole where I was thinking about - Oh,
+we should totally have this way of
+
+147
+00:10:44,019 --> 00:10:48,909
+communicating with charts, like the CSI
+Miami, but then we can have line charts
+
+148
+00:10:48,909 --> 00:10:55,469
+and Venn diagrams, and we would have
+video and images and audio, and then I
+
+149
+00:10:55,519 --> 00:11:00,409
+actually created this chart and I sent
+it to you and I was so happy about it.
+
+150
+00:11:01,099 --> 00:11:09,828
+And, it was so off topic and not
+podcast friendly, like I literally had
+
+151
+00:11:10,059 --> 00:11:13,049
+to create a chart and send it to you.
+
+152
+00:11:13,279 --> 00:11:17,179
+By the way, this should be in the
+course now, in the show notes.
+
+153
+00:11:17,940 --> 00:11:22,969
+And, yeah, so that I totally
+missed the point, right?
+
+154
+00:11:23,198 --> 00:11:30,458
+So this got me thinking about what you
+said earlier about the 17th century
+
+155
+00:11:30,460 --> 00:11:32,899
+mathematicians and why we feel like them.
+
+156
+00:11:33,450 --> 00:11:39,399
+So the reason for this, why its in
+this depth-versus-breadth conversation
+
+157
+00:11:40,909 --> 00:11:48,230
+that we had, and this idea that in
+a normal conversation, usually, when
+
+158
+00:11:48,230 --> 00:11:53,529
+you converse with someone you're doing
+a bit back-and-forth in the moment,
+
+159
+00:11:54,289 --> 00:11:58,918
+then you stumble upon an idea that
+you both agree on is interesting.
+
+160
+00:11:58,918 --> 00:12:00,919
+And then you go deeper
+and deeper and deeper.
+
+161
+00:12:01,659 --> 00:12:09,070
+However, in the way that we've set this
+podcast up, I have this luxury of breadth.
+
+162
+00:12:09,529 --> 00:12:13,279
+So, I'm entertaining a bunch of ideas.
+
+163
+00:12:13,409 --> 00:12:15,578
+In the end, I like one idea a lot.
+
+164
+00:12:15,879 --> 00:12:22,700
+I get really deep into it on my own
+and then I share it in the podcast,
+
+165
+00:12:22,759 --> 00:12:31,590
+but I have missed the, the discovery
+part the part where I converse with
+
+166
+00:12:31,599 --> 00:12:36,318
+you and then, together, we reach
+this depth of the conversation.
+
+167
+00:12:37,299 --> 00:12:43,529
+Then I had this epiphany about
+the different mediums, in general.
+
+168
+00:12:43,779 --> 00:12:49,190
+So you have texts first from these
+mathematicians from 17th century,
+
+169
+00:12:49,620 --> 00:12:51,889
+and why their letters were so good.
+
+170
+00:12:51,899 --> 00:13:00,039
+As a matter of fact, Jeff Bezos, he
+bombed PowerPoints from Amazon and he
+
+171
+00:13:00,039 --> 00:13:05,009
+said - everything, all these mammals,
+we should communicate with memos.
+
+172
+00:13:05,259 --> 00:13:08,409
+They should be these five-page
+memos that you write for a week.
+
+173
+00:13:08,789 --> 00:13:12,499
+And the reason for this is that
+when you're writing something,
+
+174
+00:13:12,549 --> 00:13:16,710
+and you're thinking it through,
+you're achieving this depth.
+
+175
+00:13:21,740 --> 00:13:24,399
+Text triggers this depth.
+
+176
+00:13:24,928 --> 00:13:31,570
+So when you're writing text, it has
+a lot of depth, and you don't have
+
+177
+00:13:31,570 --> 00:13:33,119
+this with conversations, right?
+
+178
+00:13:33,360 --> 00:13:39,549
+With conversations, including podcasting,
+you have less depth, first, because
+
+179
+00:13:39,549 --> 00:13:41,259
+you don't have time to think about it.
+
+180
+00:13:41,570 --> 00:13:44,980
+I'm saying something, you were
+saying something, but we're
+
+181
+00:13:44,980 --> 00:13:46,500
+breaking this rule right now.
+
+182
+00:13:47,869 --> 00:13:51,559
+We're podcasting and we're having
+a conversation, but each one of
+
+183
+00:13:51,559 --> 00:13:57,149
+us has so much time to think about
+it, that at the end of the day, it
+
+184
+00:13:57,149 --> 00:14:01,740
+doesn't fit the format so well because
+we want to convey so many ideas.
+
+185
+00:14:02,159 --> 00:14:09,450
+Therefore, talking about this app
+should be a fire-day boot camp, instead
+
+186
+00:14:09,450 --> 00:14:12,350
+of some bacon for podcasting, right?
+
+187
+00:14:12,379 --> 00:14:17,059
+It's much better if we bounce these
+ideas off, but many of the social
+
+188
+00:14:17,070 --> 00:14:24,708
+media that are famous these days are
+actually employing this same approach.
+
+189
+00:14:24,929 --> 00:14:26,039
+For instance, Twitter.
+
+190
+00:14:26,649 --> 00:14:30,769
+Twitter has this limit of
+characters, which is limiting
+
+191
+00:14:30,769 --> 00:14:32,918
+the depth of what you're saying.
+
+192
+00:14:33,698 --> 00:14:37,370
+Thus, if you want to be more
+active, more vocal, you have to
+
+193
+00:14:37,370 --> 00:14:39,789
+write many, many smaller ideas.
+
+194
+00:14:40,458 --> 00:14:47,360
+It could be a bigger idea, but you can't
+explain it so well so it's much harder
+
+195
+00:14:47,360 --> 00:14:51,730
+to articulate it, let's say in Twitter.
+
+196
+00:14:53,580 --> 00:14:56,710
+That's why it's interesting
+because it has a limitation.
+
+197
+00:14:57,178 --> 00:15:02,690
+And then you have Instagram where
+the limitation is a photo, right?
+
+198
+00:15:02,710 --> 00:15:07,840
+You have to add a photo to
+whatever you're thinking.
+
+199
+00:15:08,308 --> 00:15:13,210
+You can add some text on background,
+but that's not how Instagram is used.
+
+200
+00:15:14,529 --> 00:15:17,960
+And, you have other media, like TikTok.
+
+201
+00:15:18,279 --> 00:15:24,009
+TikTok you have to create a video
+and this is your limitation, and then
+
+202
+00:15:24,860 --> 00:15:31,019
+theres extreme breadth, but little depth
+because the videos are of limited length.
+
+203
+00:15:33,849 --> 00:15:37,330
+When you're thinking about this
+app, you're not inventing the wheel,
+
+204
+00:15:37,340 --> 00:15:38,820
+we're not inventing the wheel.
+
+205
+00:15:39,720 --> 00:15:45,528
+All these modern social media
+are doing exactly distinct.
+
+206
+00:15:46,000 --> 00:15:50,200
+Now, what is interesting
+though, to me, is that you can
+
+207
+00:15:50,200 --> 00:15:52,769
+try to manipulate each medium.
+
+208
+00:15:53,100 --> 00:15:57,958
+For instance, when writing texts,
+you can use different phones, you
+
+209
+00:15:57,960 --> 00:16:01,500
+can use bold which everybody
+knows means very important.
+
+210
+00:16:01,850 --> 00:16:07,210
+You can use CAPS, which is as
+if you're shouting, and you can
+
+211
+00:16:07,289 --> 00:16:09,619
+underline something as well.
+
+212
+00:16:10,730 --> 00:16:17,149
+When you're using this in a skillful
+way, I'm seeing this written text
+
+213
+00:16:17,720 --> 00:16:22,688
+as if I dont know a character from
+stranger things trying to break
+
+214
+00:16:22,700 --> 00:16:24,208
+through the wall, I don't know.
+
+215
+00:16:24,349 --> 00:16:29,408
+You can see this text that is choking,
+being on the paper, because it's
+
+216
+00:16:29,419 --> 00:16:31,509
+trying to articulate so much more.
+
+217
+00:16:32,350 --> 00:16:36,389
+And I think this is another
+dimensionality to text, in the same
+
+218
+00:16:36,399 --> 00:16:43,198
+way, you can say the same for voice
+messages and speaking as a whole.
+
+219
+00:16:43,539 --> 00:16:48,428
+If somebody's speaking very, very
+softly to you and coming closer to
+
+220
+00:16:48,429 --> 00:16:50,669
+your ear and you're like - Hi, Iskren.
+
+221
+00:16:51,539 --> 00:16:52,889
+Let me tell you something.
+
+222
+00:16:52,970 --> 00:16:55,340
+And it's as if they're
+telling you a secret, right?
+
+223
+00:16:56,159 --> 00:16:58,219
+This is a very popular sales approach.
+
+224
+00:16:58,549 --> 00:17:05,259
+This is how you make people feel more
+exclusive, like they're going to learn
+
+225
+00:17:05,278 --> 00:17:07,329
+something that nobody else knows.
+
+226
+00:17:07,838 --> 00:17:12,519
+Or, on the other hand, somebody may
+be shouting and they may be very
+
+227
+00:17:12,519 --> 00:17:17,548
+aggravated, and they may be angry, but
+you can tell just from their voice.
+
+228
+00:17:19,039 --> 00:17:26,279
+In this way, by speaking in a lower pitch,
+higher pitch, deeper voice, whatever this
+
+229
+00:17:26,279 --> 00:17:32,789
+is just voice trying to break through
+and be like: I'm more than a voice.
+
+230
+00:17:33,410 --> 00:17:37,059
+Im gestures and I'm
+emotions and this and that.
+
+231
+00:17:37,348 --> 00:17:40,419
+We're very accustomed to do
+so we don't really realize it.
+
+232
+00:17:41,240 --> 00:17:46,439
+Overall, what this means to me is that
+the podcast we're doing right now, this
+
+233
+00:17:46,479 --> 00:17:52,579
+episode, not podcast but this episode
+that we're doing, is we're trying to
+
+234
+00:17:52,589 --> 00:18:00,328
+break away from this podcast form,
+which is strange at the same time fun
+
+235
+00:18:00,400 --> 00:18:06,378
+much harder than I expected, because
+I want to explore so many ideas.
+
+236
+00:18:07,440 --> 00:18:14,169
+What's happening to me in the process
+of recording this message, and thinking
+
+237
+00:18:14,249 --> 00:18:19,615
+about the format as a whole, is I
+want to write an article in which I
+
+238
+00:18:19,730 --> 00:18:22,847
+explained my idea about the charts.
+
+239
+00:18:22,847 --> 00:18:28,259
+The one I created the chart
+and the photos and everything.
+
+240
+00:18:28,269 --> 00:18:34,989
+At the same time, I want to have
+this voice message, but I want to
+
+241
+00:18:35,170 --> 00:18:36,578
+see you while I'm telling you this.
+
+242
+00:18:36,700 --> 00:18:39,059
+I want to get your emotions in everything.
+
+243
+00:18:40,009 --> 00:18:43,069
+When we're recording a podcast,
+we're usually seeing each other
+
+244
+00:18:43,109 --> 00:18:45,009
+through some video conferencing, too.
+
+245
+00:18:45,049 --> 00:18:52,019
+And finally, what I realized is that,
+together with my strife for efficiency,
+
+246
+00:18:52,469 --> 00:18:56,539
+I want to create these thoughts and
+I want to have them written down.
+
+247
+00:18:56,589 --> 00:18:58,398
+I want them in podcast form.
+
+248
+00:18:58,450 --> 00:19:05,459
+I want a short form for the podcast
+and then a longer form for club house.
+
+249
+00:19:05,829 --> 00:19:10,279
+And then I want to make a video
+of myself talking about it.
+
+250
+00:19:10,420 --> 00:19:12,319
+Then I want to have
+highlights from this video.
+
+251
+00:19:12,640 --> 00:19:19,419
+So a much better app idea, I believe
+would be one which you create one piece of
+
+252
+00:19:19,450 --> 00:19:23,459
+content and it uses AI and all of these.
+
+253
+00:19:24,779 --> 00:19:31,378
+Of course, that's not how AI
+works, but let's say it does create
+
+254
+00:19:31,470 --> 00:19:33,898
+content for all types of mediums.
+
+255
+00:19:33,898 --> 00:19:41,200
+And then you have one place where all your
+audience and everybody could be like: Hmm,
+
+256
+00:19:41,480 --> 00:19:47,788
+I want to get the text or I want to get
+the video, or I want to get whatever else.
+
+257
+00:19:47,900 --> 00:19:49,089
+I want to have the whole thing.
+
+258
+00:19:49,128 --> 00:19:50,450
+I want the roll cut.
+
+259
+00:19:50,450 --> 00:19:55,970
+I don't want you to cut anything for
+me, OR I just want the highlights.
+
+260
+00:19:56,519 --> 00:19:58,549
+So what do you think about that?
+
+261
+00:19:59,119 --> 00:20:00,819
+Does this beat your initial idea?
+
+262
+00:20:02,339 --> 00:20:06,318
+Iskren: In this episode, Iliya
+described my app idea as quote-unquote:
+
+263
+00:20:06,410 --> 00:20:08,500
+best idea of the month of March.
+
+264
+00:20:09,980 --> 00:20:15,240
+From the creators of best idea of
+the month of March, now we present
+
+265
+00:20:15,299 --> 00:20:17,689
+our actual product 3veta.com.
+
+266
+00:20:17,689 --> 00:20:21,230
+It is a platform designed to
+assist you in your numerous
+
+267
+00:20:21,240 --> 00:20:23,659
+back-and-forths with various clients.
+
+268
+00:20:24,519 --> 00:20:28,349
+Jake wants to ask you just one quick
+question, which ends up being a half an
+
+269
+00:20:28,349 --> 00:20:33,470
+hour call of him using your expertise
+for free, or you give a zoom consultation
+
+270
+00:20:33,470 --> 00:20:35,430
+to Anna, and she never ended up paying.
+
+271
+00:20:35,430 --> 00:20:38,079
+So you have to follow up
+with five different emails
+
+272
+00:20:38,469 --> 00:20:39,888
+to actually pay the invoice.
+
+273
+00:20:40,358 --> 00:20:41,440
+No more.
+
+274
+00:20:42,420 --> 00:20:45,949
+3veta.com is an integrated
+platform in which payments are
+
+275
+00:20:45,960 --> 00:20:47,890
+directly integrated with meetings.
+
+276
+00:20:48,470 --> 00:20:51,839
+This means that friends of friends of
+friends who want to pick your brain
+
+277
+00:20:51,859 --> 00:20:56,638
+should now first book a spot, pay for
+it, and only then get the chance to
+
+278
+00:20:56,638 --> 00:20:58,689
+actually talk to you and waste your time.
+
+279
+00:20:59,028 --> 00:21:00,179
+So, why don't you give it a try?
+
+280
+00:21:00,240 --> 00:21:02,750
+Go to 3veta.com now?
+
+281
+00:21:02,809 --> 00:21:07,609
+[back to the show]
+Hello and welcome back
+
+282
+00:21:05,019 --> 00:21:07,609
+to our back-and-forth.
+
+283
+00:21:08,848 --> 00:21:12,740
+I actually wanted to start this message by
+saying that, actually, this back-and-forth
+
+284
+00:21:12,740 --> 00:21:18,219
+format for a podcast has turned out
+to be quite complex to do because Ive
+
+285
+00:21:18,219 --> 00:21:20,650
+done it before with text messages.
+
+286
+00:21:21,109 --> 00:21:26,169
+And, even though we got to hundreds of
+messages per person per reply, it was
+
+287
+00:21:26,179 --> 00:21:30,769
+still quite manageable because you see
+them, you replied to each one of them
+
+288
+00:21:31,558 --> 00:21:34,240
+and you forget them; you don't look back.
+
+289
+00:21:34,670 --> 00:21:39,380
+Whereas, with the voice messages,
+I listened to 10-minute response
+
+290
+00:21:40,079 --> 00:21:42,959
+and then I forgot the beginning.
+
+291
+00:21:44,069 --> 00:21:47,420
+So, it's kind of hard to reply to all
+of your points in a consistent manner.
+
+292
+00:21:47,469 --> 00:21:50,309
+And I've gotten to the point of
+having to take notes of what I
+
+293
+00:21:50,309 --> 00:21:52,230
+want to say and what you've said.
+
+294
+00:21:52,990 --> 00:21:56,469
+At this point, is it truly
+just voice communication
+
+295
+00:21:56,539 --> 00:21:57,869
+when I have to write it down?
+
+296
+00:21:58,269 --> 00:22:00,750
+It's kind of like you
+sent me points, as well.
+
+297
+00:22:01,019 --> 00:22:06,410
+So yeah, just getting a bit hard,
+perhaps we should reduce the time that
+
+298
+00:22:06,410 --> 00:22:11,519
+each one of us speaks maybe for half
+that time, so it's more manageable.
+
+299
+00:22:11,519 --> 00:22:12,519
+It's parceled up.
+
+300
+00:22:13,380 --> 00:22:14,128
+We can try that.
+
+301
+00:22:14,128 --> 00:22:16,410
+On that topic, I'll try to
+make it a bit shorter today.
+
+302
+00:22:17,299 --> 00:22:21,868
+First, you brought up this discussion
+about depth-versus-breadth, and I'm
+
+303
+00:22:21,880 --> 00:22:23,368
+very happy about this discussion.
+
+304
+00:22:23,429 --> 00:22:25,449
+I love the depth-versus-breadth
+discussion.
+
+305
+00:22:26,019 --> 00:22:26,910
+Let's jump into it.
+
+306
+00:22:27,680 --> 00:22:32,439
+Your point was that text has a certain
+depth to it because writing text
+
+307
+00:22:32,439 --> 00:22:34,170
+takes a lot of research behind it.
+
+308
+00:22:35,049 --> 00:22:39,849
+You really explore some topic very deeply
+and take this quite intrinsically deep.
+
+309
+00:22:40,160 --> 00:22:46,608
+Whereas, conversations, live conversations
+are quite intrinsically shallow because
+
+310
+00:22:46,618 --> 00:22:51,079
+you can't really go super deep in a
+casual conversation, and they tend to be
+
+311
+00:22:51,079 --> 00:22:54,829
+wider because you talk about different
+topics you change the topic quite often,
+
+312
+00:22:55,829 --> 00:23:00,420
+and that this format now, it's kind of
+a conversation which is supposed to be
+
+313
+00:23:00,420 --> 00:23:07,659
+shallow, but we make it deep by having all
+this time to prepare and this in-between.
+
+314
+00:23:08,750 --> 00:23:12,200
+Now on this point, I just want to
+say that in the depth-versus-breadth
+
+315
+00:23:12,200 --> 00:23:17,309
+conversation, I always see them
+not as the ends of a spectrum.
+
+316
+00:23:17,309 --> 00:23:23,589
+So something is not, it doesn't
+lie somewhere between deep and wide,
+
+317
+00:23:23,699 --> 00:23:25,398
+and it's either one or the other.
+
+318
+00:23:26,190 --> 00:23:34,190
+For me, they are orthogonal . Depth has
+deeper shallow on its two ends and wide.
+
+319
+00:23:34,480 --> 00:23:38,829
+Width has wide and narrows on its two
+ends, and it's actually a plane so
+
+320
+00:23:38,829 --> 00:23:41,210
+something can be any combination of them.
+
+321
+00:23:41,210 --> 00:23:48,589
+So something can be both very wide and
+very deep, or it can be a very shallow.
+
+322
+00:23:49,240 --> 00:23:52,359
+But very wide or very
+shallow and very narrow.
+
+323
+00:23:53,089 --> 00:24:00,618
+Any of those are valid combinations and
+also unrealized breadth still counts.
+
+324
+00:24:00,618 --> 00:24:06,960
+What I mean is, if talking about some
+topic, there are many possible avenues to
+
+325
+00:24:07,140 --> 00:24:12,140
+talk about it and the author considered
+all of them very carefully, very
+
+326
+00:24:12,140 --> 00:24:18,959
+in-depth, and decided to only go for
+one or two of those possible avenues.
+
+327
+00:24:19,720 --> 00:24:25,359
+The researching text might be not very
+wide, not appear wide, but it was this
+
+328
+00:24:25,359 --> 00:24:31,979
+very cautious choice to not include
+the other possible widenings because
+
+329
+00:24:31,979 --> 00:24:33,380
+they're not worth it for some reason.
+
+330
+00:24:33,869 --> 00:24:37,249
+I think that will still count as
+width because you have thought
+
+331
+00:24:37,249 --> 00:24:41,398
+about it, then you decided it's
+not good enough content to include
+
+332
+00:24:41,400 --> 00:24:42,950
+it, but youve thought about it.
+
+333
+00:24:44,099 --> 00:24:46,799
+In this format that we're doing, I
+think, there's a lot of this because
+
+334
+00:24:47,779 --> 00:24:49,460
+you listen to the other ones recording.
+
+335
+00:24:49,700 --> 00:24:56,190
+You realize that there's a million things
+you could say, and then you discard most
+
+336
+00:24:56,190 --> 00:24:57,829
+of them because there's not enough time.
+
+337
+00:24:58,740 --> 00:25:01,919
+But, this process of
+discarding is very conscious.
+
+338
+00:25:02,009 --> 00:25:04,432
+I discarded it for a particular
+reason now because I didn't have
+
+339
+00:25:04,519 --> 00:25:05,950
+the time to think about them.
+
+340
+00:25:06,950 --> 00:25:11,679
+I think, this way, this format has
+both the depth and the breadth.
+
+341
+00:25:11,888 --> 00:25:13,955
+It's not one or the other.
+
+342
+00:25:13,955 --> 00:25:14,769
+That's kind of the beauty of it.
+
+343
+00:25:15,890 --> 00:25:20,099
+Now, back to what you were saying
+about other ways to increase the
+
+344
+00:25:20,929 --> 00:25:22,298
+dimensionality of communication.
+
+345
+00:25:22,940 --> 00:25:27,128
+For example, the voice loudness,
+when you're speaking softly to the
+
+346
+00:25:27,130 --> 00:25:30,859
+microphone, honestly, it was a bit
+creepy, but okay, I'll let it slide.
+
+347
+00:25:31,549 --> 00:25:36,190
+So this or the intonation and
+how they're quite voice-specific.
+
+348
+00:25:37,299 --> 00:25:39,759
+But they have their
+[inaudible] and texts, as well.
+
+349
+00:25:39,940 --> 00:25:43,144
+Using bold or italic and
+they're kind of this one-to-one
+
+350
+00:25:43,400 --> 00:25:44,410
+correspondence, supposedly.
+
+351
+00:25:44,410 --> 00:25:47,808
+Then, what about gesticulation?
+
+352
+00:25:49,029 --> 00:25:52,419
+Now in Italy there's a lot of
+gesticulation going on, but this also
+
+353
+00:25:52,420 --> 00:25:57,319
+seems to be a soft problem to some
+extent because there's emojis nowadays
+
+354
+00:25:57,359 --> 00:26:01,888
+and they're supposed to their job is to
+express those emotions that your facial
+
+355
+00:26:01,888 --> 00:26:05,759
+expression, or your hand-waving expresses.
+
+356
+00:26:06,230 --> 00:26:13,628
+It seems like written and spoken
+communication is converging to this
+
+357
+00:26:13,630 --> 00:26:16,388
+common core of just raw communication.
+
+358
+00:26:17,459 --> 00:26:21,169
+Now, I would like to dissect
+communication in a different way.
+
+359
+00:26:21,400 --> 00:26:28,019
+So far, we have considered communication
+as deep-versus-wide or written-versus-
+
+360
+00:26:28,019 --> 00:26:31,769
+spoken or higher-versus-lower dimensional.
+
+361
+00:26:32,150 --> 00:26:38,318
+Now, I would like to discuss communication
+based on who it's meant for: the target
+
+362
+00:26:38,319 --> 00:26:43,548
+audience because it's very core for
+the difference in, now my suggestion
+
+363
+00:26:43,548 --> 00:26:47,730
+for an app, let's say, and yours, I
+think what you're seeing is quite cool.
+
+364
+00:26:47,769 --> 00:26:48,599
+It makes sense.
+
+365
+00:26:49,250 --> 00:26:53,349
+It's an extension of pre-quick
+destination to those tools you use
+
+366
+00:26:53,349 --> 00:26:59,519
+for automated posting on various
+media and just content dissemination.
+
+367
+00:27:00,058 --> 00:27:02,809
+This is just the way to
+make this much, much better.
+
+368
+00:27:03,400 --> 00:27:06,390
+But the thing is that you see
+the whole conversation, the whole
+
+369
+00:27:06,390 --> 00:27:11,449
+communication, from the point
+of view of mass social media.
+
+370
+00:27:12,148 --> 00:27:16,689
+Whereas, what I meant is more private
+one-to-one communication, assisting
+
+371
+00:27:16,730 --> 00:27:22,660
+private one-to-one communication,
+in this private messaging space.
+
+372
+00:27:22,869 --> 00:27:25,619
+I don't really see a lot of
+variety because all of those
+
+373
+00:27:25,619 --> 00:27:31,079
+apps, like Messenger and WhatsApp,
+etcetera, are quite the same.
+
+374
+00:27:31,089 --> 00:27:35,359
+There isn't really this
+higher-dimensionality of communication
+
+375
+00:27:35,359 --> 00:27:38,549
+as an option, whereas in the mass
+media where the target of the
+
+376
+00:27:38,549 --> 00:27:43,190
+messages, just a list of people, I
+agree that there are many of them.
+
+377
+00:27:43,650 --> 00:27:47,659
+That's actually why I liked, back
+in the day, Snapchat, because it was
+
+378
+00:27:47,700 --> 00:27:52,299
+trying to introduce anything, anything
+novel into one-to-one communication.
+
+379
+00:27:53,058 --> 00:27:56,339
+And, I cant really even think of
+another example, something interesting
+
+380
+00:27:56,349 --> 00:28:00,950
+or different happening to one-to-one
+communication in terms of tech.
+
+381
+00:28:01,378 --> 00:28:02,700
+So that's where I was pointing to.
+
+382
+00:28:03,029 --> 00:28:07,409
+And, I agree that what I was saying
+would make perhaps less sense for
+
+383
+00:28:07,709 --> 00:28:12,378
+mass communication, that's why,
+like your suggestion, its entirely
+
+384
+00:28:12,410 --> 00:28:14,279
+targeted towards mass media.
+
+385
+00:28:14,859 --> 00:28:17,930
+That's how they differ in this very
+important way: one is targeted at
+
+386
+00:28:17,930 --> 00:28:22,939
+one-to-one [or a couple of friends]
+speaking, the other one is for
+
+387
+00:28:23,480 --> 00:28:27,789
+posting on some sort of newsfeed
+kind of shooting into the void
+
+388
+00:28:28,299 --> 00:28:29,549
+and waiting for people to read it.
+
+389
+00:28:31,410 --> 00:28:32,450
+That's how they differ.
+
+390
+00:28:32,549 --> 00:28:39,078
+That's how, that's why I cant really
+compare them directly and maybe they're
+
+391
+00:28:39,079 --> 00:28:42,470
+the two sides of the same coin - one
+targeting private communication,
+
+392
+00:28:42,529 --> 00:28:44,470
+one targeting public posting.
+
+393
+00:28:46,048 --> 00:28:47,699
+Anyway, enough about those apps.
+
+394
+00:28:48,368 --> 00:28:50,819
+I was trying to make this message shorter.
+
+395
+00:28:50,950 --> 00:28:52,669
+It's only marginally so.
+
+396
+00:28:52,710 --> 00:28:54,640
+So, I want to close
+with one final thought.
+
+397
+00:28:55,990 --> 00:28:56,898
+How about this?
+
+398
+00:28:56,940 --> 00:29:01,660
+What about a new format for our
+next cant even say episode at this
+
+399
+00:29:01,670 --> 00:29:04,089
+point, our next exchange of thoughts?
+
+400
+00:29:04,480 --> 00:29:08,079
+What about we physically,
+literally exchange letters?
+
+401
+00:29:08,119 --> 00:29:13,789
+We have pen and paper and complete
+freedom to express anything you want.
+
+402
+00:29:13,890 --> 00:29:17,419
+You can draw, you can paint,
+you can write, you can have
+
+403
+00:29:17,429 --> 00:29:18,859
+diagrams, you can have anything.
+
+404
+00:29:19,519 --> 00:29:23,849
+Now, this will probably not happen
+because for obvious reasons of
+
+405
+00:29:24,170 --> 00:29:26,490
+having to write a letter and mail it.
+
+406
+00:29:27,789 --> 00:29:32,339
+But do you think, in theory, if it
+was super easy to actually do it,
+
+407
+00:29:32,638 --> 00:29:36,950
+do you think it would contribute to
+our communication that this freedom
+
+408
+00:29:36,950 --> 00:29:38,828
+of just the blank sheet of paper?
+
+409
+00:29:39,880 --> 00:29:40,919
+Iliya: Oh, yes.
+
+410
+00:29:41,378 --> 00:29:44,369
+Yes, man!
+This idea with the letters.
+
+411
+00:29:44,609 --> 00:29:47,150
+It's one of the better ideas I've heard.
+
+412
+00:29:47,150 --> 00:29:52,148
+It's probably the best idea of the
+month of March I have heard so far.
+
+413
+00:29:54,119 --> 00:29:55,480
+I really want to do it.
+
+414
+00:29:55,690 --> 00:29:59,349
+I already have an idea
+how I want to do it.
+
+415
+00:29:59,349 --> 00:30:04,200
+Once we visit you in Rome, I
+really want to do it in person.
+
+416
+00:30:04,470 --> 00:30:05,859
+We're going to exchange letters.
+
+417
+00:30:05,900 --> 00:30:11,359
+We're going to hand them out to each
+other, if you wish, we can have some walks
+
+418
+00:30:12,779 --> 00:30:18,410
+to seal them, but what's most important
+is that I have to read whatever you write
+
+419
+00:30:18,480 --> 00:30:25,295
+in and you have to read whatever I write,
+and this is going to be a podcast episode.
+
+420
+00:30:26,529 --> 00:30:31,740
+Okay, to answer all your other
+points, first of all, I can't help
+
+421
+00:30:31,750 --> 00:30:35,299
+but mention that emojis I hate them.
+
+422
+00:30:35,699 --> 00:30:36,559
+They're very useful.
+
+423
+00:30:36,559 --> 00:30:42,789
+I hear a friend of ours, a speech
+therapist she told us that children
+
+424
+00:30:43,279 --> 00:30:49,959
+find emojis very useful because they
+can learn what emotions are, and they
+
+425
+00:30:49,960 --> 00:30:54,609
+can say this is a happy person, this is
+a sad person, this is an angry person.
+
+426
+00:30:54,609 --> 00:30:56,779
+So it's very good for
+the development children.
+
+427
+00:30:57,289 --> 00:31:01,529
+However, to me emojis
+they're not gestures.
+
+428
+00:31:01,569 --> 00:31:02,710
+They're not emotions.
+
+429
+00:31:02,900 --> 00:31:06,029
+To me, emojis are a whole new language.
+
+430
+00:31:06,380 --> 00:31:12,241
+People use them in this whole
+new way, which is not what
+
+431
+00:31:12,241 --> 00:31:13,960
+the emojis were intended for.
+
+432
+00:31:14,339 --> 00:31:15,529
+It's not bad.
+
+433
+00:31:16,349 --> 00:31:21,099
+However, they shouldn't be treated
+as something else because you can
+
+434
+00:31:21,099 --> 00:31:23,388
+basically say sentences with emojis.
+
+435
+00:31:23,419 --> 00:31:25,019
+So, it's a language of sorts.
+
+436
+00:31:26,558 --> 00:31:33,000
+Okay, now onto the apps
+and the business ideas.
+
+437
+00:31:34,039 --> 00:31:38,279
+What you said about Snapchat
+is that it was this innovation
+
+438
+00:31:38,289 --> 00:31:40,630
+in one-to-one messaging.
+
+439
+00:31:41,219 --> 00:31:46,818
+And, now that I think about it,
+the demise of Snapchat was Snapchat
+
+440
+00:31:46,949 --> 00:31:50,199
+trying to be one of the many.
+
+441
+00:31:50,700 --> 00:31:55,648
+This is what broke the whole
+Snapchat experience, as well as,
+
+442
+00:31:55,660 --> 00:31:59,809
+you make a Snapchat for someone, and
+you're like: Oh, it's not worth it.
+
+443
+00:32:00,519 --> 00:32:04,128
+Oh, this Snapchatting just for one person,
+I'm going to send it to 10 other people.
+
+444
+00:32:04,480 --> 00:32:04,900
+I don't know.
+
+445
+00:32:05,019 --> 00:32:09,660
+It breaks the whole one-V-one
+idea, but I get you.
+
+446
+00:32:09,660 --> 00:32:12,950
+Then I was thinking about my
+idea where the one with many and
+
+447
+00:32:12,950 --> 00:32:17,990
+the social media aspect, and I
+realized that podcast is exactly
+
+448
+00:32:18,009 --> 00:32:20,638
+the sweet spot in between those two.
+
+449
+00:32:20,950 --> 00:32:26,319
+So it's a one-V-one conversation,
+which is meant for one of the
+
+450
+00:32:26,319 --> 00:32:29,009
+many, or better to remain.
+
+451
+00:32:29,200 --> 00:32:31,669
+So that's why it's so interesting.
+
+452
+00:32:31,700 --> 00:32:32,779
+That's why it's so different.
+
+453
+00:32:33,869 --> 00:32:42,519
+We'll see now, if these variations
+of one-V-one conversations that
+
+454
+00:32:42,878 --> 00:32:49,839
+we've been talking about are actually
+suitable for this two remaining format.
+
+455
+00:32:51,138 --> 00:32:56,339
+To finish off, I want to go back
+to the breadth-versus-depth topic.
+
+456
+00:32:56,808 --> 00:33:02,279
+You're right in that whenever you're
+talking about something in this kind
+
+457
+00:33:02,279 --> 00:33:08,019
+of format, like writing and so on, the
+writer or the person who is initiating
+
+458
+00:33:08,019 --> 00:33:15,690
+these thoughts, they have to choose
+the best ideas and talk about them.
+
+459
+00:33:16,028 --> 00:33:18,259
+This is something which bugs
+me a lot because I want to
+
+460
+00:33:18,259 --> 00:33:19,950
+talk about all the ideas.
+
+461
+00:33:20,710 --> 00:33:25,220
+However, youre right that we
+have to discard some of them.
+
+462
+00:33:26,970 --> 00:33:29,138
+Believe me, I completely understand you.
+
+463
+00:33:29,170 --> 00:33:32,859
+The plane that you
+explained it was perfect.
+
+464
+00:33:32,888 --> 00:33:35,278
+I have no conflict with that, whatsoever.
+
+465
+00:33:36,378 --> 00:33:38,400
+This is breadth-versus-depth in topics.
+
+466
+00:33:38,430 --> 00:33:41,609
+So our topic has some depth,
+our topic has some breadth.
+
+467
+00:33:41,730 --> 00:33:44,939
+A conversation has some depth, a
+thought conversation has some depth.
+
+468
+00:33:45,929 --> 00:33:51,119
+However, there is this other
+side to it, which I really like.
+
+469
+00:33:51,410 --> 00:33:55,189
+Its the depth and breadth
+of the fourth process.
+
+470
+00:33:56,519 --> 00:33:58,269
+This is something I
+actually learned from you.
+
+471
+00:33:58,690 --> 00:34:05,159
+It's a very famous in IT, in
+computer science, that you have
+
+472
+00:34:05,598 --> 00:34:07,410
+depth search and breadth search.
+
+473
+00:34:07,859 --> 00:34:13,230
+Yeah, I was about to explain
+it, but please explain to the
+
+474
+00:34:13,269 --> 00:34:14,969
+audience, what is the difference?
+
+475
+00:34:15,010 --> 00:34:18,679
+Because this is something that
+really impacted me and I've been
+
+476
+00:34:18,699 --> 00:34:20,309
+thinking about it ever since.
+
+477
+00:34:21,780 --> 00:34:21,789
+* * * * * * * * * * * * * * * * * * * *
+Are
+
+478
+00:34:24,809 --> 00:34:27,639
+Iskren: you tired from the
+back-and-forth of your work-life?
+
+479
+00:34:28,108 --> 00:34:34,019
+Have you always wanted to start something
+novel, something cool, something yours?
+
+480
+00:34:34,849 --> 00:34:39,750
+Well, if it requires a paid only
+meeting, look no further than 3veta.com.
+
+481
+00:34:40,269 --> 00:34:44,438
+3veta is the go-to solution
+for meeting clients online.
+
+482
+00:34:44,929 --> 00:34:49,539
+On top of that, Iskren and I
+are co-founders at 3veta.com.
+
+483
+00:34:49,630 --> 00:34:53,579
+So if you want to help this
+podcast, please help the 3veta.
+
+484
+00:34:54,309 --> 00:34:56,139
+Let me go back to the beginning then.
+
+485
+00:34:56,949 --> 00:35:01,478
+Do you know someone that is tired from
+the back-and-forth of their work-life?
+
+486
+00:35:02,230 --> 00:35:04,548
+Have they always wanted
+to try something novel,
+
+487
+00:35:05,949 --> 00:35:07,409
+something cool, something theirs?
+
+488
+00:35:08,570 --> 00:35:10,250
+Redirect them to 3veta.com.
+
+489
+00:35:11,139 --> 00:35:14,699
+Otherwise, we'll have to insert
+some real words inside the podcast,
+
+490
+00:35:15,309 --> 00:35:16,809
+and nobody wants to do that.
+
+491
+00:35:22,389 --> 00:35:25,389
+Iskren: Okay, best idea
+of the month of March.
+
+492
+00:35:25,690 --> 00:35:26,809
+I'll print this.
+
+493
+00:35:26,880 --> 00:35:28,230
+I'll make some posters.
+
+494
+00:35:28,460 --> 00:35:30,650
+I'll make a little statuette, perhaps.
+
+495
+00:35:31,019 --> 00:35:31,500
+I love it.
+
+496
+00:35:32,710 --> 00:35:36,889
+I was actually sure you would hate the
+idea of exchanging physical letters,
+
+497
+00:35:37,429 --> 00:35:41,610
+being the guy who generally prefers
+digital solutions, like Kindle over
+
+498
+00:35:41,610 --> 00:35:43,384
+paper books and stuff like that.
+
+499
+00:35:43,679 --> 00:35:46,759
+But, if I get your attention, then
+it must be a really good idea.
+
+500
+00:35:47,090 --> 00:35:47,650
+Interesting.
+
+501
+00:35:49,099 --> 00:35:53,648
+Oh, so if doing this podcast was
+not enough of a bromance, now those
+
+502
+00:35:53,659 --> 00:35:56,050
+letters, it definitely is going to be.
+
+503
+00:35:56,960 --> 00:35:57,559
+So, okay.
+
+504
+00:35:57,699 --> 00:36:03,259
+You asked me to talk a bit about
+depth-versus-breadth search and there's
+
+505
+00:36:03,260 --> 00:36:04,599
+just literally computer science 101.
+
+506
+00:36:05,309 --> 00:36:10,159
+It's one of the first things you
+study in uni, or even in high school,
+
+507
+00:36:10,159 --> 00:36:12,780
+if you take some informatics there.
+
+508
+00:36:12,789 --> 00:36:18,010
+And, the concept is also very applicable
+to just real world and how you do
+
+509
+00:36:18,010 --> 00:36:20,590
+things, how you think about some options.
+
+510
+00:36:20,599 --> 00:36:24,719
+It could be interesting in
+general doses for programmers.
+
+511
+00:36:26,219 --> 00:36:27,500
+I was playing with an example.
+
+512
+00:36:27,769 --> 00:36:31,639
+Imagine you are planning a
+trip to Rome to visit me.
+
+513
+00:36:32,298 --> 00:36:33,539
+Lets say you haven't been here before.
+
+514
+00:36:33,548 --> 00:36:38,748
+You go on Google, and to just
+GoogleRome: I'm traveling to
+
+515
+00:36:38,748 --> 00:36:39,889
+Rome, what do I need to know?
+
+516
+00:36:40,568 --> 00:36:46,338
+Let's say for simplicity that the results
+are vaguely separated in three topics:
+
+517
+00:36:46,568 --> 00:36:50,548
+something about the history of Rome,
+something about places to visit around,
+
+518
+00:36:51,009 --> 00:36:53,039
+and something about, lets say, food.
+
+519
+00:36:53,869 --> 00:36:59,369
+So then a depth-first approach would
+be, let's say, you go to a list
+
+520
+00:36:59,369 --> 00:37:03,849
+of places to visit, and then you
+go to the link to the first place
+
+521
+00:37:03,849 --> 00:37:05,500
+to visit, let's say the Vatican.
+
+522
+00:37:06,250 --> 00:37:10,570
+Then you go to the website and then you
+go to some more information about them,
+
+523
+00:37:10,570 --> 00:37:14,500
+and you go to the information about
+one of the exhibitions, so then about
+
+524
+00:37:14,500 --> 00:37:15,809
+something more particular about it.
+
+525
+00:37:16,179 --> 00:37:19,329
+So go deeper and deeper and deeper
+into one topic until we exhausted.
+
+526
+00:37:19,769 --> 00:37:24,199
+And once you have exhausted
+the topic you go backwards.
+
+527
+00:37:24,300 --> 00:37:29,179
+You retrace until you go back to
+the Vatican and then you go to
+
+528
+00:37:29,849 --> 00:37:31,099
+another article about the Vatican.
+
+529
+00:37:31,349 --> 00:37:35,568
+When you exhaust that, back trace again
+and you have exhausted the whole topic
+
+530
+00:37:35,568 --> 00:37:39,219
+of the Vatican, and then you go out of
+it back to places to visit, when youve
+
+531
+00:37:39,219 --> 00:37:44,179
+exhausted that you backtrack all the way
+to history, food, and places to visit.
+
+532
+00:37:44,820 --> 00:37:45,679
+So its depth-first.
+
+533
+00:37:45,679 --> 00:37:48,690
+You just go and dig deeper
+and deeper and deeper in some
+
+534
+00:37:48,699 --> 00:37:49,960
+topic that you're exhausted.
+
+535
+00:37:50,019 --> 00:37:52,168
+And that's only when you backtrack.
+
+536
+00:37:53,309 --> 00:37:58,889
+Speaking of the Vatican, I can
+hear the bells right now tolling.
+
+537
+00:37:59,219 --> 00:38:00,440
+You can probably hear them, as well.
+
+538
+00:38:01,039 --> 00:38:01,429
+Okay.
+
+539
+00:38:01,449 --> 00:38:05,929
+So here I am after a short break
+imposed by the Catholic church.
+
+540
+00:38:06,570 --> 00:38:08,164
+What about the width- first approach then?
+
+541
+00:38:08,219 --> 00:38:11,420
+We have discussed about the depth-first.
+
+542
+00:38:11,420 --> 00:38:12,969
+What about the width-first approach?
+
+543
+00:38:13,309 --> 00:38:17,670
+Well, there'll be the completely
+opposite way of approaching that problem.
+
+544
+00:38:18,269 --> 00:38:22,989
+You Google Rome, and then you see stuff
+about history, places to visit, and food.
+
+545
+00:38:23,190 --> 00:38:26,789
+And instead of going down one of
+those avenues first, and exploring
+
+546
+00:38:26,840 --> 00:38:28,710
+the entirety, you do the opposite.
+
+547
+00:38:28,809 --> 00:38:30,840
+You read a bit about each one of them.
+
+548
+00:38:31,750 --> 00:38:35,420
+Then after that, after you've got
+a general idea about all of them,
+
+549
+00:38:35,759 --> 00:38:38,599
+and maybe you assemble a list of
+links to check out for each one
+
+550
+00:38:38,599 --> 00:38:40,050
+of them, but you don't do it yet.
+
+551
+00:38:40,400 --> 00:38:45,230
+You first read a bit about all of them
+and only once you're acquainted with
+
+552
+00:38:45,269 --> 00:38:49,873
+all sides of this problem, then you
+continue reading in more depth about,
+
+553
+00:38:49,873 --> 00:38:54,250
+again, all of them, kind of in parallel,
+rather than focusing on the aspects.
+
+554
+00:38:55,548 --> 00:39:01,148
+In computer science, you talk about DFS
+and BFS [depth-first search, breadth-first
+
+555
+00:39:01,150 --> 00:39:07,880
+search] algorithms, and during the
+context of iterating over crafts and
+
+556
+00:39:08,329 --> 00:39:10,269
+which nodes do you visit first, etcetera.
+
+557
+00:39:10,409 --> 00:39:13,179
+So, it's a bit more technical
+and abstract, but in essence,
+
+558
+00:39:13,239 --> 00:39:14,188
+that's the whole point.
+
+559
+00:39:14,650 --> 00:39:15,579
+They use the same.
+
+560
+00:39:15,949 --> 00:39:19,148
+How do you approach just
+any problem, any situation?
+
+561
+00:39:19,460 --> 00:39:24,119
+Do you go to the first lead you have,
+go down that rabbit hole, exhaust
+
+562
+00:39:24,119 --> 00:39:25,869
+it, and only then do backtrack?
+
+563
+00:39:26,320 --> 00:39:27,250
+Thats depth-first.
+
+564
+00:39:27,789 --> 00:39:31,929
+Or, do you look at all the leads that
+you have, read about each one of them
+
+565
+00:39:31,929 --> 00:39:35,809
+a bit, and then gradually go deeper
+with all of them at the same time?
+
+566
+00:39:36,070 --> 00:39:37,050
+Thats breadth-first.
+
+567
+00:39:37,889 --> 00:39:42,929
+Overall, I think just in life, in
+everyday life, it's quite useful.
+
+568
+00:39:43,110 --> 00:39:47,539
+I find it quite useful to really
+consciously choose: How do I approach any
+
+569
+00:39:47,539 --> 00:39:53,480
+problem from the smallest cooking dinner,
+to some more large-scale life problems?
+
+570
+00:39:53,480 --> 00:39:56,050
+I think about this explicitly.
+
+571
+00:39:56,190 --> 00:40:00,259
+Don't approach it breadth-first,
+depth-first, or some hybrid
+
+572
+00:40:00,260 --> 00:40:01,500
+approach of the two and why.
+
+573
+00:40:02,280 --> 00:40:03,909
+I hope somebody else
+finds it useful as well.
+
+574
+00:40:04,559 --> 00:40:07,789
+Okay, so I want to wrap up
+this back-and-forth episode.
+
+575
+00:40:08,269 --> 00:40:12,889
+We discussed modes of communication -
+higher versus lower dimensional
+
+576
+00:40:13,358 --> 00:40:18,829
+modes of communication; deep or wide,
+written or spoken, private or public.
+
+577
+00:40:19,900 --> 00:40:24,780
+Overall, it was a pretty mad episode -
+communicating about communication.
+
+578
+00:40:25,219 --> 00:40:25,389
+Eh?
+
+579
+00:40:28,889 --> 00:40:32,869
+I can't wait to see where this
+letter-exchange is going to take us, and
+
+580
+00:40:32,869 --> 00:40:40,239
+whether I will end up buying a Quill pen
+and an ink pot, then the wax to melt and
+
+581
+00:40:40,449 --> 00:40:42,449
+the golden ring to stamp the letters with.
+
+582
+00:40:43,019 --> 00:40:44,800
+Let's see, let's see!
+I'm intrigued.

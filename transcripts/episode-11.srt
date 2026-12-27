@@ -1,0 +1,625 @@
+  1
+00:00:00,209 --> 00:00:04,080
+Iliya: Hi, and welcome to
+another LMS or Life Math Short.
+
+2
+00:00:04,240 --> 00:00:06,979
+Here at the Life Math Podcast we value
+your time a lot, and we know that
+
+3
+00:00:06,980 --> 00:00:09,128
+you want to listen to us every now
+and then, but you don't have time.
+
+4
+00:00:09,130 --> 00:00:10,808
+So that's why we've created
+the shorter episodes.
+
+5
+00:00:10,839 --> 00:00:11,208
+Enjoy
+
+6
+00:00:12,269 --> 00:00:12,740
+Intro: Life Math.
+
+7
+00:00:12,740 --> 00:00:16,018
+A podcast, indescribably tangled.
+
+8
+00:00:17,260 --> 00:00:18,570
+Unnecessarily complex.
+
+9
+00:00:20,480 --> 00:00:22,210
+So bad, that its good.
+
+10
+00:00:27,769 --> 00:00:28,408
+Life Math.
+
+11
+00:00:29,678 --> 00:00:32,908
+No, but it's about again, that's
+that's about playing and not watching it.
+
+12
+00:00:32,909 --> 00:00:33,640
+Thats very different.
+
+13
+00:00:34,159 --> 00:00:37,518
+Because gladiator fights, not
+many people did it, compared
+
+14
+00:00:37,518 --> 00:00:38,579
+to how many people watched it.
+
+15
+00:00:39,369 --> 00:00:41,659
+Same thing with motor
+sports now, by the way.
+
+16
+00:00:42,030 --> 00:00:46,390
+You know, almost nobody does it compared
+to how many millions of people watch it.
+
+17
+00:00:47,250 --> 00:00:48,920
+Uh, F1 - 20 drivers.
+
+18
+00:00:49,170 --> 00:00:51,210
+I don't know how many million viewers.
+
+19
+00:00:51,250 --> 00:00:55,698
+Yeah, but that's not quite the
+same because I drive a car and I enjoy it.
+
+20
+00:00:55,799 --> 00:01:00,429
+I like to be like the Lewis Hamilton on
+the road, you know, from time to time.
+
+21
+00:01:00,950 --> 00:01:04,579
+Never the Max Verstappen but, but
+
+22
+00:01:04,579 --> 00:01:06,539
+Yeah, I like to be the safety car.
+
+23
+00:01:08,459 --> 00:01:10,730
+Iliya: Uh, it's a great
+Mercedes the safety car.
+
+24
+00:01:10,730 --> 00:01:12,286
+Iskren: It is a pretty sick car.
+
+25
+00:01:12,286 --> 00:01:16,200
+And it has the yellow lights and.
+
+26
+00:01:16,870 --> 00:01:19,289
+Iliya: Picking up on Max
+Verstappen after a bad race.
+
+27
+00:01:19,569 --> 00:01:22,049
+Iskren: Vershttaapen Nooo.
+
+28
+00:01:22,929 --> 00:01:26,870
+Lewis Hamilton has been absolute
+dominating it for seven or whatever years.
+
+29
+00:01:26,879 --> 00:01:32,054
+And this is the first year hes been
+dethroned so far by Max Vershttaapen as
+
+30
+00:01:32,054 --> 00:01:35,409
+you say, or Max Verstappen as I say, I
+don't know which one's correct who should
+
+31
+00:01:35,480 --> 00:01:38,109
+totally mention us or @ us or whatever.
+
+32
+00:01:40,620 --> 00:01:41,259
+Iliya: Mark Versshtupen.
+
+33
+00:01:42,358 --> 00:01:42,549
+Iskren: Vershtupen.
+
+34
+00:01:42,759 --> 00:01:45,858
+Lets just change it one
+more step every time.
+
+35
+00:01:46,248 --> 00:01:46,828
+Aaaah, Vershtrollen.
+
+36
+00:01:46,828 --> 00:01:47,459
+Iliya: Moix.
+
+37
+00:01:50,519 --> 00:01:52,920
+Moix Vershtrollen.
+
+38
+00:01:58,109 --> 00:01:59,469
+I can't even butcher with anymore.
+
+39
+00:01:59,718 --> 00:02:01,259
+Il: I hope he's publicly pissed.
+
+40
+00:02:02,049 --> 00:02:02,299
+Iskren: You know..
+
+41
+00:02:02,299 --> 00:02:03,890
+Oh, you guys butchered my name.
+
+42
+00:02:03,909 --> 00:02:06,489
+I'm just called Michael Pershtrollen.
+
+43
+00:02:06,629 --> 00:02:06,789
+Michaaeeel.
+
+44
+00:02:11,620 --> 00:02:11,729
+Come here.
+
+45
+00:02:13,500 --> 00:02:13,810
+Iliya: Oooh Fichael.
+
+46
+00:02:13,819 --> 00:02:14,439
+Iskren: Fichael.
+
+47
+00:02:14,449 --> 00:02:14,629
+Oh..
+
+48
+00:02:17,669 --> 00:02:18,399
+Poor, old, Luis Figo.
+
+49
+00:02:24,439 --> 00:02:25,289
+I was just thinking.
+
+50
+00:02:25,330 --> 00:02:25,560
+Okay.
+
+51
+00:02:25,560 --> 00:02:29,269
+Just imagine like you go to
+you go to one of the tracks.
+
+52
+00:02:29,270 --> 00:02:32,930
+Like you go to the you go to
+Silver Stone and then it's.
+
+53
+00:02:32,990 --> 00:02:36,139
+YOU in Hamilton's car, right?
+
+54
+00:02:36,859 --> 00:02:36,938
+Like..
+
+55
+00:02:37,189 --> 00:02:38,199
+the F1 car.
+
+56
+00:02:38,629 --> 00:02:42,770
+Versus Hamilton in your car that
+you drive in the city, right.
+
+57
+00:02:43,719 --> 00:02:44,530
+Who's going to win?
+
+58
+00:02:44,629 --> 00:02:47,500
+Cause you're not going to drive
+it at 300, cause you'll be afraid
+
+59
+00:02:47,500 --> 00:02:48,860
+that you crash and literally die.
+
+60
+00:02:48,860 --> 00:02:51,258
+So you're not gonna really just step it.
+
+61
+00:02:52,270 --> 00:02:52,788
+Iliya: Oh, man!
+
+62
+00:02:53,330 --> 00:02:57,180
+And your car can definitely go
+up to 200 kilometers an hour easily.
+
+63
+00:02:57,180 --> 00:02:58,239
+So you know..
+
+64
+00:02:58,240 --> 00:02:58,740
+who would win?
+
+65
+00:02:59,250 --> 00:03:00,610
+That's actually a very interesting for me.
+
+66
+00:03:00,610 --> 00:03:01,909
+I, I don't know.
+
+67
+00:03:02,000 --> 00:03:04,058
+Uh, its interesting.
+
+68
+00:03:04,319 --> 00:03:05,349
+Iliya: Where do we race?
+
+69
+00:03:05,419 --> 00:03:05,808
+Is it
+
+70
+00:03:07,060 --> 00:03:07,949
+Iskren: It's an F1 track.
+
+71
+00:03:08,250 --> 00:03:09,009
+Iliya: Aaah.
+
+72
+00:03:09,009 --> 00:03:10,079
+It's an F1 track.
+
+73
+00:03:10,129 --> 00:03:12,329
+Maybe, maybe he's going to win.
+
+74
+00:03:12,840 --> 00:03:12,990
+Iskren: Yeah.
+
+75
+00:03:12,990 --> 00:03:14,229
+Cause if it's in a city
+
+76
+00:03:14,710 --> 00:03:15,739
+Iliya: If its a drag race.
+
+77
+00:03:15,808 --> 00:03:16,939
+I'm going to crush him!
+
+78
+00:03:18,639 --> 00:03:18,854
+Iskren: Yeah, just..
+
+79
+00:03:18,854 --> 00:03:18,859
+brrrrrr.
+
+80
+00:03:18,859 --> 00:03:24,319
+Iliya: Actually, I have no
+idea how to start an F1 car
+
+81
+00:03:24,449 --> 00:03:25,629
+or how to change the gears.
+
+82
+00:03:25,960 --> 00:03:27,688
+So I think he's gonna win.
+
+83
+00:03:29,360 --> 00:03:31,409
+Iskren: Let's say you're given
+like a week or something.
+
+84
+00:03:31,409 --> 00:03:35,639
+It's sufficient time to get to
+grips, to be able to have some basic
+
+85
+00:03:35,639 --> 00:03:38,490
+understanding of how the car works,
+to be able to start, stop and changing
+
+86
+00:03:38,530 --> 00:03:42,840
+gears, but none of the fancy stuff
+that they do, which is really in-depth.
+
+87
+00:03:43,629 --> 00:03:45,879
+Iliya: I think, I think.
+
+88
+00:03:46,729 --> 00:03:54,060
+There is a good chance for me to
+win because the F1 car is a beast.
+
+89
+00:03:54,710 --> 00:03:59,169
+You know, if you have enough
+straight lines, I'm going to win.
+
+90
+00:03:59,520 --> 00:04:04,969
+Because he just needs, I don't know,
+5 seconds, 10 seconds to go to 100
+
+91
+00:04:05,159 --> 00:04:07,368
+kilometers per hour with my car.
+
+92
+00:04:07,750 --> 00:04:10,090
+And I need two seconds, you know.
+
+93
+00:04:10,278 --> 00:04:16,149
+I'm going to win on the straight lines and
+he's got crushed me on the, on the turns.
+
+94
+00:04:16,720 --> 00:04:24,500
+But if there are enough straight lines,
+where in some, Formula 1 tracks there are.
+
+95
+00:04:25,329 --> 00:04:26,350
+I guess I'm going to win.
+
+96
+00:04:26,548 --> 00:04:30,088
+But if it's in Monte Carlo like
+completely Hamilton all the way.
+
+97
+00:04:31,220 --> 00:04:31,939
+Iskren: Yeah, yeah.
+
+98
+00:04:32,009 --> 00:04:34,240
+I guess on the French one,
+it's kind of straight-y.
+
+99
+00:04:35,050 --> 00:04:35,930
+You, you could win.
+
+100
+00:04:35,939 --> 00:04:36,509
+Yeah, that's true.
+
+101
+00:04:36,560 --> 00:04:39,449
+But still an interesting thought
+because they overlap a lot.
+
+102
+00:04:39,449 --> 00:04:43,569
+You know, like your car could
+easily go at 200 and F1 cars..
+
+103
+00:04:44,000 --> 00:04:48,798
+you know, they go, well, 300
+something hundred, but that's
+
+104
+00:04:48,930 --> 00:04:49,932
+when you are going really fast.
+
+105
+00:04:50,040 --> 00:04:51,959
+So you wouldn't be going
+at 300 cause youll crash.
+
+106
+00:04:52,910 --> 00:04:53,350
+200 as well.
+
+107
+00:04:53,800 --> 00:04:58,288
+So we have the better balance, but it
+must be much more complex car and he can
+
+108
+00:04:58,290 --> 00:05:00,310
+probably just bomb it at 200 all the way.
+
+109
+00:05:00,939 --> 00:05:01,079
+I dont know.
+
+110
+00:05:01,990 --> 00:05:02,800
+I would watch this.
+
+111
+00:05:07,350 --> 00:05:07,360
+Iliya: Yeeees!
+
+112
+00:05:07,379 --> 00:05:08,709
+Iskr: Let's make this happeeeen!
+
+113
+00:05:09,230 --> 00:05:10,139
+Iliya: Let's make this happen!
+
+114
+00:05:10,209 --> 00:05:14,839
+Is: We should start a Patreon or
+a Go Fund Me to sponsor this event.
+
+115
+00:05:15,910 --> 00:05:17,230
+Iliya: Um, I'm happy with this.
+
+116
+00:05:17,879 --> 00:05:19,959
+Just don't just don't make me race...
+
+117
+00:05:20,860 --> 00:05:21,110
+Mr.
+
+118
+00:05:21,110 --> 00:05:21,639
+Stollen.
+
+119
+00:05:25,529 --> 00:05:27,620
+We should have an F1 episode as well.
+
+120
+00:05:27,680 --> 00:05:30,449
+Iskren: Well, you know in this
+framework of acquisition and..
+
+121
+00:05:30,459 --> 00:05:31,108
+Um..
+
+122
+00:05:31,449 --> 00:05:34,180
+Urgh Uuuuh.
+
+123
+00:05:34,529 --> 00:05:34,988
+Blooper.
+
+124
+00:05:35,250 --> 00:05:36,238
+Acquisition and..
+
+125
+00:05:37,379 --> 00:05:38,439
+urgh the other one, man, come on.
+
+126
+00:05:38,500 --> 00:05:39,230
+Iliya: Retention.
+
+127
+00:05:39,730 --> 00:05:40,199
+Iskren: tension.
+
+128
+00:05:40,649 --> 00:05:44,329
+Retention! Thats the whole thing
+with like Netflix Original.
+
+129
+00:05:44,339 --> 00:05:46,449
+How we both got kind of into it.
+
+130
+00:05:47,319 --> 00:05:48,750
+And we have this.
+
+131
+00:05:49,620 --> 00:05:54,360
+The statistics show that Reddit
+F1 had I think the largest the
+
+132
+00:05:54,389 --> 00:05:59,529
+quickest growing Subreddit base after
+the release of the Netflix thing.
+
+133
+00:06:00,259 --> 00:06:01,649
+Uh, so many more people watch it now.
+
+134
+00:06:01,649 --> 00:06:03,339
+Thats the acquisition strategy.
+
+135
+00:06:03,339 --> 00:06:06,540
+And then for retention we have things
+thing like the continuation of the line.
+
+136
+00:06:06,779 --> 00:06:08,338
+My dad used to watch it back in the day.
+
+137
+00:06:08,339 --> 00:06:09,709
+So we kind of bond over this.
+
+138
+00:06:10,660 --> 00:06:14,048
+Like the same framework can
+apply to F1 as well quite nicely.
+
+139
+00:06:14,048 --> 00:06:20,209
+And we know probably about the same about
+F1 as about football which is not much.
+
+140
+00:06:22,490 --> 00:06:24,069
+I think I know more about football.
+
+141
+00:06:28,069 --> 00:06:30,699
+I think for me now it could be
+about equal, cause I don't know much
+
+142
+00:06:30,709 --> 00:06:35,199
+about either, but recently I've been
+investing my time in F1 a bit more.
+
+143
+00:06:35,199 --> 00:06:37,050
+Like reading about it,
+even watching it live.
+
+144
+00:06:37,089 --> 00:06:42,399
+So maybe I know about the same
+for both the bare minimum.

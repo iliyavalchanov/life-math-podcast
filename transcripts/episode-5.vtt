@@ -1,0 +1,1510 @@
+WEBVTT
+
+00:00:00.440 --> 00:00:03.718
+<v Iliya>So I was walking to the office in order to record the podcast.
+
+00:00:04.568 --> 00:00:12.819
+<v Iliya>And I saw this long, long line of police cars, and it was maybe I dont know, 20, 30 police cars.
+
+00:00:12.830 --> 00:00:15.808
+<v Iliya>And there were hundreds of police officers on the street.
+
+00:00:15.839 --> 00:00:21.570
+<v Iskren>It's illegal to start a new podcast in 2021, we have enough people.
+
+00:00:21.579 --> 00:00:22.449
+<v Iskren>You got to stop
+
+00:00:23.100 --> 00:00:23.800
+<v Iliya>No, you were.
+
+00:00:23.809 --> 00:00:25.109
+<v Iliya>You stole my joke.
+
+00:00:26.199 --> 00:00:26.879
+<v Iskren>Transparent jokes.
+
+00:00:28.189 --> 00:00:29.135
+<v Intro Music>Life math Life Math.
+
+00:00:29.135 --> 00:00:44.460
+<v Intro Music>a podcast indescribably tangled, unnecessarily complex So bad that it's good Life math
+
+00:00:44.979 --> 00:00:45.390
+<v Iliya>Okay.
+
+00:00:46.090 --> 00:00:48.009
+<v Iliya>Today I have prepared a topic for you.
+
+00:00:48.539 --> 00:00:54.090
+<v Iliya>It's called Matryoshka conversations or  Matryoshka style of writing.
+
+00:00:54.710 --> 00:00:56.350
+<v Iliya>Let me give you some background on.
+
+00:00:56.359 --> 00:00:56.740
+<v Iliya>that.
+
+00:00:57.320 --> 00:01:24.590
+<v Iliya>The first time I heard about this concept was from a colleague of mine, when we were writing courses and he was telling me about his style of explaining concepts and he called it  Matryoshka style of writing, basically this, Matryoshka for those that don't know is a Russian doll, which you've probably seen before in your life.
+
+00:01:25.209 --> 00:01:32.920
+<v Iliya>It Consists of the same doll within the same doll, within the same doll, and many more times.
+
+00:01:32.969 --> 00:01:43.000
+<v Iliya>So you have a doll, you open it up and you see the same doll, but smaller inside, then you open the smaller one and then you have an even smaller one.
+
+00:01:43.439 --> 00:01:50.500
+<v Iliya>And then you have that many times until in the end you have a solid doll, which can no longer be opened.
+
+00:01:50.640 --> 00:01:51.728
+<v Iliya>And it's a very small one.
+
+00:01:51.730 --> 00:01:52.228
+<v Iliya>of course.
+
+00:01:53.049 --> 00:01:54.879
+<v Iliya>It's a very good doll.
+
+00:01:55.219 --> 00:01:56.478
+<v Iliya>All children love it.
+
+00:01:56.840 --> 00:02:00.299
+<v Iliya>I can tell that from my time with my niece.
+
+00:02:00.308 --> 00:02:04.359
+<v Iliya>yeah, so this is the Matryoshka.
+
+00:02:04.368 --> 00:02:06.069
+<v Iliya>So what is the Matryoshka style of writing?
+
+00:02:06.709 --> 00:02:17.758
+<v Iliya>It refers to concepts that have many layers, and then you usually start from one layer from the top layer.
+
+00:02:18.169 --> 00:02:20.959
+<v Iliya>It's something very, very easy to digest.
+
+00:02:21.569 --> 00:02:22.449
+<v Iliya>Very normal.
+
+00:02:22.718 --> 00:02:26.930
+<v Iliya>And then you open up and then you stumble upon a problem.
+
+00:02:27.419 --> 00:02:28.669
+<v Iliya>And then there's the second layer.
+
+00:02:29.009 --> 00:02:34.530
+<v Iliya>So you open it up and then you stumble across another problem and so on and so forth.
+
+00:02:34.560 --> 00:02:47.289
+<v Iliya>So what he was saying is that he would always set up problems in this way that he would stumble upon each problem on the next step or the next video, the next lecture.
+
+00:02:47.870 --> 00:02:53.949
+<v Iliya>And eventually he would reach, like he would exhaust all important problems let's say.
+
+00:02:53.949 --> 00:03:00.599
+<v Iliya>then he would start closing them up and giving some extra information about.
+
+00:03:00.949 --> 00:03:03.299
+<v Iliya>Each one of them, how to deal with them and so on.
+
+00:03:03.919 --> 00:03:04.209
+<v Iliya>Yeah.
+
+00:03:04.210 --> 00:03:17.579
+<v Iliya>So this was what he called  Matryoshka style of writing and he was using it not only for bigger concepts, but even for smaller one, when you're describing code, let's say you have some code and you have a function inside a function.
+
+00:03:17.579 --> 00:03:28.740
+<v Iliya>It's a very Matryoshka like situation where you would need to explain the outer function and inner function and, how they behave, how they behave together.
+
+00:03:29.889 --> 00:03:37.530
+<v Iliya>This is  Matryoshka style of writing Iskren, have you ever experienced this maybe in terms of coding?
+
+00:03:37.789 --> 00:03:40.639
+<v Iskren>Yes, but it's not really to actual coding.
+
+00:03:40.860 --> 00:03:51.008
+<v Iskren>What I was thinking about while you're giving the explanation was that I have thought about a similar way of perceiving just the creative process in general.
+
+00:03:51.468 --> 00:03:56.840
+<v Iskren>And it was while I was writing code, but actual construction didn't have anything to do with the code itself.
+
+00:03:57.030 --> 00:03:57.930
+<v Iskren>It was more about.
+
+00:03:58.560 --> 00:04:02.310
+<v Iskren>Scoping which we have another episode of all, I believe so.
+
+00:04:03.259 --> 00:04:15.500
+<v Iskren>And basically when given large tasks that can span months, then you start unraveling kind of the actual scope of the task.
+
+00:04:15.500 --> 00:04:17.250
+<v Iskren>What actually needs to happen.
+
+00:04:17.699 --> 00:04:21.069
+<v Iskren>Where will this whole month-long project take you?
+
+00:04:21.230 --> 00:04:25.988
+<v Iskren>And initially you're just told, you know, oh, just make X happen, anything.
+
+00:04:25.988 --> 00:04:26.089
+<v Iskren>Okay.
+
+00:04:26.089 --> 00:04:27.329
+<v Iskren>Just have this one task.
+
+00:04:27.329 --> 00:04:30.309
+<v Iskren>Then when you start looking into it in more depth.
+
+00:04:31.040 --> 00:04:36.538
+<v Iskren>The scope of this task starts increasing and increasing, and you see Oh, I need to do X.
+
+00:04:36.540 --> 00:04:38.310
+<v Iskren>I need to do Y and Z.
+
+00:04:38.339 --> 00:04:45.439
+<v Iskren>And to do Y I need to do ABCD, and to do Z, I need to do all the other letters of the alphabet.
+
+00:04:45.759 --> 00:04:58.329
+<v Iskren>So you can see how with each new piece of knowledge that you acquire about the task, each new step that you take towards understanding what actually needs to be done, just increase your scope and increases it and increases.
+
+00:04:58.329 --> 00:04:58.529
+<v Iskren>it.
+
+00:04:58.699 --> 00:05:08.069
+<v Iskren>And at some point it may become overwhelming, maybe you realize that you need to have a hundred things happen before this one task you started from is actually done.
+
+00:05:08.399 --> 00:05:11.360
+<v Iskren>And so that's, the first stage of solving the problem.
+
+00:05:11.360 --> 00:05:13.959
+<v Iskren>Just understanding it and increasing your scope.
+
+00:05:14.490 --> 00:05:21.689
+<v Iskren>Because everything that you realize you have to do just creates more work and more work, but then there's the tipping point, which is the best feeling.
+
+00:05:21.699 --> 00:05:26.069
+<v Iskren>The tipping point is when you solve something and it doesn't create.
+
+00:05:26.790 --> 00:05:27.920
+<v Iskren>New issues.
+
+00:05:27.949 --> 00:05:30.240
+<v Iskren>It doesn't create any new work that has to happen.
+
+00:05:30.550 --> 00:05:43.310
+<v Iskren>And that's when the number of sub tasks that you have to complete starts closing up, closing up, closing up the number of tasks reduces, but then you're really closing and closing and closing those Matryoshkas.
+
+00:05:44.639 --> 00:05:48.819
+<v Iskren>And eventually you're done with the whole initial task X that we started with.
+
+00:05:48.930 --> 00:05:50.620
+<v Iskren>And so this kind of.
+
+00:05:51.178 --> 00:06:00.410
+<v Iskren>Diamond shaped figure is what I was thinking about when you're scoping a complex project for yourself, you start from a point and then discover, it just increases, increases, increases.
+
+00:06:00.819 --> 00:06:05.310
+<v Iskren>And then you start closing those tiers of complexity until you reach a single point.
+
+00:06:05.370 --> 00:06:07.209
+<v Iskren>Again, which is just being done with it.
+
+00:06:07.569 --> 00:06:11.000
+<v Iskren>So that sounds kind of like the Matryoshka way of looking at it.
+
+00:06:11.309 --> 00:06:13.949
+<v Iskren>You just open, open, open, and then you close, close, close.
+
+00:06:14.240 --> 00:06:17.798
+<v Iskren>And in a way, just like the Matryoshkas are all the same.
+
+00:06:18.218 --> 00:06:19.358
+<v Iskren>There's the same with the tasks.
+
+00:06:19.519 --> 00:06:21.298
+<v Iskren>Theyre just Tasks.
+
+00:06:21.449 --> 00:06:25.399
+<v Iskren>They're just This piece of code or that piece of code, they're all similar.
+
+00:06:25.639 --> 00:06:29.629
+<v Iskren>And the important factor is where you are in this progression.
+
+00:06:30.829 --> 00:06:31.199
+<v Iliya>Okay.
+
+00:06:31.598 --> 00:06:35.069
+<v Iliya>I can relate that to the Matryoshka concept.
+
+00:06:35.069 --> 00:06:49.249
+<v Iliya>So I have many different thoughts on that, but the one that I want to go with right now is I've never understood the doll before, but after, while I was hearing you explain it, I realized that.
+
+00:06:49.709 --> 00:06:55.178
+<v Iliya>What is a Matryoshka? you don't know until you open it up until the end.
+
+00:06:55.339 --> 00:06:55.750
+<v Iliya>Right?
+
+00:06:56.060 --> 00:07:03.069
+<v Iliya>So you see a doll, you know, it opens, but you don't know how many times you don't know what happens in last one.
+
+00:07:03.579 --> 00:07:10.220
+<v Iliya>And even if you've seen a Matryoshka before, you don't know what this Matryoshka has to offer you.
+
+00:07:10.298 --> 00:07:10.649
+<v Iliya>Right.
+
+00:07:11.189 --> 00:07:12.949
+<v Iliya>And, it's quite fascinating.
+
+00:07:12.949 --> 00:07:17.009
+<v Iliya>So that's why the Matryoshka is so cool because.
+
+00:07:17.680 --> 00:07:34.889
+<v Iliya>You never know if somebody stole the ridged one, the core of the  Matryoshka maybe that's the one you open you open you open, and then you expect that there is another layer the ridged core, but then it's not there because maybe the problem was less complex than you believed.
+
+00:07:35.339 --> 00:07:40.048
+<v Iliya>And then you can solve it in an easier way So what I was thinking.
+
+00:07:40.050 --> 00:07:46.629
+<v Iliya>is, We love Matryoshkas all the people, because it has this mystery at each level.
+
+00:07:47.218 --> 00:07:49.129
+<v Iliya>And I find this quite cool.
+
+00:07:49.560 --> 00:07:49.810
+<v Iliya>Yeah.
+
+00:07:51.240 --> 00:07:59.319
+<v Iliya>So maybe we like Matryoshkas because of how they represent in the physical world, a fractal it's a toy that essentially.
+
+00:07:59.750 --> 00:08:07.668
+<v Iliya>Captures the concept of fractal, you go one level deeper or one level higher, and it's the same object and you can never escape the same object.
+
+00:08:07.740 --> 00:08:20.649
+<v Iliya>You just kind of zoom in and out of the fractal, but its the same thing, and it's always sort of infinite like our actual fractal, but in this physical approximation is the closer you can get to those inside would be closer to an actual fractal.
+
+00:08:20.779 --> 00:08:23.788
+<v Iliya>You always end up with the same doll, and you keep opening its the same doll.
+
+00:08:24.019 --> 00:08:24.189
+<v Iliya>And.
+
+00:08:24.310 --> 00:08:28.103
+<v Iliya>its this Sisyphus labor to reach the end of the fractal.
+
+00:08:28.103 --> 00:08:31.408
+<v Iliya>So maybe there's the mystery that you mentioned is just that it's a fractal.
+
+00:08:31.819 --> 00:08:37.200
+<v Iliya>as we have established in other conversations, fractals, just keep popping up out of everywhere.
+
+00:08:37.250 --> 00:08:44.429
+<v Iliya>And they're fascinating because they don't really make sense in, in math or anywhere else these mysterious objects.
+
+00:08:46.070 --> 00:08:48.389
+<v Iliya>It is a fractal cut somewhere.
+
+00:08:48.940 --> 00:08:49.330
+<v Iliya>Yeah.
+
+00:08:49.899 --> 00:08:50.429
+<v Iliya>Okay.
+
+00:08:51.960 --> 00:08:57.399
+<v Iliya>I can't help, but make this analogy with an onion or something like this.
+
+00:08:57.409 --> 00:09:03.440
+<v Iliya>So usually when youre thinking about many layers, maybe emotional layers and stuff like this.
+
+00:09:03.440 --> 00:09:05.899
+<v Iliya>People like to make this analogy with an onion.
+
+00:09:06.370 --> 00:09:12.519
+<v Iliya>So you peel an onion and then you see the same onion inside and then you peel it Again, and peel it again.
+
+00:09:12.519 --> 00:09:17.739
+<v Iliya>So it's very similar but the difference is you can never get it back together.
+
+00:09:21.259 --> 00:09:28.990
+<v Iliya>So I think it's a very important property of a Matryoshka is.
+
+00:09:29.000 --> 00:09:33.859
+<v Iliya>that You can piece it back together so that you're closing it.
+
+00:09:34.750 --> 00:09:43.029
+<v Iliya>I think the moment of closing the Matryoshka is basically where learning happens when like everything happens.
+
+00:09:43.029 --> 00:09:43.289
+<v Iliya>Right.
+
+00:09:43.509 --> 00:09:51.519
+<v Iliya>You start closing it and then you, realize what it was what it represents what was inside.
+
+00:09:52.080 --> 00:09:55.019
+<v Iliya>You have time to think about it because it's a bit mechanical as well.
+
+00:09:55.710 --> 00:09:58.490
+<v Iliya>And, now.
+
+00:09:59.450 --> 00:10:09.509
+<v Iliya>When we talk about conversations, I have this theory that there are certain types of conversations that are Matryoshka conversations.
+
+00:10:10.219 --> 00:10:25.798
+<v Iliya>So the person who talks, they can decide to open up several topics simultaneously, like , Matryoshka, they don't need to be like the same topic, but deeper.
+
+00:10:25.879 --> 00:10:27.289
+<v Iliya>They could be different topics.
+
+00:10:27.928 --> 00:10:37.539
+<v Iliya>Until you reach the final Matryoshka, which is maybe the coolest topic or whatever, the pinnacle of the conversation.
+
+00:10:38.159 --> 00:10:41.720
+<v Iliya>And then you can start closing all the other conversations.
+
+00:10:42.629 --> 00:10:45.458
+<v Iliya>And, that's what I call Matryoshka conversation.
+
+00:10:46.458 --> 00:10:46.759
+<v Iskren>Yeah.
+
+00:10:46.849 --> 00:10:49.750
+<v Iskren>Got you like to tell you about this.
+
+00:10:49.799 --> 00:10:51.659
+<v Iskren>You first need to know about that and talk about that.
+
+00:10:52.110 --> 00:10:56.610
+<v Iskren>You first need to know about the third thing, and then you go down the rabbit hole and then once we hit.
+
+00:10:57.210 --> 00:11:01.208
+<v Iskren>The last thing that you had to know, we start backtracking, oh, now I can tell you about this.
+
+00:11:01.208 --> 00:11:08.120
+<v Iskren>And I can tell about that because you know, all of the others just kind of these backtracking conversations, or why did they tell you all of this?
+
+00:11:08.230 --> 00:11:13.919
+<v Iskren>Oh yeah, to explain that other thing, it's a context in a way its a context.
+
+00:11:15.049 --> 00:11:15.440
+<v Iliya>true.
+
+00:11:17.110 --> 00:11:20.750
+<v Iliya>So what we discussed a moment ago was that.
+
+00:11:21.058 --> 00:11:24.979
+<v Iliya>a very important property of  a matryoshka is that you have to close it.
+
+00:11:24.980 --> 00:11:25.269
+<v Iliya>Right?
+
+00:11:25.799 --> 00:11:48.049
+<v Iliya>And in this scenario of the  Matryoshka conversations, in order to have a truly complete matryoshka conversation, you have to not only close all the levels, but you have to close them one by one in the reverse order in which you opened them Otherwise you break the fractal, you break the beauty of the conversation that you've created.
+
+00:11:48.700 --> 00:11:52.278
+<v Iliya>Have you noticed any such conversations or?
+
+00:11:52.580 --> 00:11:55.289
+<v Iskren>Oh yeah, quite often.
+
+00:11:55.289 --> 00:12:06.578
+<v Iskren>I think that's usually the situation, when you meet somebody, you haven't met in a while but like you're really good friends you really like talking to each other and there's just so much to say.
+
+00:12:07.049 --> 00:12:07.089
+<v Iskren>also.
+
+00:12:08.620 --> 00:12:10.210
+<v Iskren>The topics that you want to talk about.
+
+00:12:10.210 --> 00:12:12.399
+<v Iskren>Usually it's some sort of catching up with life.
+
+00:12:12.860 --> 00:12:14.320
+<v Iskren>They're always interconnected.
+
+00:12:14.320 --> 00:12:15.379
+<v Iskren>There are always connections.
+
+00:12:15.820 --> 00:12:20.958
+<v Iskren>And so you start from somewhere and that's a more probably 10-hour conversations.
+
+00:12:20.958 --> 00:12:25.039
+<v Iskren>And then you just keep going forward, abandoning the previous conversation for now.
+
+00:12:25.779 --> 00:12:31.208
+<v Iskren>You keep going forward and forward going to details of some particular story or something that happened.
+
+00:12:31.240 --> 00:12:33.120
+<v Iskren>Oh, but did I tell you about that that?
+
+00:12:33.129 --> 00:12:40.129
+<v Iskren>guy And then once you have told the super precise story, you start backtracking back and back and back.
+
+00:12:40.720 --> 00:12:41.080
+<v Iskren>until you.
+
+00:12:41.080 --> 00:12:48.458
+<v Iskren>Like I'll stay in this particular story because that's one of the many stories of my trip somewhere.
+
+00:12:49.080 --> 00:12:59.289
+<v Iskren>So I think this model of speaking, like going deep, deep, deep, and backtracking one by one usually happens when you're just catching up with friends, maybe.
+
+00:13:00.120 --> 00:13:14.889
+<v Iliya>Okay, but I can be the devil's advocate here and tell you that quite often, when people are trying to give context to something, they wouldn't open it up so that they can close later, they will give the context right away.
+
+00:13:16.049 --> 00:13:27.688
+<v Iliya>So I feel that in many of the conversations that you're usually having with a friend where you want to give more context, you would give this context in one.
+
+00:13:28.320 --> 00:13:28.990
+<v Iliya>Sprint.
+
+00:13:29.090 --> 00:13:31.570
+<v Iliya>Let's say you'll be like, okay, you need to know this.
+
+00:13:31.570 --> 00:13:34.789
+<v Iliya>And then, you need to know that and you need to know that.
+
+00:13:34.850 --> 00:13:36.029
+<v Iliya>And then you.
+
+00:13:36.549 --> 00:13:37.750
+<v Iliya>Reach your final point.
+
+00:13:37.830 --> 00:13:48.289
+<v Iliya>and thats that, so you don't do it in the Matryoshka style of conversation, where you start the first context, and then you start the second context and then you close them up.
+
+00:13:48.469 --> 00:13:55.620
+<v Iliya>But rather they're these small side quests on which you go, you go, you finish the side quest and then it's a branch.
+
+00:13:55.649 --> 00:13:59.769
+<v Iliya>You cut it off and it's no longer a part of the conversation.
+
+00:13:59.769 --> 00:14:01.729
+<v Iliya>You never go back to it.
+
+00:14:01.739 --> 00:14:03.059
+<v Iskren>So definition you're giving.
+
+00:14:03.139 --> 00:14:10.889
+<v Iskren>is that Each topic gives rise to the next topic and is just like align.
+
+00:14:11.639 --> 00:14:18.610
+<v Iskren>There's no point at which one topic gives rise to more than one new topic.
+
+00:14:18.678 --> 00:14:20.119
+<v Iskren>Like it doesn't branch out.
+
+00:14:20.460 --> 00:14:22.839
+<v Iskren>You just go straight, straight, deep.
+
+00:14:23.340 --> 00:14:27.328
+<v Iskren>Each topic gives rise to exactly to a new topic and then you have to go back.
+
+00:14:27.328 --> 00:14:33.049
+<v Iskren>So you're never done with a topic that you have explored all of its children in this line.
+
+00:14:33.099 --> 00:14:33.509
+<v Iskren>Right?
+
+00:14:34.259 --> 00:14:35.950
+<v Iliya>No, but that is not what I'm saying.
+
+00:14:36.330 --> 00:14:41.820
+<v Iliya>I see that you understand it in this way, but it's not what I mean.
+
+00:14:42.389 --> 00:14:44.830
+<v Iliya>So I believe, okay.
+
+00:14:44.830 --> 00:14:48.389
+<v Iliya>I'm going to get to the bottom of the matryoshka faster than that.
+
+00:14:49.139 --> 00:15:00.029
+<v Iliya>So my question, my final question, I'm skipping a bit of matryoshkas here is can you intentionally construct each of your conversations?
+
+00:15:00.548 --> 00:15:04.539
+<v Iliya>is a matryoshka conversation because I don't think it appears to be linear.
+
+00:15:04.688 --> 00:15:10.409
+<v Iliya>You just can open more than one conversation simultaneously.
+
+00:15:10.409 --> 00:15:13.458
+<v Iliya>They don't need to be even connected.
+
+00:15:13.808 --> 00:15:21.990
+<v Iliya>Maybe I can tell you, do you know that while I was thinking about this, I was happy killing this amazing pasta.
+
+00:15:23.039 --> 00:15:24.750
+<v Iliya>And you're like, no, I did not know that.
+
+00:15:24.789 --> 00:15:48.639
+<v Iliya>And I'm like, okay, but I'm going to tell you later about, that. so I'm opening this layers Of the story, which may or may not have anything in common with the final goal, but at the end of the day, I've constructed this Matryoshka conversation where one of the layers is less important, but still the whole conversation starts closing up.
+
+00:15:49.129 --> 00:15:51.549
+<v Iliya>And then I'm going to tell you what kind of past I ate.
+
+00:15:52.619 --> 00:16:01.460
+<v Iliya>So the question is, do you think you can intentionally create Matryoshka conversations With a purpose, right?
+
+00:16:01.500 --> 00:16:04.658
+<v Iliya>There is a final goal of this, which I'm having in mind.
+
+00:16:04.658 --> 00:16:13.759
+<v Iliya>The final goal is that such a conversation is much more compelling than a normal conversation because you want to close these layers.
+
+00:16:14.210 --> 00:16:19.159
+<v Iliya>You want to close the Matryoshka completely before you want to end the conversation.
+
+00:16:19.669 --> 00:16:26.259
+<v Iskren>I guess still the question stands like what is, and what is not a Matryoshka conversation to see if we can always construct a conversation this way.
+
+00:16:26.719 --> 00:16:27.408
+<v Iskren>So.
+
+00:16:27.889 --> 00:16:34.870
+<v Iskren>If you're saying that it doesn't have to be just a line of topics in each of these two next we can always open branches.
+
+00:16:35.320 --> 00:16:42.950
+<v Iskren>So then the defining feature seems to be that we just have to close all topics before we go home.
+
+00:16:42.950 --> 00:16:43.149
+<v Iskren>Right?
+
+00:16:43.149 --> 00:16:47.328
+<v Iskren>Like there's thewe open topics and topics can sprout other topics.
+
+00:16:47.538 --> 00:16:52.669
+<v Iskren>And the point is that we have to go back and I guess you have to close them in order.
+
+00:16:53.600 --> 00:16:53.950
+<v Iskren>if.
+
+00:16:55.159 --> 00:16:57.360
+<v Iskren>A topic created another.
+
+00:16:57.719 --> 00:17:00.938
+<v Iskren>You have to close the later topic first.
+
+00:17:01.438 --> 00:17:02.188
+<v Iskren>If That makes sense.
+
+00:17:02.698 --> 00:17:03.698
+<v Iliya>Completely, completely.
+
+00:17:04.328 --> 00:17:12.309
+<v Iliya>Just keep in mind if I'm leading the conversation, I can decide to open another topic, which is unrelated.
+
+00:17:12.640 --> 00:17:18.199
+<v Iliya>I just want to add another layer to this conversation just to keep it going.
+
+00:17:18.210 --> 00:17:18.869
+<v Iliya>for longer.
+
+00:17:20.138 --> 00:17:20.519
+<v Iskren>Yeah.
+
+00:17:20.679 --> 00:17:25.920
+<v Iskren>And so, because we don't have the condition, that its just a line.
+
+00:17:26.230 --> 00:17:30.589
+<v Iskren>So for example, if one topic creates two others, right?
+
+00:17:30.630 --> 00:17:35.269
+<v Iskren>And then these two new topics then create their own bunch of topics down the line.
+
+00:17:35.299 --> 00:17:38.869
+<v Iskren>But these two are not ordered relative to each other.
+
+00:17:38.910 --> 00:17:42.619
+<v Iskren>We have to close both of them to close their common predecessor.
+
+00:17:43.819 --> 00:17:46.029
+<v Iskren>But relative to each other, we don't care.
+
+00:17:46.029 --> 00:17:47.309
+<v Iskren>Which one gets closed first.
+
+00:17:47.579 --> 00:17:49.109
+<v Iskren>Right They arent unrelated.
+
+00:17:49.669 --> 00:17:52.190
+<v Iskren>You know, let's say I was telling you about my time in Rome.
+
+00:17:52.190 --> 00:17:55.589
+<v Iskren>And one topic was about something historical.
+
+00:17:55.888 --> 00:17:57.628
+<v Iskren>there one topic was also about the pasta I had.
+
+00:17:58.288 --> 00:18:06.819
+<v Iskren>So in order to close the Rome topic, we need to close both the pasta and the history, but which one has to be closed of those two, we don't care.
+
+00:18:06.859 --> 00:18:07.189
+<v Iskren>Right.
+
+00:18:07.950 --> 00:18:08.869
+<v Iliya>I can go with that.
+
+00:18:09.200 --> 00:18:17.920
+<v Iliya>I think when the topics are of less relevance, I can let several topics construct one layer of the Matryoshka.
+
+00:18:18.028 --> 00:18:33.719
+<v Iskren>Well, then I have my definition that I was going towards, it seems that the structure of a Matryoshka conversation is a poset, which is a partial ordered set, meaning they'll have a bunch ofjust imagine all the topics.
+
+00:18:34.269 --> 00:18:48.079
+<v Iskren>In this conversation as dots on a piece of paper and then the arrows, there's some arrows between certain dots, the arrows indicate which topic gave rise to which other topic.
+
+00:18:48.150 --> 00:18:48.319
+<v Iskren>Right?
+
+00:18:48.319 --> 00:18:53.250
+<v Iskren>So an arrow from A to B means that topic, a gave rise to topic B being talked about at all.
+
+00:18:53.690 --> 00:18:57.509
+<v Iskren>And the rule that makes it a Matryoshka conversation is that.
+
+00:18:58.259 --> 00:19:00.920
+<v Iskren>We have to first create the graphs.
+
+00:19:00.920 --> 00:19:05.838
+<v Iskren>We start from a simple single dot, and then we create new arrows and new dots.
+
+00:19:06.380 --> 00:19:07.859
+<v Iskren>We create them, we create them and we create them.
+
+00:19:08.660 --> 00:19:11.648
+<v Iskren>And then the roof of going backwards.
+
+00:19:11.650 --> 00:19:18.410
+<v Iskren>Once we have established all the topics is that we need to close, only topics.
+
+00:19:19.220 --> 00:19:26.089
+<v Iskren>That either have no children, they have not sprouted to new topics or all of their children have already been closed.
+
+00:19:26.289 --> 00:19:26.569
+<v Iskren>Right?
+
+00:19:26.569 --> 00:19:28.182
+<v Iskren>So that's, that's the definition of a Matryoshka conversation.
+
+00:19:28.368 --> 00:19:29.199
+<v Iskren>It's a, partial order, set.
+
+00:19:29.199 --> 00:19:34.839
+<v Iskren>And the important difference is that it's partially, ordered set and not a fully ordered set.
+
+00:19:34.839 --> 00:19:46.749
+<v Iskren>And the difference is that, you know, if I'm telling you about Rome and one subtopic is about the pasta one subtopic is about the history we can close the pasta or the history at different times related to each other.
+
+00:19:46.798 --> 00:19:47.699
+<v Iskren>nobody cares.
+
+00:19:48.079 --> 00:19:51.269
+<v Iskren>But we have to close both to close the Rome topic, the Italy topic.
+
+00:19:51.690 --> 00:19:52.736
+<v Iskren>So that's a partial of it.
+
+00:19:52.869 --> 00:19:58.278
+<v Iskren>And if it was a fully ordered set, then the pasta and the history topics would have to be in a definite order.
+
+00:19:58.500 --> 00:20:02.579
+<v Iskren>One of them would have to be closed before the other, but this partial ordered set structure, actually.
+
+00:20:03.019 --> 00:20:08.970
+<v Iskren>gives you the flexibility to close your Matryoshka in more than one way you can close in several ways you want.
+
+00:20:09.470 --> 00:20:13.019
+<v Iskren>But the result is that all subtopics must be discussed before.
+
+00:20:13.019 --> 00:20:14.019
+<v Iskren>you close the main topic.
+
+00:20:14.589 --> 00:20:15.703
+<v Iskren>So now I know what we're talking about.
+
+00:20:15.829 --> 00:20:16.529
+<v Iskren>Its a poset.
+
+00:20:17.420 --> 00:20:17.769
+<v Iliya>Okay.
+
+00:20:17.839 --> 00:20:21.398
+<v Iliya>After hearing your definition, I would completely agree with this.
+
+00:20:21.660 --> 00:20:28.640
+<v Iliya>So I think you have correctly defined what the Matryoshka conversation is I like this.
+
+00:20:28.690 --> 00:20:32.509
+<v Iliya>I would like to have it in diagram form as well.
+
+00:20:33.138 --> 00:20:35.990
+<v Iliya>In the show notes, we're going to definitely have this diagram
+
+00:20:36.190 --> 00:20:37.990
+<v Iskren>since I brought.
+
+00:20:38.009 --> 00:20:41.229
+<v Iskren>this, Perhaps slightly unnecessary complication.
+
+00:20:41.230 --> 00:20:49.869
+<v Iskren>to The conversation of defining it as this rigorous defined mathematical object [the partial, ordered set], we can then add notes about them as objects.
+
+00:20:49.869 --> 00:20:52.160
+<v Iskren>Cause they're pretty cool because it's a graph.
+
+00:20:52.160 --> 00:20:55.169
+<v Iskren>It's a directed graph, a bunch of points and arrows between them.
+
+00:20:55.329 --> 00:21:05.990
+<v Iskren>The point of discussing the structure to this conversation using a well-known mathematical object is they immediately gives me those extra rules that have already thought about in different contexts.
+
+00:21:06.650 --> 00:21:22.759
+<v Iskren>And where I'm going with this is that partial, ordered sets is a concept, or it has this very interesting structure and side effects, for example, in how many ways can I complete this partially ordered set into a four order?
+
+00:21:23.509 --> 00:21:24.799
+<v Iliya>but why would you do that?
+
+00:21:25.470 --> 00:21:25.829
+<v Iskren>Okay.
+
+00:21:25.829 --> 00:21:43.019
+<v Iskren>So given this structure of the Matryoshka conversation, At the point in which I've stopped opening new topics and we start closing them in how many ways can we do that in how many ways can we close the topics relative to each other in time without breaking the rules?
+
+00:21:43.720 --> 00:21:44.190
+<v Iliya>Okay.
+
+00:21:44.609 --> 00:21:44.940
+<v Iliya>I don't know.
+
+00:21:44.980 --> 00:21:49.559
+<v Iliya>I think it's a spinoff of this mathematics thing now.
+
+00:21:50.308 --> 00:21:54.618
+<v Iliya>Why I don't find it so interesting because I'm leading the conversation.
+
+00:21:54.619 --> 00:21:56.779
+<v Iliya>So I'm going to start closing them in the order.
+
+00:21:56.819 --> 00:21:58.250
+<v Iliya>I wrote them down to close them.
+
+00:21:58.539 --> 00:22:04.609
+<v Iliya>So to me it doesn't matter how many ways there are, because I've chosen my way already.
+
+00:22:05.138 --> 00:22:15.369
+<v Iliya>This is first the second one is which I mentioned, but it was not as explicit if at layer of the Matryoshka is not as important.
+
+00:22:15.650 --> 00:22:16.990
+<v Iliya>I feel more than okay.
+
+00:22:16.990 --> 00:22:18.779
+<v Iliya>With dropping it whatsoever.
+
+00:22:19.170 --> 00:22:25.788
+<v Iliya>Not only because it's not so important, but also because I can edit it out as a podcaster.
+
+00:22:26.078 --> 00:22:26.358
+<v Iliya>Right.
+
+00:22:26.979 --> 00:22:34.819
+<v Iliya>And, to me, this order has much less relevant to the more important topics that I would like to get into.
+
+00:22:35.319 --> 00:22:36.099
+<v Iskren>For example,
+
+00:22:36.720 --> 00:22:42.568
+<v Iliya>Some time ago you gave me this example of the standup comedian, Dave Chappelle, and he's shown on Netflix.
+
+00:22:42.888 --> 00:22:44.170
+<v Iliya>You told me that.
+
+00:22:44.740 --> 00:22:53.980
+<v Iliya>He was extremely good, mainly because he was cracking these random jokes, but then he was closing them up and they were fitting perfectly.
+
+00:22:54.420 --> 00:22:54.670
+<v Iskren>Yeah.
+
+00:22:54.670 --> 00:22:55.390
+<v Iskren>Yeah, I do.
+
+00:22:55.390 --> 00:23:09.199
+<v Iskren>And that's his general style and I mean, we're not discovering the wheel here in the sense that Especially in standup comedy, there are those rigid rules, but there's those well-known constructions of how to structure your show.
+
+00:23:09.500 --> 00:23:11.289
+<v Iskren>So that it's, interesting.
+
+00:23:11.299 --> 00:23:12.509
+<v Iskren>So it's funny, et cetera.
+
+00:23:12.589 --> 00:23:17.299
+<v Iskren>And I guess it's just one of the constructions that, people know about.
+
+00:23:17.348 --> 00:23:23.319
+<v Iskren>For example, writers, creative writers, podcasters as well, just how to create a good narrative.
+
+00:23:23.319 --> 00:23:28.740
+<v Iskren>And one way is to exactly open, open, open, and close, close close and the best part is that something.
+
+00:23:28.750 --> 00:23:37.519
+<v Iskren>that he Mentions, Dave Chappelle in this example so they can mention in the very beginning and doesn't quite make too much sense the time, but let you go.
+
+00:23:37.829 --> 00:23:41.809
+<v Iskren>And they make so much more sense, at the very end, right?
+
+00:23:42.259 --> 00:23:45.369
+<v Iskren>And this is the cool part that you don't close them soon after opening them.
+
+00:23:45.890 --> 00:23:49.910
+<v Iskren>But you close them very far in time from when you opened them.
+
+00:23:50.289 --> 00:23:55.679
+<v Iskren>And people already forgotten that you say it in the beginning, but when you close it, they remember about you're opening it.
+
+00:23:55.740 --> 00:23:58.888
+<v Iskren>And that's like the subtle style of this standup.
+
+00:23:59.368 --> 00:24:00.420
+<v Iskren>That's a very good example, actually.
+
+00:24:00.420 --> 00:24:00.619
+<v Iskren>Yeah.
+
+00:24:00.619 --> 00:24:01.789
+<v Iskren>Cause that's intentional, right?
+
+00:24:01.940 --> 00:24:02.959
+<v Iskren>that's a very good example.
+
+00:24:03.078 --> 00:24:05.779
+<v Iskren>It's intentional Matryoshka structure.
+
+00:24:06.150 --> 00:24:07.398
+<v Iskren>Very good past me.
+
+00:24:10.308 --> 00:24:10.628
+<v Iliya>Okay.
+
+00:24:10.630 --> 00:24:15.670
+<v Iliya>So in your initial definition of the poset, what I understood is that.
+
+00:24:16.200 --> 00:24:18.869
+<v Iliya>Basically distance is not important at all.
+
+00:24:19.000 --> 00:24:22.569
+<v Iliya>You basically have some points and then they branch out and so on and so forth.
+
+00:24:22.890 --> 00:24:28.759
+<v Iliya>So is there a way to maybe add this dimension to the definition
+
+00:24:28.980 --> 00:24:31.109
+<v Iskren>Ah, the good old let's quantify?
+
+00:24:31.119 --> 00:24:31.569
+<v Iskren>humor.
+
+00:24:35.388 --> 00:24:36.558
+<v Iliya>No, no, no, no.
+
+00:24:37.059 --> 00:24:39.039
+<v Iliya>I really want to be extra clear here.
+
+00:24:39.069 --> 00:24:41.230
+<v Iliya>So I'm giving the Dave Chappelle example.
+
+00:24:41.440 --> 00:24:43.750
+<v Iliya>Because you told me about it.
+
+00:24:43.859 --> 00:24:47.919
+<v Iliya>So it's much easier for me to get it in the conversation, but I haven't seen it.
+
+00:24:47.969 --> 00:24:53.318
+<v Iskren>Oh you still haven't seen it.
+
+00:24:53.318 --> 00:24:53.444
+<v Iskren>I thought you watched it thats why I bring it up.
+
+00:24:53.444 --> 00:24:53.468
+<v Iskren>I see.
+
+00:24:53.480 --> 00:24:55.680
+<v Iliya>No, no, no, no, no.
+
+00:24:55.900 --> 00:24:56.480
+<v Iliya>I haven't.
+
+00:24:56.549 --> 00:25:02.220
+<v Iliya>I just made a mind note that about it when I was thinking about the Matryoshka conversations and so on.
+
+00:25:02.480 --> 00:25:04.720
+<v Iliya>That's why I don't want to get into a standup comedy.
+
+00:25:04.769 --> 00:25:14.279
+<v Iliya>Im not too into it, let's say now, but I can imagine how these guys have limited time and they're under extra pressure.
+
+00:25:14.559 --> 00:25:17.940
+<v Iliya>That they're closing should be super strong.
+
+00:25:18.019 --> 00:25:21.680
+<v Iliya>So they should, I don't know, close all the layers at the very end.
+
+00:25:21.740 --> 00:25:37.990
+<v Iliya>Let's say if they have one hour worth of comedy, they will be opening up stuff for 40 minutes, 45 minutes, 50 minutes and theyd close all of them, one by one to concentrate the impact at the end or not necessarily.
+
+00:25:38.308 --> 00:25:38.578
+<v Iskren>Mm.
+
+00:25:38.619 --> 00:25:39.689
+<v Iskren>I don't quite agree, actually.
+
+00:25:39.690 --> 00:25:50.519
+<v Iskren>So this is actually getting into the structure of exactly narrating and creative writing for anything, including books or movies, or standup.
+
+00:25:50.529 --> 00:26:03.789
+<v Iskren>because I think the usual structure for standup comedy would be that because you have to keep those people's attention for let's say an hour and, um, you have to keep opening and closing soon after.
+
+00:26:04.349 --> 00:26:07.569
+<v Iskren>Like short-lived jokes, you know, you open and close within a minute or two.
+
+00:26:08.440 --> 00:26:12.049
+<v Iskren>And then in the meantime, you open those longer running.
+
+00:26:12.049 --> 00:26:23.849
+<v Iskren>So you simultaneously open longer term jokes that you're going to close in half an hour, or an hour, but you have to keep giving like the tiny one or two-minute lived jokes that just keep it going.
+
+00:26:24.170 --> 00:26:28.789
+<v Iskren>Whereas in movies with big plot twists and reveals, it's what you're saying.
+
+00:26:28.849 --> 00:26:29.170
+<v Iskren>I think.
+
+00:26:30.150 --> 00:26:35.420
+<v Iskren>Maybe the typical who-done-it genre in which there's the mystery.
+
+00:26:35.420 --> 00:26:39.638
+<v Iskren>And then you have to figure out who killed the old guy.
+
+00:26:40.038 --> 00:26:40.219
+<v Iskren>Right.
+
+00:26:40.888 --> 00:26:52.279
+<v Iskren>And, usually in those movies, it's a buildup, it's a buildup and you just keep opening, opening, opening new, let's say topics, meaning maybe some clues or some new piece of information about the murder.
+
+00:26:52.740 --> 00:26:57.519
+<v Iskren>And then the last 15 minutes, you start closing all of those clues and piece them together.
+
+00:26:59.509 --> 00:27:10.289
+<v Iskren>Yeah, maybe I would say that the structure of this poll set for a murder mystery would be what you said, like you open, open, open, and then you close in a very short period of time at the very end for standup.
+
+00:27:10.289 --> 00:27:12.169
+<v Iskren>I think it's, two things.
+
+00:27:12.170 --> 00:27:19.319
+<v Iskren>One is opening and then closing in a while, but then throughout you have to keep opening and closing right away.
+
+00:27:19.809 --> 00:27:21.792
+<v Iskren>Just quick jokes to keep your audience interested.
+
+00:27:21.950 --> 00:27:23.319
+<v Iliya>I completely agree with this.
+
+00:27:23.369 --> 00:27:26.990
+<v Iliya>And this is what I meant by there.
+
+00:27:26.990 --> 00:27:34.628
+<v Iliya>are these Points that they don't necessarily need going back to because maybe they were closed completely.
+
+00:27:35.038 --> 00:27:36.680
+<v Iliya>And this is an example of this.
+
+00:27:36.940 --> 00:27:45.279
+<v Iliya>So with this new information, would that change anything to your poset definition or not?
+
+00:27:46.150 --> 00:27:46.689
+<v Iskren>Not really?
+
+00:27:46.689 --> 00:27:50.819
+<v Iskren>I think thats a good part about structural definition about math.
+
+00:27:51.130 --> 00:27:51.400
+<v Iskren>Yeah.
+
+00:27:52.750 --> 00:27:54.029
+<v Iskren>It's such a general framework.
+
+00:27:54.058 --> 00:28:02.159
+<v Iskren>Like, all I've basically said is that you can represent these conversations as a bunch of points with arrows, between them and some rules.
+
+00:28:02.170 --> 00:28:03.278
+<v Iskren>Like there's no simplicity.
+
+00:28:03.490 --> 00:28:09.920
+<v Iskren>It's so general that within this very general framework, you can then define those pieces of extra structures.
+
+00:28:09.920 --> 00:28:12.579
+<v Iskren>for example, I can then see that.
+
+00:28:13.400 --> 00:28:17.579
+<v Iskren>type-A Matryoshka conversation is one that opens opens, opens topics.
+
+00:28:17.579 --> 00:28:21.878
+<v Iskren>Then it doesn't close all of them until some point at which you only close.
+
+00:28:21.878 --> 00:28:29.099
+<v Iskren>I can say that another type of Matryoshka conversation could let you keep opening and closing.
+
+00:28:29.500 --> 00:28:31.420
+<v Iskren>Now I was actually thinking about it.
+
+00:28:31.690 --> 00:28:39.230
+<v Iskren>This would involve some extra flexibility in the model because a post set can only define, like it's a static picture.
+
+00:28:39.388 --> 00:28:40.029
+<v Iskren>It doesn't.
+
+00:28:40.880 --> 00:28:46.338
+<v Iskren>Tell you about when you opened or closed topics, because in this model, what does open mean?
+
+00:28:46.538 --> 00:28:51.349
+<v Iskren>It creates a point with an arrow leading to it and closescrosses it off?
+
+00:28:51.650 --> 00:28:54.019
+<v Iliya>Thisthats the question that I was asking earlier.
+
+00:28:54.309 --> 00:28:59.359
+<v Iliya>So would you add some distance to this model in some way?
+
+00:28:59.888 --> 00:29:00.169
+<v Iskren>Yeah.
+
+00:29:00.170 --> 00:29:06.950
+<v Iskren>Cause what I was thinking about initially was that you create the graph first, you only open topics and then you close all of them.
+
+00:29:07.250 --> 00:29:09.150
+<v Iskren>So then you destroy the graph.
+
+00:29:09.940 --> 00:29:11.278
+<v Iskren>But why not make them simultaneously?
+
+00:29:11.480 --> 00:29:11.730
+<v Iskren>Yeah.
+
+00:29:11.759 --> 00:29:12.190
+<v Iskren>Why not?
+
+00:29:12.400 --> 00:29:13.669
+<v Iskren>And then, I mean, it's not time.
+
+00:29:13.670 --> 00:29:13.990
+<v Iskren>Really
+
+00:29:14.138 --> 00:29:26.240
+<v Iliya>In the context of the conversation it's obviously time how much time does each point represent is not the point, but it's this small portion of time.
+
+00:29:26.269 --> 00:29:34.779
+<v Iliya>I don't know, five minutes on this point, five minutes on this other point and then 10 minutes between points or maybe I have to add another.
+
+00:29:35.150 --> 00:29:45.400
+<v Iliya>point there like a minor one so that I can increase the distance to, between the starting topic and then the core of the problem or something like this.
+
+00:29:46.150 --> 00:29:55.519
+<v Iskren>I actually wonder whether Dave Chappelle, standup comedians really think about their work in this very algorithmic way.
+
+00:29:55.679 --> 00:29:55.929
+<v Iskren>Okay.
+
+00:29:55.929 --> 00:29:57.068
+<v Iskren>I'm going to set up my show.
+
+00:29:57.079 --> 00:29:58.528
+<v Iskren>I imagine it has layers.
+
+00:29:58.878 --> 00:30:00.689
+<v Iskren>Need the high-frequency layer.
+
+00:30:00.960 --> 00:30:02.970
+<v Iskren>So high-frequency short-lived jokes.
+
+00:30:03.410 --> 00:30:10.000
+<v Iskren>And then on top of it, I'm going to slap the lower-frequency layer, which is jokes that get closed every 10 minutes.
+
+00:30:10.009 --> 00:30:11.798
+<v Iskren>Then on top of it, I'm going to slap the.
+
+00:30:12.348 --> 00:30:16.259
+<v Iskren>even lower frequency, which is the joke that I set up in the very beginning and I close at the very end.
+
+00:30:16.509 --> 00:30:24.549
+<v Iskren>And then whilst they have this structure for what their graph should look like they just fill in the points with particular jokes.
+
+00:30:24.880 --> 00:30:26.289
+<v Iskren>I wonder if they start from there.
+
+00:30:26.829 --> 00:30:28.409
+<v Iskren>Or if it just comes natural to them,
+
+00:30:28.990 --> 00:30:30.278
+<v Iliya>that was where I was heading.
+
+00:30:30.279 --> 00:30:36.130
+<v Iliya>So earlier I asked you about this, can you construct a Matryoshka conversation?
+
+00:30:36.130 --> 00:30:43.970
+<v Iliya>And what I basically meant there is obviously we've established that you can kind of construct these kinds of stories.
+
+00:30:44.230 --> 00:30:46.259
+<v Iliya>This is what storytelling is about.
+
+00:30:46.289 --> 00:30:51.747
+<v Iliya>That's why I actually started with this side quest about Matryoshka style of writing.
+
+00:30:51.759 --> 00:30:55.148
+<v Iliya>I was trying to get you there because writers.
+
+00:30:55.839 --> 00:30:57.099
+<v Iliya>Obviously do this a lot.
+
+00:30:57.160 --> 00:30:59.529
+<v Iliya>They over think what they're writing.
+
+00:30:59.819 --> 00:31:09.269
+<v Iliya>They can spend extra time editing it extra time, making it more Matryoshka-like, making heists and this and that.
+
+00:31:10.369 --> 00:31:14.559
+<v Iliya>obviously standup comedians in a way are doing the same thing.
+
+00:31:14.960 --> 00:31:21.230
+<v Iliya>But even if not defined in this way its probably what every writer ever is being.
+
+00:31:21.289 --> 00:31:21.720
+<v Iliya>taught.
+
+00:31:22.230 --> 00:31:36.009
+<v Iliya>And, with me having no prior experience in creative storytelling let's say, I would guess that a writer listening to this podcast is like, oh, these guys you're so dumb.
+
+00:31:36.009 --> 00:31:38.779
+<v Iliya>They've never heard about this topic
+
+00:31:40.929 --> 00:31:43.048
+<v Iskren>It's writing school 1 0 1.
+
+00:31:43.388 --> 00:31:45.778
+<v Iliya>Yeah, probably they have a name.
+
+00:31:45.960 --> 00:31:48.599
+<v Iliya>And now we're stealing the name from there.
+
+00:31:48.730 --> 00:31:57.819
+<v Iliya>So now we're creating this Matryoshka name, but actually it's like, I dont know, John Smith'suh, okay.
+
+00:31:57.829 --> 00:32:04.839
+<v Iliya>So I've been trying to make this  Matryoshka conversation with no prior idea about.
+
+00:32:05.480 --> 00:32:08.409
+<v Iliya>How this conversation is going to go, what are you going to say?
+
+00:32:08.939 --> 00:32:11.299
+<v Iliya>Obviously, I had several points in mind.
+
+00:32:11.299 --> 00:32:12.829
+<v Iliya>I had the story writing.
+
+00:32:12.829 --> 00:32:18.189
+<v Iliya>I have the conversation types I had this construction of Matryoshka in mind.
+
+00:32:18.638 --> 00:32:21.159
+<v Iliya>And I also had an example, right.
+
+00:32:21.240 --> 00:32:28.159
+<v Iliya>I had the Dave Chappelle example these were my, let's say high points in which, I want to do.
+
+00:32:28.789 --> 00:32:31.240
+<v Iliya>Then I had several small ones, but.
+
+00:32:32.319 --> 00:32:34.369
+<v Iliya>you're a part of the conversation, obviously.
+
+00:32:34.409 --> 00:32:39.150
+<v Iliya>And while I'm leading the conversation, you're the one creating the content for it.
+
+00:32:39.690 --> 00:32:40.039
+<v Iliya>Right.
+
+00:32:40.288 --> 00:32:46.279
+<v Iliya>So with that in mind, I was thinking, can I lead this conversation in this way?
+
+00:32:46.440 --> 00:32:47.170
+<v Iliya>Yes.
+
+00:32:47.250 --> 00:32:52.509
+<v Iliya>But then I would kind of stop your stride here and there.
+
+00:32:53.059 --> 00:32:54.430
+<v Iliya>And I didn't want to do that.
+
+00:32:54.789 --> 00:32:56.808
+<v Iliya>So my question becomes a different one.
+
+00:32:57.319 --> 00:32:57.959
+<v Iliya>Can you.
+
+00:32:58.740 --> 00:33:02.599
+<v Iliya>Unilaterally construct  a Matryoshka conversation.
+
+00:33:03.269 --> 00:33:13.900
+<v Iliya>Every time you have a conversation or do you need the buy-in from the person you're talking to in order for you guys to have a Matryoshka conversation?
+
+00:33:16.329 --> 00:33:26.460
+<v Iskren>Well, if the other, you know, taken to the extreme, if the other person is intentionally trying to sabotage the creation of a Matryoshka conversation, I'm sure.
+
+00:33:26.460 --> 00:33:26.869
+<v Iskren>they can.
+
+00:33:27.799 --> 00:33:30.490
+<v Iskren>as an even more extreme example, they can just refuse to talk to you.
+
+00:33:30.859 --> 00:33:31.250
+<v Iskren>That's it?
+
+00:33:31.569 --> 00:33:32.548
+<v Iskren>No Matryoshka conversation.
+
+00:33:32.779 --> 00:33:45.719
+<v Iskren>So I guess the short answer is that you cant guarantee that you can create one, but you can set it up to be able to, you know, you can lay it out so that the closing of topics can follow the  Matryoshka rule.
+
+00:33:46.469 --> 00:33:50.079
+<v Iskren>Because for example, if you'd never come back to the initial topics, you just drop them forever.
+
+00:33:50.429 --> 00:33:52.740
+<v Iskren>Then it's not a Matryoshka conversation.
+
+00:33:52.740 --> 00:33:52.950
+<v Iskren>right?
+
+00:33:53.339 --> 00:33:56.699
+<v Iskren>Maybe you wanted to, but time ran out or something happens.
+
+00:33:56.710 --> 00:34:02.210
+<v Iskren>So I don't think you can always guarantee, but you want to set yourself up to do it.
+
+00:34:02.519 --> 00:34:06.779
+<v Iskren>One clarification to this model I was thinking about is that something seemed to be missing.
+
+00:34:07.250 --> 00:34:20.190
+<v Iskren>And I think the point is that somehow points and topics much down the line with much depth in this graph should somehow remind of the much, much earlier.
+
+00:34:20.289 --> 00:34:21.380
+<v Iskren>And that's the beauty of it.
+
+00:34:21.380 --> 00:34:21.559
+<v Iskren>Right?
+
+00:34:22.289 --> 00:34:27.829
+<v Iskren>The point is that you even forget that you have opened some topics initially and you have never fully closed them.
+
+00:34:28.400 --> 00:34:35.858
+<v Iskren>And there's some topic, 10 topics later, just very clearly reminds you of this very first topic and each one maybe gives you closure for it in some way.
+
+00:34:36.300 --> 00:34:41.628
+<v Iskren>So it's not just about leaving topics hanging and then closing them at the end.
+
+00:34:41.940 --> 00:34:48.440
+<v Iskren>It's about tying topics that come an hour later into what was set much, much earlier in an unexpected way.
+
+00:34:50.179 --> 00:35:01.000
+<v Iliya>Okay, now, What would you say about a format of a podcast where all the conversations are Matryoshka conversations.
+
+00:35:03.369 --> 00:35:04.309
+<v Iskren>that, sounds like Episode 1.
+
+00:35:05.789 --> 00:35:14.309
+<v Iskren>I mean, as we have established, Dave Chappelle seems to be doing it well, so why can't we like it's a well-established approach to it.
+
+00:35:14.900 --> 00:35:16.719
+<v Iskren>so basically your question is how hard is it?
+
+00:35:16.929 --> 00:35:17.829
+<v Iliya>Can We do it.
+
+00:35:18.259 --> 00:35:20.059
+<v Iliya>So that's the question.
+
+00:35:20.739 --> 00:35:26.989
+<v Iskren>Ummm, this really tied up to the beginning very well, we can definitely try.
+
+00:35:27.000 --> 00:35:29.329
+<v Iskren>We can definitely try and I guess.
+
+00:35:30.000 --> 00:35:30.250
+<v Iskren>Okay.
+
+00:35:30.250 --> 00:35:48.610
+<v Iskren>So my answer before was take it to the extreme that the other party's malicious, but if the other partys willing to enter Matryoshka conversation, but they don't know where you're going with this, say if I'm leading the topic and I want to create it, I'm setting it up to Matryoshka, but you don't know exactly where I'm going with this.
+
+00:35:48.980 --> 00:35:49.500
+<v Iskren>We're willing to.
+
+00:35:49.500 --> 00:35:51.670
+<v Iskren>be cooperative, but you dont know.
+
+00:35:52.110 --> 00:35:58.030
+<v Iskren>The question is, can I always reliably lead you to, not break the  Matryoshkaness in some way?
+
+00:35:58.208 --> 00:36:01.360
+<v Iskren>Interesting It requires much prior thought, I think,
+
+00:36:02.340 --> 00:36:15.789
+<v Iliya>well, I disagree because here what we did was, we had this discussion prior to the podcast, which was, let's not, over-plan it let's try and see what's going to happen.
+
+00:36:16.230 --> 00:36:16.949
+<v Iliya>I told you I have.
+
+00:36:16.949 --> 00:36:21.400
+<v Iliya>Two or three points that I wanted to bring up.
+
+00:36:22.119 --> 00:36:29.418
+<v Iliya>Most importantly, I was taking notes of the topics that we were opening so that I can circle back to them reliably.
+
+00:36:29.960 --> 00:36:38.769
+<v Iliya>So this was the only restriction from a normal conversation that we had, that I was not noting down what we open to the topic.
+
+00:36:40.000 --> 00:36:44.780
+<v Iliya>I can imagine that this is trainable, so I don't need to write them down, but I can remember.
+
+00:36:44.780 --> 00:36:45.059
+<v Iliya>them.
+
+00:36:46.349 --> 00:36:46.909
+<v Iliya>Anyways.
+
+00:36:46.920 --> 00:36:48.610
+<v Iliya>why am I asking this?
+
+00:36:48.619 --> 00:36:53.949
+<v Iliya>So would you say I have your buy-in or not really?
+
+00:36:55.519 --> 00:36:56.230
+<v Iskren>Oh, definitely.
+
+00:36:56.230 --> 00:37:01.730
+<v Iskren>if we can succeed in basically introducing the component of plot twists, right?
+
+00:37:01.760 --> 00:37:02.809
+<v Iskren>Likethat's what happened.
+
+00:37:03.280 --> 00:37:10.199
+<v Iskren>after talking about this for an hour now, now I realize that there was a secret plot behind it.
+
+00:37:11.019 --> 00:37:18.519
+<v Iskren>To go through this discussion to define what it is to think about it, to think about who does it, how do they do it?
+
+00:37:18.550 --> 00:37:19.378
+<v Iskren>When do they do it?
+
+00:37:19.980 --> 00:37:23.559
+<v Iskren>So then we can go back to the question or maybe pose the question.
+
+00:37:23.759 --> 00:37:24.530
+<v Iskren>Can we do it?
+
+00:37:24.610 --> 00:37:26.119
+<v Iskren>But now I understand it much better.
+
+00:37:26.119 --> 00:37:27.449
+<v Iskren>So it's kind of a plot twist for me.
+
+00:37:28.469 --> 00:37:32.230
+<v Iskren>Speak again in quantifying comedy in humor.
+
+00:37:32.510 --> 00:37:34.855
+<v Iskren>I think there's just the way to do plot twists.
+
+00:37:35.070 --> 00:37:35.369
+<v Iskren>Right?
+
+00:37:35.590 --> 00:37:38.030
+<v Iskren>And obviously everybody wants a good plot twist, right?
+
+00:37:38.449 --> 00:37:43.949
+<v Iskren>maybe we can even be more next level and just copy Christopher Nolan.
+
+00:37:44.429 --> 00:37:55.750
+<v Iskren>And, maybe Chappelle can be a Matryoshka within itself, but then the arch of a season of episodes can  then be Matryoshka somehow making it even more next level.
+
+00:37:56.329 --> 00:37:59.309
+<v Iliya>This is becoming like over-planning it before season, which we're definitely avoiding to close this up.
+
+00:38:06.208 --> 00:38:23.900
+<v Iliya>I just want to mention that the pasta one, it was a complete fake I had to, uh, the past the conversations I opened, it was a complete fake, I just wanted to point your attention towards opening a topic so that you can look forward to closing.
+
+00:38:23.900 --> 00:38:24.110
+<v Iliya>it.
+
+00:38:24.690 --> 00:38:26.079
+<v Iliya>But it was a fake one.
+
+00:38:26.119 --> 00:38:27.929
+<v Iliya>I promise I won't do it again.
+
+00:38:28.369 --> 00:38:37.360
+<v Iliya>So just for the sake of explanation, finally, I want to close this off with this idea that I had.
+
+00:38:38.798 --> 00:38:48.820
+<v Iliya>when I was thinking about this topic overall in the Matryoshka conversations, and I was thinking about what if we make every podcast a Matryoshka conversation.
+
+00:38:49.889 --> 00:39:00.778
+<v Iliya>then I was thinking maybe, yeah, but I need the buy-in of the other person probably, or we have to plan out the conversation prior to the conversation, which I did not fancy as an idea.
+
+00:39:01.380 --> 00:39:07.298
+<v Iliya>That's why I really wanted to test this out without telling you that we're going to engage in such a conversation.
+
+00:39:08.719 --> 00:39:12.938
+<v Iliya>the big reason I won't do that is that I realized that.
+
+00:39:13.789 --> 00:39:32.829
+<v Iliya>if We tell our audience in the first episode that we're doing, going to be doing a Matryoshka conversation in every podcast ever they really want to listen to every podcast from beginning to end, no matter if it's a Matryoshka podcast or not.
+
+00:39:33.650 --> 00:39:33.978
+<v Iskren>Oh, yeah.
+
+00:39:33.978 --> 00:39:34.253
+<v Iskren>Yeah.
+
+00:39:34.528 --> 00:39:35.548
+<v Iskren>That shit sounds really good.
+
+00:39:35.650 --> 00:39:37.599
+<v Iskren>And as we said, it's a proven concept,
+
+00:39:38.090 --> 00:39:50.429
+<v Iliya>So I just wanted to say, you don't know if our next conversation is going to open up many topics, but we have to close them later on, but you have to listen to them either way.
+
+00:39:50.440 --> 00:39:58.838
+<v Iskren>Basically we have to prepare a plot twist for each topic at the end.
+
+00:39:58.838 --> 00:40:06.719
+<v Iskren>You know, it's kind of like a  Matryoshka when someone starts asking you questions in your field of expertise and you're not quite down for it, or youre a software engineer.
+
+00:40:07.079 --> 00:40:08.789
+<v Iskren>Can you help me with a simple code please?
+
+00:40:09.230 --> 00:40:09.800
+<v Iskren>Yeah, sure.
+
+00:40:09.800 --> 00:40:10.489
+<v Iskren>No problem.
+
+00:40:10.840 --> 00:40:20.789
+<v Iskren>But then, oh, can I just ask you that thing? And then they just keep digging deeper and deeper opening more and more  Matryoshka-like questions or you're a lawyer.
+
+00:40:20.840 --> 00:40:21.398
+<v Iskren>Oh, okay.
+
+00:40:21.400 --> 00:40:24.769
+<v Iskren>So can you please just very quickly read through my tenancy contract, please?
+
+00:40:25.079 --> 00:40:45.559
+<v Iskren>Youre a doctor, I have this weird mole in my No! Enough! Heathe Ledger Joker said- If you're good at something, never do it for free!-And that's how it should be go to 3veta.com And in just five minutes, you have your online meeting space where people who want to utilize your expertise first pay, and then they get to ask you, give it a try.
+
+00:40:45.679 --> 00:40:46.829
+<v Iskren>It's 3veta.com.
