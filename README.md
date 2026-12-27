@@ -1,8 +1,8 @@
 # Life Math Podcast
 
-The files behind https://podcast.iliya.ai: the website, the podcast feed and the audio.
+The files behind https://lifemathpodcast.iliya.ai: the website, the podcast feed and the audio.
 
-- Vercel serves the website, the feed, the covers and the transcripts at podcast.iliya.ai.
+- Vercel serves the website, the feed, the covers and the transcripts at lifemathpodcast.iliya.ai.
 - GitHub Pages serves the audio at iliyavalchanov.github.io/life-math-podcast, because Vercel does not allow media hosting. Do not set a custom domain in GitHub Pages: it would redirect the audio.
 - OP3 counts the downloads. Its address stands in front of each audio link in the feed. The stats are public: https://op3.dev/show/7ca7f0cf-7b26-5466-b968-e3f816158059
 

@@ -8,7 +8,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE = "https://podcast.iliya.ai/"
+BASE = "https://lifemathpodcast.iliya.ai/"
 AUDIO = "https://op3.dev/e,pg=7ca7f0cf-7b26-5466-b968-e3f816158059/iliyavalchanov.github.io/life-math-podcast/"
 NS = {
     "itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
